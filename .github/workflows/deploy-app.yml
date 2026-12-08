@@ -2,6 +2,9 @@ name: Deploy app to GitHub Pages
 
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Refresh location data"]
+    types: [completed]
   push:
     branches: [main]
     paths: ["app/**", "data/processed/locations.json"]
