@@ -46,3 +46,11 @@ Check each source's terms of use before collecting; prefer official downloads ov
 - `scripts/` – data collection and cleaning scripts
 - `app/` – the web app
 - `docs/` – notes and decisions
+
+## Running the app locally
+
+```
+cp data/processed/locations.json app/data/locations.json
+cd app && python3 -m http.server 8000
+```
+Then open http://localhost:8000. Try `?q=hand count near Salem` in the URL or say it with the 🎤 button.

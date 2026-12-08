@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Recycle.me – Oregon recycling locator</title>
+  <meta name="description" content="Find the nearest Oregon bottle redemption centers and recycling sites by type.">
+  <meta name="theme-color" content="#1f7a4d">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">Recycle<span>.me</span></h1>
+    <form id="search-form" class="search" role="search">
+      <input id="q" type="search" placeholder="City, ZIP, site name or material…" aria-label="Search" autocomplete="off">
+      <button type="button" id="mic" class="icon-btn" aria-label="Search by voice" title="Search by voice">🎤</button>
+      <button type="button" id="locate" class="icon-btn" aria-label="Use my location" title="Use my location">📍</button>
+    </form>
+  </header>
+
+  <section class="filters" aria-label="Filters">
+    <div class="filter-group">
+      <span class="filter-title">Bottle &amp; can returns</span>
+      <div id="deposit-filters" class="chips"></div>
+    </div>
+    <div class="filter-group">
+      <span class="filter-title">Materials</span>
+      <div id="material-filters" class="chips"></div>
+    </div>
+    <div class="filter-status">
+      <span id="status" aria-live="polite">Loading sites…</span>
+      <button type="button" id="clear" class="link-btn">Clear filters</button>
+      <button type="button" id="toggle-view" class="link-btn only-mobile">Show map</button>
+    </div>
+  </section>
+
+  <main class="layout">
+    <ol id="list" class="list" aria-label="Results"></ol>
+    <div id="map" class="map" aria-label="Map"></div>
+  </main>
+
+  <template id="item-tpl">
+    <li class="item">
+      <div class="item-head">
+        <h2 class="item-name"></h2>
+        <span class="item-dist"></span>
+      </div>
+      <p class="item-addr"></p>
+      <div class="item-tags"></div>
+      <p class="item-accept"></p>
+      <p class="item-hours"></p>
+      <p class="item-notes"></p>
+      <div class="item-actions">
+        <a class="btn primary dir" target="_blank" rel="noopener">Directions</a>
+        <a class="btn call">Call</a>
+        <a class="btn web" target="_blank" rel="noopener">Website</a>
+        <button type="button" class="btn show">Show on map</button>
+      </div>
+      <p class="item-src"></p>
+    </li>
+  </template>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
