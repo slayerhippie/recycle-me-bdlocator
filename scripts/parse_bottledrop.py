@@ -10,6 +10,17 @@ def load(path):
     data, _ = json.JSONDecoder().raw_decode(inner[j:])
     return data
 
+def load_any(h):
+    """Accept either the full locations page or an ajax-apiToggle.php response."""
+    if "var psAtmMapPhpVariables = " in h:
+        i = h.index("var psAtmMapPhpVariables = ") + len("var psAtmMapPhpVariables = ")
+        outer, _ = json.JSONDecoder().raw_decode(h[i:])
+        h = outer["initialLoadData"]
+    j = h.index("var locationData = ") + len("var locationData = ")
+    data, _ = json.JSONDecoder().raw_decode(h[j:])
+    return data
+
+
 def services(d):
     return sorted(set(re.findall(r"icon_([a-zA-Z_]+)\.svg", d.get("properties", ""))))
 
