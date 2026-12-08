@@ -223,6 +223,55 @@ def merge(groups):
     return merged
 
 
+def name_tokens(n):
+    n = (n or "").lower().replace("'", "").replace("’", "")
+    toks = re.findall(r"[a-z]{3,}", n)
+    stop = {"the", "market", "store", "foods", "food", "bottledrop", "dealer", "redemption", "center", "pharmacy"}
+    return {t for t in toks if t not in stop}
+
+
+def enrich_phones(recs):
+    """Fill phone/website/hours from OpenStreetMap stores within ~200 m with a matching name."""
+    p = f"{RAW}/osm_oregon_shops.json"
+    if not os.path.exists(p):
+        return 0
+    try:
+        shops = json.load(open(p)).get("elements", [])
+    except Exception:
+        return 0
+    import math
+    pts = []
+    for e in shops:
+        t = e.get("tags", {})
+        lat = e.get("lat") or e.get("center", {}).get("lat")
+        lng = e.get("lon") or e.get("center", {}).get("lon")
+        if lat is None:
+            continue
+        toks = name_tokens(t.get("name", "")) | name_tokens(t.get("brand", ""))
+        pts.append((lat, lng, toks, t))
+    n = 0
+    for r in recs:
+        if r["phone"] or r["lat"] is None:
+            continue
+        rt = name_tokens(r["name"])
+        best = None
+        for lat, lng, toks, t in pts:
+            dy = (lat - r["lat"]) * 111000
+            dx = (lng - r["lng"]) * 111000 * math.cos(math.radians(r["lat"]))
+            d = math.hypot(dx, dy)
+            if d < 200 and rt & toks and (best is None or d < best[0]):
+                best = (d, t)
+        if best:
+            t = best[1]
+            r["phone"] = t.get("phone") or t.get("contact:phone", "")
+            r["website"] = r["website"] or t.get("website") or t.get("contact:website", "")
+            r["hours"] = r["hours"] or t.get("opening_hours", "")
+            if "OpenStreetMap (phone/hours)" not in r["sources"]:
+                r["sources"].append("OpenStreetMap (phone/hours)")
+            n += 1
+    return n
+
+
 def geocode(recs):
     cache_p = f"{OUT}/geocode_cache.json"
     cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
@@ -284,6 +333,11 @@ def main():
         if "full_service_redemption_center" in r["deposit_types"] and not any("BottleDrop" in x for x in r["sources"]):
             r["notes"] = (r["notes"] + "; Listed by OLCC but not on BottleDrop's finder, verify before visiting").strip("; ")
     geocode(recs)
+    print(f"phones added from OpenStreetMap stores: {enrich_phones(recs)}")
+    for r in recs:
+        if "full_service_redemption_center" in r["deposit_types"] and not r["phone"]:
+            r["phone"] = "503-542-5252"  # BottleDrop customer service (statewide)
+            r["notes"] = (r["notes"] + "; Phone is BottleDrop customer service").strip("; ")
     for r in recs:
         r.pop("_ids", None)
         r["deposit_labels"] = [DEPOSIT_LABELS.get(d, d) for d in r["deposit_types"]]

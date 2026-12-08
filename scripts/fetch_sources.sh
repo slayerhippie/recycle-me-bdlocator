@@ -49,7 +49,6 @@ get paintcare_oregon.html "https://www.paintcare.org/states/oregon/"
 # Call2Recycle battery drop-off sites
 get call2recycle_locator.html "https://www.call2recycle.org/locator/"
 get batterynetwork_locator.html "https://locator.batterynetwork.org/"
-get paintcare_sites.json "https://www.paintcare.org/wp-content/uploads/pc-site-locator/sites.json"
 # Oregon Metro "Find a recycler" (Portland region)
 get metro_find_recycler.html "https://www.oregonmetro.gov/tools-living/garbage-and-recycling/find-a-recycler"
 get metro_need_rid.html "https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something"
