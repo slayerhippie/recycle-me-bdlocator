@@ -1,13 +1,3407 @@
 {
  "generated": "2026-12-08",
- "count": 888,
+ "count": 1039,
  "locations": [
+  {
+   "id": "osm-node-12840605554",
+   "name": "AfterBits Electronic Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.3187331,
+   "lng": -122.8612952,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "batteries",
+    "electronics"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-7143590778",
+   "name": "AG Campus",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0405403,
+   "lng": -123.0860199,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-691553200",
+   "name": "Alfalfa Transfer Station",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0607245,
+   "lng": -121.0260183,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-168743766",
+   "name": "Ashland Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.2012347,
+   "lng": -122.7132259,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8984427888",
+   "name": "BottleDrop",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4754463,
+   "lng": -122.8687489,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8984435841",
+   "name": "BottleDrop",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5298969,
+   "lng": -122.9550364,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-11372517353",
+   "name": "BottleDrop",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.9917337,
+   "lng": -123.9204179,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8984427885",
+   "name": "BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5001589,
+   "lng": -122.9133752,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "Mo-Su 08:00-20:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8984435828",
+   "name": "BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5206814,
+   "lng": -123.094249,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8984435845",
+   "name": "BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5509249,
+   "lng": -122.9020403,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-9039087368",
+   "name": "BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4757737,
+   "lng": -122.8687397,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-10995830982",
+   "name": "BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4872479,
+   "lng": -122.7942944,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1160037796",
+   "name": "BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4698062,
+   "lng": -122.6916868,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-3220704797",
+   "name": "BottleDrop Redemption Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4698093,
+   "lng": -122.6916663,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6284847676",
+   "name": "BottleDrop Redemption Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5345417,
+   "lng": -122.6328,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-271498623",
+   "name": "BottleDrop Redemption Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5339135,
+   "lng": -122.634108,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-473249699",
+   "name": "BottleDrop Redemption Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.2999238,
+   "lng": -122.7712671,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1044082423",
+   "name": "Calbag Metals Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5410461,
+   "lng": -122.7035355,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6714699805",
+   "name": "Camp Sherman Transfer Site",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.4287042,
+   "lng": -121.663574,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-13349323657",
+   "name": "Cascade Disposal",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0446502,
+   "lng": -121.2867185,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-9443469270",
+   "name": "Clothes & Shoes Donation Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.424946,
+   "lng": -124.0682696,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-112651143",
+   "name": "Columbia Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5595999,
+   "lng": -122.5449173,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-5914924229",
+   "name": "Community Recycle Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.897983,
+   "lng": -123.9556541,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-12272092200",
+   "name": "Costco",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.088971,
+   "lng": -123.0648305,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-7830833328",
+   "name": "Donation Bin",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4956231,
+   "lng": -122.872464,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-7833261056",
+   "name": "Donation Box",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4939093,
+   "lng": -122.871968,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-11280974997",
+   "name": "ecoATM",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.8001633,
+   "lng": -123.0428277,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "electronics"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-13702694631",
+   "name": "ecoATM",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0682396,
+   "lng": -121.3017843,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "electronics"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-10017138118",
+   "name": "Elks Lodge",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.8037041,
+   "lng": -123.0596111,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "24/7",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1225144999",
+   "name": "Environmentally Conscious Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5381717,
+   "lng": -122.5361887,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "paper_cardboard",
+    "yard_debris"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1096840774",
+   "name": "First Alternative Co-op Recycling Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.5530918,
+   "lng": -123.2641537,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "09:00-17:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap",
+    "paper_cardboard",
+    "plastics",
+    "styrofoam"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-605500410",
+   "name": "Fred Meyer",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4282079,
+   "lng": -122.4862792,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8255989646",
+   "name": "Gaia Movement USA",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.7659017,
+   "lng": -122.8820761,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-3197911837",
+   "name": "Gemtext",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4763067,
+   "lng": -122.7154024,
+   "phone": "",
+   "website": "https://gemtextrecycling.com/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-3607807459",
+   "name": "Gemtext",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.3938004,
+   "lng": -122.7522281,
+   "phone": "",
+   "website": "https://gemtextrecycling.com/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-12828822063",
+   "name": "Goodwill Industries of the Columbia Willamette",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4252044,
+   "lng": -122.4849837,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-13659079653",
+   "name": "Haven at Golf Creek",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5061624,
+   "lng": -122.7642574,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "paper_cardboard",
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-14379024527",
+   "name": "Lane Community College",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0090242,
+   "lng": -123.0346658,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "24/7",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "metals_scrap",
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-14410861483",
+   "name": "Lane Community College",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.009845,
+   "lng": -123.0298948,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "24/7",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1082574583",
+   "name": "Lane County",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.7992397,
+   "lng": -123.0257533,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "We-Sa 08:00-18:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "appliances",
+    "batteries",
+    "beverage_containers",
+    "electronics",
+    "glass",
+    "metals_scrap",
+    "paper_cardboard",
+    "plastics"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-9157293458",
+   "name": "Lane County Transfer Station",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.1231945,
+   "lng": -122.6412687,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843909",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0427872,
+   "lng": -123.0468549,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843910",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0427449,
+   "lng": -123.0468262,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843911",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0427243,
+   "lng": -123.0468116,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843912",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0427295,
+   "lng": -123.04671,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843913",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0426653,
+   "lng": -123.0466448,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843914",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.04264,
+   "lng": -123.0466542,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "yard_debris"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843915",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0426176,
+   "lng": -123.0466619,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "yard_debris"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843916",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0425922,
+   "lng": -123.0466686,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "yard_debris"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843917",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.042317,
+   "lng": -123.046667,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1104843918",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0423152,
+   "lng": -123.0465937,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1105112759",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0428129,
+   "lng": -123.0471316,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1105112760",
+   "name": "Lane County Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0428156,
+   "lng": -123.0470325,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-13260786644",
+   "name": "LCC",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0095743,
+   "lng": -123.0349851,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "24/7",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-11288742182",
+   "name": "Lincoln City Outlets",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.9584401,
+   "lng": -124.0099243,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "motor_oil"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-5408934062",
+   "name": "Lions Club newspaper recycle box",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.8493109,
+   "lng": -122.832838,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-3614227626",
+   "name": "M & M Towing",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.1254608,
+   "lng": -122.855113,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-481143154",
+   "name": "Manzanita Transfer Station",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.7109567,
+   "lng": -123.9272128,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8758932466",
+   "name": "Metro South Hazardous Waste Facility",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.370459,
+   "lng": -122.5899312,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "household_hazardous_waste"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-1155731825",
+   "name": "Northwest Transfer Station",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.2729648,
+   "lng": -121.4284669,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "batteries",
+    "beverage_containers",
+    "glass",
+    "metals_scrap",
+    "paper_cardboard",
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-5408933428",
+   "name": "Oregon BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.8495127,
+   "lng": -122.8327736,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-5408936842",
+   "name": "Oregon BottleDrop Express",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.7417458,
+   "lng": -122.8783805,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6833793867",
+   "name": "Portland Street Park, LLC",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0253937,
+   "lng": -123.0914991,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "metals_scrap",
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6742289952",
+   "name": "Recycle Camp",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0568881,
+   "lng": -123.3736765,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-566889027",
+   "name": "Recycling Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4199336,
+   "lng": -122.6582123,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-2474782323",
+   "name": "Recycling depot",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.5456845,
+   "lng": -122.8782552,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-501023422",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.2235062,
+   "lng": -122.8424437,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-1157191829",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5357088,
+   "lng": -122.86982,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-2550366494",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 46.1826678,
+   "lng": -123.9637336,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-2594257422",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.43256,
+   "lng": -122.8890926,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-2825764842",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.1008951,
+   "lng": -121.6220817,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-3322428417",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5141343,
+   "lng": -122.7905019,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-4709942947",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0165768,
+   "lng": -121.2527937,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-5000734231",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0177081,
+   "lng": -116.9734103,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6594003578",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.7121321,
+   "lng": -121.5390545,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6681606947",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0544115,
+   "lng": -123.3766222,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6681618224",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0562921,
+   "lng": -123.379571,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6681620165",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0554387,
+   "lng": -123.3801543,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6699222268",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0565439,
+   "lng": -123.378523,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6699230979",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0523529,
+   "lng": -123.37862,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6699248478",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0557522,
+   "lng": -123.379558,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6699279756",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0531824,
+   "lng": -123.3764736,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6699298151",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0545245,
+   "lng": -123.374541,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6699314949",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0512479,
+   "lng": -123.38833,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6699330303",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0516076,
+   "lng": -123.3840345,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6742277263",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0534163,
+   "lng": -123.3713971,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6742283401",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0591722,
+   "lng": -123.3748689,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6742290214",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0555035,
+   "lng": -123.3739815,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-7131973114",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0405449,
+   "lng": -123.0860098,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-8758901134",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5690419,
+   "lng": -122.7481145,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "household_hazardous_waste"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-10176042920",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.9159779,
+   "lng": -122.9948306,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-10888606778",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.8974068,
+   "lng": -122.940552,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-12991036239",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.3083483,
+   "lng": -122.945055,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-13154175707",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.8004095,
+   "lng": -123.0428184,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "Mo-Su 08:00-20:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-14208092232",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.2223634,
+   "lng": -122.7453295,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-14308130840",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.6654405,
+   "lng": -118.8049821,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-908168662",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4938748,
+   "lng": -122.9714335,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1044621894",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.7111231,
+   "lng": -123.926802,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1044622166",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.7107911,
+   "lng": -123.9271826,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1075391960",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.6113991,
+   "lng": -123.2896801,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1156894686",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4920537,
+   "lng": -122.6252924,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1156894690",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4918044,
+   "lng": -122.6254846,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "yard_debris"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1166028029",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.7828305,
+   "lng": -121.4461583,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1427875784",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.1812124,
+   "lng": -123.9299388,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1456339108",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.8954464,
+   "lng": -119.503697,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1512289684",
+   "name": "Recycling drop-off",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.6685042,
+   "lng": -118.7924119,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1482711835",
+   "name": "Rogue Disposal & Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.3484555,
+   "lng": -122.8739647,
+   "phone": "",
+   "website": "https://roguedisposal.com/resources/waste-disposal-guide#!rc-page=279419",
+   "email": "",
+   "hours": "24/7",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1492512677",
+   "name": "Rogue Disposal & Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.2798549,
+   "lng": -122.8224096,
+   "phone": "+1-541-779-4161",
+   "website": "https://roguedisposal.com/",
+   "email": "",
+   "hours": "24/7",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-4033539950",
+   "name": "Safeway",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.5158173,
+   "lng": -122.6853886,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-10148393509",
+   "name": "Safeway",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.798326,
+   "lng": -123.051797,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6923867386",
+   "name": "Sanitation Services",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.8422019,
+   "lng": -119.288113,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-9851551917",
+   "name": "SBC Recycle",
+   "address": "19040",
+   "city": "",
+   "zip": "97076",
+   "lat": 45.4934033,
+   "lng": -122.8734452,
+   "phone": "+15033344146",
+   "website": "https://www.sbcrecycle.com/",
+   "email": "",
+   "hours": "Mo-Fr 08:00-17:00; Sa 09:00-17:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1251743425",
+   "name": "Souther Oregon Sanitation",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.4214408,
+   "lng": -123.3558435,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-3197907305",
+   "name": "The Arc",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.4665639,
+   "lng": -122.7082623,
+   "phone": "+1-503-777-4736",
+   "website": "https://thearcmult.org/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-14454196201",
+   "name": "The Arc of Portland",
+   "address": "6929 Northeast Halsey Street",
+   "city": "",
+   "zip": "97213",
+   "lat": 45.5338652,
+   "lng": -122.591927,
+   "phone": "+1-503-223-7279",
+   "website": "https://thearcpdx.org/repurposing/",
+   "email": "repurposing@thearcpdx.org",
+   "hours": "Th-Sa 09:00-17:00; Su 09:00-16:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-545411612",
+   "name": "The Salvation Army",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 43.2449764,
+   "lng": -123.3532245,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-9625316716",
+   "name": "The UPS Store",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.9137992,
+   "lng": -123.0460973,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-14454213201",
+   "name": "Trash for Peace",
+   "address": "333 Southeast 2nd Avenue",
+   "city": "",
+   "zip": "97214",
+   "lat": 45.5206534,
+   "lng": -122.6643524,
+   "phone": "+1-503-389-0354",
+   "website": "https://www.trashforpeace.org/",
+   "email": "info@trashforpeace.org",
+   "hours": "Mo-Fr 08:30-16:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-6561431490",
+   "name": "Union Recycling Center",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.2103632,
+   "lng": -117.8823391,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-13046490974",
+   "name": "University of Oregon",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.0446227,
+   "lng": -123.0698213,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap",
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-12840605560",
+   "name": "VFW Post #1833",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 42.318857,
+   "lng": -122.861784,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1417654113",
+   "name": "Waste Management",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 45.284928,
+   "lng": -122.9474029,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-364002504",
+   "name": "Willamette Valley Recycling",
+   "address": "",
+   "city": "",
+   "zip": "",
+   "lat": 44.9109957,
+   "lng": -122.9946615,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
   {
    "id": "olcc-0015",
    "name": "Albany East Liquor Store 1103",
    "address": "2530 Pacific Blvd SE",
    "city": "Albany",
-   "zip": "97321",
+   "zip": "",
    "lat": 44.636811377621,
    "lng": -123.074985642582,
    "phone": "",
@@ -90,7 +3484,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -98,10 +3494,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 6/18/2015",
+   "notes": "Approved 6/18/2015; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -151,7 +3548,7 @@
    "name": "Costco #0682",
    "address": "3130 Killdeer Ave SE",
    "city": "Albany",
-   "zip": "97322",
+   "zip": "",
    "lat": 44.639073278768,
    "lng": -123.066673072697,
    "phone": "",
@@ -211,7 +3608,7 @@
    "name": "Dollar Tree #1508",
    "address": "1307 Waverly Dr SE",
    "city": "Albany",
-   "zip": "97322",
+   "zip": "",
    "lat": 44.629450828731,
    "lng": -123.073058819366,
    "phone": "",
@@ -305,7 +3702,7 @@
    "name": "Grocery Depot",
    "address": "2206 Santiam Hwy SE",
    "city": "Albany",
-   "zip": "97322",
+   "zip": "",
    "lat": 44.633023821613,
    "lng": -123.078860652432,
    "phone": "",
@@ -336,7 +3733,7 @@
    "name": "Lowe's #3057",
    "address": "1300 9th Ave SE",
    "city": "Albany",
-   "zip": "97322",
+   "zip": "",
    "lat": 44.632883622247,
    "lng": -123.087062261428,
    "phone": "",
@@ -593,7 +3990,7 @@
    "name": "Wheeler Dealer",
    "address": "1740 SE Geary St",
    "city": "Albany",
-   "zip": "97322",
+   "zip": "",
    "lat": 44.624577258636,
    "lng": -123.083314898187,
    "phone": "",
@@ -1336,6 +4733,35 @@
    ]
   },
   {
+   "id": "osm-way-331409180",
+   "name": "BottleDrop Redemption Center",
+   "address": "9307 Southwest Beaverton Hillsdale Highway",
+   "city": "Beaverton",
+   "zip": "97005",
+   "lat": 45.4869879,
+   "lng": -122.7727019,
+   "phone": "+1-877-912-2019",
+   "website": "https://bottledrop.com/location/beaverton-redemption-center/",
+   "email": "",
+   "hours": "09:00-18:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "olcc-0038",
    "name": "Cost Plus World Market #6060",
    "address": "10108 SW Washington Sq Rd",
@@ -1371,7 +4797,7 @@
    "name": "Dollar Tree #2284",
    "address": "12635 SW Walker Rd",
    "city": "Beaverton",
-   "zip": "97005",
+   "zip": "",
    "lat": 45.501924275597,
    "lng": -122.807066903845,
    "phone": "",
@@ -1546,7 +4972,7 @@
    "name": "G Mart",
    "address": "3975 SW 114th Ave",
    "city": "Beaverton",
-   "zip": "97005",
+   "zip": "",
    "lat": 45.491501092717,
    "lng": -122.794458131802,
    "phone": "",
@@ -1577,7 +5003,7 @@
    "name": "Gobugi Foods",
    "address": "4520 SW 110th Ave",
    "city": "Beaverton",
-   "zip": "97005",
+   "zip": "",
    "lat": 45.487190252497,
    "lng": -122.790018749,
    "phone": "",
@@ -2208,7 +5634,7 @@
    "name": "3rd Street Beverage",
    "address": "740 NE 3rd St",
    "city": "Bend",
-   "zip": "97701",
+   "zip": "",
    "lat": 44.057527657421,
    "lng": -121.30242044381,
    "phone": "",
@@ -2369,7 +5795,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -2377,10 +5805,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 9/12/2013",
+   "notes": "Approved 9/12/2013; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -2525,7 +5954,7 @@
    "name": "Dollar Tree #1912",
    "address": "61470 S Hwy 97",
    "city": "Bend",
-   "zip": "97702",
+   "zip": "",
    "lat": 44.029706941834,
    "lng": -121.31138502874,
    "phone": "",
@@ -2556,7 +5985,7 @@
    "name": "Dollar Tree #4576",
    "address": "150 NE Bend River Mall Dr",
    "city": "Bend",
-   "zip": "97703",
+   "zip": "",
    "lat": 44.083814940803,
    "lng": -121.304879909656,
    "phone": "",
@@ -2685,7 +6114,7 @@
    "name": "Market of Choice #08",
    "address": "215 NW Sisemore St",
    "city": "Bend",
-   "zip": "97703",
+   "zip": "",
    "lat": 44.0534026271,
    "lng": -121.311560191103,
    "phone": "",
@@ -2745,7 +6174,7 @@
    "name": "Natural Grocers/Vitamin Cottage",
    "address": "3188 Hwy 97",
    "city": "Bend",
-   "zip": "97703",
+   "zip": "",
    "lat": 44.083503043479,
    "lng": -121.305585955706,
    "phone": "",
@@ -3094,7 +6523,7 @@
    "name": "Whole Foods",
    "address": "2610 US Hwy 20 E",
    "city": "Bend",
-   "zip": "97701",
+   "zip": "",
    "lat": 44.076694764152,
    "lng": -121.303857264707,
    "phone": "",
@@ -3367,7 +6796,7 @@
    "name": "Grocery Outlet",
    "address": "906 Chetco Ln",
    "city": "Brookings",
-   "zip": "97415",
+   "zip": "",
    "lat": 42.054748048898,
    "lng": -124.289048594663,
    "phone": "",
@@ -3666,17 +7095,20 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
     "Get account card",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "",
+   "notes": "Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -4169,23 +7601,25 @@
    "address": "10151 SE Jennifer St",
    "city": "Clackamas",
    "zip": "97015",
-   "lat": 45.403198106464,
-   "lng": -122.559938395063,
+   "lat": 45.4035728,
+   "lng": -122.5593216,
    "phone": "",
-   "website": "",
+   "website": "https://www.urtsolutions.com/",
    "email": "",
-   "hours": "",
+   "hours": "Mo-Fr 08:00-15:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -4280,6 +7714,37 @@
    ]
   },
   {
+   "id": "osm-way-1287752297",
+   "name": "Condon Recycle Depot",
+   "address": "125 North East Street",
+   "city": "Condon",
+   "zip": "97823",
+   "lat": 45.2380237,
+   "lng": -120.1830067,
+   "phone": "",
+   "website": "https://cityofcondon.com/recycling/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap",
+    "paper_cardboard",
+    "plastics"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "ecy-0012",
    "name": "Condon Transfer Station",
    "address": "18342 Brown Lane",
@@ -4372,7 +7837,7 @@
    "name": "BottleDrop Redemption Center - Coos Bay",
    "address": "1071 Newmark Street",
    "city": "Coos Bay",
-   "zip": "97420",
+   "zip": "",
    "lat": 43.391696708907,
    "lng": -124.268841481757,
    "phone": "",
@@ -4403,7 +7868,7 @@
    "name": "Chef'Store #538",
    "address": "751 S 2nd St",
    "city": "Coos Bay",
-   "zip": "97420",
+   "zip": "",
    "lat": 43.36191791226,
    "lng": -124.214733753427,
    "phone": "",
@@ -4465,7 +7930,7 @@
    "name": "Dollar Tree #3801",
    "address": "522 S 4th Ave",
    "city": "Coos Bay",
-   "zip": "97420",
+   "zip": "",
    "lat": 43.363911919329,
    "lng": -124.216054827478,
    "phone": "",
@@ -4532,7 +7997,7 @@
    "name": "Grocery Outlet - North Bend",
    "address": "2040 Broadway Ave",
    "city": "Coos Bay",
-   "zip": "97420",
+   "zip": "",
    "lat": 43.350734003766,
    "lng": -124.213622692378,
    "phone": "",
@@ -4631,7 +8096,7 @@
    "name": "Natural Grocers #U148",
    "address": "598 N Broadway",
    "city": "Coos Bay",
-   "zip": "97420",
+   "zip": "",
    "lat": 43.371296993299,
    "lng": -124.213071204394,
    "phone": "",
@@ -4985,7 +8450,7 @@
    "name": "Bi-Mart #604",
    "address": "1045 NW 9th St",
    "city": "Corvallis",
-   "zip": "97330",
+   "zip": "",
    "lat": 44.575022006478,
    "lng": -123.262446997871,
    "phone": "",
@@ -5102,7 +8567,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -5110,10 +8577,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 6/15/2017",
+   "notes": "Approved 6/15/2017; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -5129,7 +8597,7 @@
    "name": "Dollar Tree #2469",
    "address": "2001 NW Circle Blvd",
    "city": "Corvallis",
-   "zip": "97330",
+   "zip": "",
    "lat": 44.586537603997,
    "lng": -123.274437989382,
    "phone": "",
@@ -5160,7 +8628,7 @@
    "name": "Dollar Tree #3196",
    "address": "5222 Philomath Blvd",
    "city": "Corvallis",
-   "zip": "97333",
+   "zip": "",
    "lat": 44.551721869099,
    "lng": -123.309016595693,
    "phone": "",
@@ -5471,11 +8939,38 @@
    "deposit_labels": []
   },
   {
+   "id": "osm-way-1096366352",
+   "name": "Republic Services Corvallis Recycle Depot",
+   "address": "110 Northwest Walnut Boulevard",
+   "city": "Corvallis",
+   "zip": "97330",
+   "lat": 44.5921528,
+   "lng": -123.2491255,
+   "phone": "+1 541 754 0444",
+   "website": "",
+   "email": "",
+   "hours": "07:00-19:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "olcc-0092",
    "name": "Safeway #1690",
    "address": "590 NE Circle Blvd",
    "city": "Corvallis",
-   "zip": "97330",
+   "zip": "",
    "lat": 44.588815946621,
    "lng": -123.250694651057,
    "phone": "",
@@ -5646,7 +9141,7 @@
    "name": "Washington St Liquor Store/Fast Mix",
    "address": "575 SW Washington Ave",
    "city": "Corvallis",
-   "zip": "97333",
+   "zip": "",
    "lat": 44.561210321924,
    "lng": -123.265816053673,
    "phone": "",
@@ -5712,23 +9207,25 @@
    "address": "78760 Sears Rd",
    "city": "Cottage Grove",
    "zip": "97424",
-   "lat": 43.801530915624,
-   "lng": -123.024589328318,
-   "phone": "",
+   "lat": 43.7993949,
+   "lng": -123.0264817,
+   "phone": "+1 541 942 8986;+1 541 954 1935",
    "website": "",
    "email": "",
-   "hours": "",
+   "hours": "We-Sa 08:00-18:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -5756,6 +9253,60 @@
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
     "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1040971520",
+   "name": "Recycling drop-off",
+   "address": "2494 East Whiteaker Avenue",
+   "city": "Cottage Grove",
+   "zip": "97424",
+   "lat": 43.7981687,
+   "lng": -123.041317,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "electronics"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-1413632011",
+   "name": "Recycling drop-off",
+   "address": "73111 London Road",
+   "city": "Cottage Grove",
+   "zip": "97424",
+   "lat": 43.6452489,
+   "lng": -123.0838807,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "Sa 09:00-17:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -5797,8 +9348,8 @@
    "address": "34293 E Cloverdale Rd",
    "city": "Creswell",
    "zip": "97426",
-   "lat": 43.915726327872,
-   "lng": -122.991297376196,
+   "lat": 43.9162966,
+   "lng": -122.9951067,
    "phone": "",
    "website": "",
    "email": "",
@@ -5808,12 +9359,14 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -5872,6 +9425,33 @@
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
     "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-node-12050212345",
+   "name": "Republic Services",
+   "address": "1030 West Ellendale Avenue",
+   "city": "Dallas",
+   "zip": "97338",
+   "lat": 44.929751,
+   "lng": -123.3304574,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -5984,23 +9564,25 @@
    "address": "82572 Rattlesnake Rd",
    "city": "Dexter",
    "zip": "97431",
-   "lat": 43.908485304222,
-   "lng": -122.85131583407,
+   "lat": 43.9088919,
+   "lng": -122.852474,
    "phone": "",
    "website": "",
    "email": "",
-   "hours": "",
+   "hours": "Apr-Sep 08:00-18:00; Oct-Mar 09:00-17:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -6128,6 +9710,33 @@
    "deposit_labels": [
     "Self-serve return machines"
    ]
+  },
+  {
+   "id": "osm-way-1361586742",
+   "name": "Elkton Dump",
+   "address": "250 Elkton Transfer Road",
+   "city": "Elkton",
+   "zip": "97436",
+   "lat": 43.6524986,
+   "lng": -123.6273195,
+   "phone": "",
+   "website": "https://douglascountyor.gov/396/Solid-Waste",
+   "email": "",
+   "hours": "We 08:00-18:00; Sa[2] 08:00-18:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
   },
   {
    "id": "ecy-0002",
@@ -6505,6 +10114,33 @@
    ]
   },
   {
+   "id": "osm-way-1098730402",
+   "name": "BRING Recycling",
+   "address": "Franklin Boulevard",
+   "city": "Eugene",
+   "zip": "97403",
+   "lat": 44.0421558,
+   "lng": -123.0299127,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "Mo-Fr 09:00-17:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-55",
    "name": "Brun's Apple Market",
    "address": "849 W. 6th Ave",
@@ -6606,7 +10242,7 @@
    "name": "Cost Plus World Market #6167",
    "address": "1011 Valley River Way #101",
    "city": "Eugene",
-   "zip": "97401",
+   "zip": "",
    "lat": 44.067244682929,
    "lng": -123.102827700121,
    "phone": "",
@@ -6668,7 +10304,7 @@
    "name": "Dick's Sporting Goods #673",
    "address": "1030 Green Acres Rd",
    "city": "Eugene",
-   "zip": "97408",
+   "zip": "",
    "lat": 44.093318611935,
    "lng": -123.095360988884,
    "phone": "",
@@ -6733,7 +10369,7 @@
    "name": "Dollar Tree #1987",
    "address": "2025 River Rd",
    "city": "Eugene",
-   "zip": "97404",
+   "zip": "",
    "lat": 44.094554752859,
    "lng": -123.127507589478,
    "phone": "",
@@ -6764,7 +10400,7 @@
    "name": "Dollar Tree #2712",
    "address": "3600 W 11th Ave",
    "city": "Eugene",
-   "zip": "97402",
+   "zip": "",
    "lat": 44.047956224356,
    "lng": -123.146119624837,
    "phone": "",
@@ -6795,7 +10431,7 @@
    "name": "Dollar Tree #5545",
    "address": "4760 Royal Ave",
    "city": "Eugene",
-   "zip": "97402",
+   "zip": "",
    "lat": 44.069982026856,
    "lng": -123.178657711971,
    "phone": "",
@@ -6822,11 +10458,39 @@
    ]
   },
   {
+   "id": "osm-way-283542331",
+   "name": "EcoSort",
+   "address": "3425 East 17th Avenue",
+   "city": "Eugene",
+   "zip": "97403",
+   "lat": 44.0411254,
+   "lng": -123.0432956,
+   "phone": "",
+   "website": "https://www.ecosort.com/",
+   "email": "",
+   "hours": "Mo-Fr 08:00-17:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "metals_scrap",
+    "yard_debris"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "olcc-0107",
    "name": "El Torito Meat Market",
    "address": "1333 W 7th Ave",
    "city": "Eugene",
-   "zip": "97402",
+   "zip": "",
    "lat": 44.052212775827,
    "lng": -123.113047425404,
    "phone": "",
@@ -6857,7 +10521,7 @@
    "name": "Eugene Grocery Outlet",
    "address": "2060 River Rd",
    "city": "Eugene",
-   "zip": "97404",
+   "zip": "",
    "lat": 44.095103206684,
    "lng": -123.127907562335,
    "phone": "",
@@ -6906,7 +10570,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -6914,10 +10580,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 6/16/2014",
+   "notes": "Approved 6/16/2014; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -7039,23 +10706,25 @@
    "address": "3100 E 17th Ave",
    "city": "Eugene",
    "zip": "97403",
-   "lat": 44.04301047894,
-   "lng": -123.045466766734,
-   "phone": "",
-   "website": "",
-   "email": "",
-   "hours": "",
+   "lat": 44.0422772,
+   "lng": -123.0466951,
+   "phone": "+1 541 682 4120",
+   "website": "https://www.lanecounty.org/government/county_departments/public_works/waste_management",
+   "email": "wastemgmt@lanecountyor.gov",
+   "hours": "Mo-Sa 08:00-18:00; Su 08:00-17:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -7429,23 +11098,25 @@
    "address": "245 Jackson St",
    "city": "Eugene",
    "zip": "97402",
-   "lat": 44.05714853805,
-   "lng": -123.107857173781,
-   "phone": "",
-   "website": "",
-   "email": "",
-   "hours": "",
+   "lat": 44.0571024,
+   "lng": -123.1054967,
+   "phone": "+1 541 686 2366",
+   "website": "https://www.nextsteprecycling.org/recycling-services/",
+   "email": "learnmore@nextsteprecycling.org",
+   "hours": "Mo-Fr 08:30-14:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -7589,7 +11260,7 @@
    "name": "Smart Foodservice #533",
    "address": "4214 W 5th Ave",
    "city": "Eugene",
-   "zip": "97402",
+   "zip": "",
    "lat": 44.05439978292,
    "lng": -123.163749870683,
    "phone": "",
@@ -7724,11 +11395,38 @@
    "deposit_labels": []
   },
   {
+   "id": "osm-way-1125949110",
+   "name": "Staton Metal Recycling",
+   "address": "85386 Highway 99 South",
+   "city": "Eugene",
+   "zip": "97405",
+   "lat": 43.9817978,
+   "lng": -123.0115407,
+   "phone": "+1 541 726 9422;+1 541 744 1303",
+   "website": "https://www.statonco.com/",
+   "email": "info@statonco.com",
+   "hours": "Mo-Fr 08:00-16:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "olcc-0127",
    "name": "Sunrise Asian Food Market",
    "address": "70 W 29th Ave",
    "city": "Eugene",
-   "zip": "97405",
+   "zip": "",
    "lat": 44.026128378992,
    "lng": -123.093650292285,
    "phone": "",
@@ -7759,7 +11457,7 @@
    "name": "Super Supplements",
    "address": "391 Coburg Rd",
    "city": "Eugene",
-   "zip": "97401",
+   "zip": "",
    "lat": 44.066912353559,
    "lng": -123.072548331171,
    "phone": "",
@@ -8303,7 +12001,7 @@
    "name": "Dollar Tree #2349",
    "address": "2828 Pacific Ave",
    "city": "Forest Grove",
-   "zip": "97116",
+   "zip": "",
    "lat": 45.520138708255,
    "lng": -123.09578943173,
    "phone": "",
@@ -8352,7 +12050,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -8360,10 +12060,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 6/30/2016",
+   "notes": "Approved 6/30/2016; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -8756,7 +12457,7 @@
    "name": "Cartwright's Valley Meat Co",
    "address": "825 Union Ave",
    "city": "Grants Pass",
-   "zip": "97527",
+   "zip": "",
    "lat": 42.421837577438,
    "lng": -123.346860263724,
    "phone": "",
@@ -8821,7 +12522,7 @@
    "name": "Dollar Tree #1370",
    "address": "1200 NW 6th St",
    "city": "Grants Pass",
-   "zip": "97526",
+   "zip": "",
    "lat": 42.450573919922,
    "lng": -123.322623217982,
    "phone": "",
@@ -8852,7 +12553,7 @@
    "name": "Dollar Tree #2945",
    "address": "320 NE Agness Ave",
    "city": "Grants Pass",
-   "zip": "97526",
+   "zip": "",
    "lat": 42.435122770944,
    "lng": -123.298097619938,
    "phone": "",
@@ -8883,7 +12584,7 @@
    "name": "Fred Meyer #126",
    "address": "1101 Grans Pass Pkwy",
    "city": "Grants Pass",
-   "zip": "97526",
+   "zip": "",
    "lat": 42.436807869677,
    "lng": -123.307637506308,
    "phone": "",
@@ -8999,7 +12700,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -9007,10 +12710,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 10/7/2015",
+   "notes": "Approved 10/7/2015; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -9353,7 +13057,7 @@
    "name": "Cost Plus World Market #6141",
    "address": "989 NW 12th St",
    "city": "Gresham",
-   "zip": "97030",
+   "zip": "",
    "lat": 45.505958138749,
    "lng": -122.442355953675,
    "phone": "",
@@ -9384,7 +13088,7 @@
    "name": "Dick's Sporting Goods #677",
    "address": "700 NW Eastman Parkway",
    "city": "Gresham",
-   "zip": "97030",
+   "zip": "",
    "lat": 45.502530870559,
    "lng": -122.436008052648,
    "phone": "",
@@ -9415,7 +13119,7 @@
    "name": "Discounts Plus",
    "address": "211 NE Roberts Ave",
    "city": "Gresham",
-   "zip": "97030",
+   "zip": "",
    "lat": 45.49906089658,
    "lng": -122.429731038067,
    "phone": "",
@@ -9446,7 +13150,7 @@
    "name": "Dollar Tree #2462",
    "address": "2117 NE Burnside Rd",
    "city": "Gresham",
-   "zip": "97030",
+   "zip": "",
    "lat": 45.499213410872,
    "lng": -122.41104728754,
    "phone": "",
@@ -9477,7 +13181,7 @@
    "name": "Dollar Tree #8813",
    "address": "470 NW Eastman Parkway",
    "city": "Gresham",
-   "zip": "97030",
+   "zip": "",
    "lat": 45.501019015986,
    "lng": -122.436065004068,
    "phone": "",
@@ -9502,6 +13206,33 @@
    "deposit_labels": [
     "Retailer: up to 144 containers/day"
    ]
+  },
+  {
+   "id": "osm-node-14225561145",
+   "name": "Dumpster Rental Gresham",
+   "address": "510 Northeast Roberts Avenue",
+   "city": "Gresham",
+   "zip": "97030",
+   "lat": 45.5011904,
+   "lng": -122.4293742,
+   "phone": "+1-971-571-7248",
+   "website": "https://www.dumpsterrentalgresham.com",
+   "email": "",
+   "hours": "Mo-Fr 08:00-18:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
   },
   {
    "id": "bd-33",
@@ -9623,7 +13354,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -9631,10 +13364,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 8/23/2013",
+   "notes": "Approved 8/23/2013; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -9845,7 +13579,7 @@
    "name": "Trader Joe's #276",
    "address": "2083 NE Burnside",
    "city": "Gresham",
-   "zip": "97030",
+   "zip": "",
    "lat": 45.499479435866,
    "lng": -122.411341658085,
    "phone": "",
@@ -10347,7 +14081,7 @@
    "name": "McKays Market #29",
    "address": "16261 US-101",
    "city": "Harbor (Brookings)",
-   "zip": "97415",
+   "zip": "",
    "lat": 42.049586754088,
    "lng": -124.258842774395,
    "phone": "",
@@ -10432,6 +14166,35 @@
    "deposit_labels": []
   },
   {
+   "id": "osm-way-985172301",
+   "name": "BottleDrop Redemption Center",
+   "address": "740 West Herminston Avenue",
+   "city": "Herminston",
+   "zip": "97838",
+   "lat": 45.8410784,
+   "lng": -119.3017531,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-236",
    "name": "Bi-Mart #655",
    "address": "200 South 1st Pl",
@@ -10470,7 +14233,7 @@
    "name": "Dollar Tree #1839",
    "address": "880 S Hwy 395",
    "city": "Hermiston",
-   "zip": "97838",
+   "zip": "",
    "lat": 45.834217461801,
    "lng": -119.286555926513,
    "phone": "",
@@ -10711,7 +14474,7 @@
    "name": "Bi-Mart #618",
    "address": "2075 SE Tualatin Valley Highway",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.506911172169,
    "lng": -122.96134434761,
    "phone": "",
@@ -10742,7 +14505,7 @@
    "name": "BottleDrop Redemption Center - Hillsboro",
    "address": "1500 SE 21st Ave.",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.508598067027,
    "lng": -122.961052343171,
    "phone": "",
@@ -10773,7 +14536,7 @@
    "name": "Costco #692",
    "address": "1255 NE 48th Ave",
    "city": "Hillsboro",
-   "zip": "97124",
+   "zip": "",
    "lat": 45.535359101889,
    "lng": -122.93374124706,
    "phone": "",
@@ -10804,7 +14567,7 @@
    "name": "Dollar Tree #1902",
    "address": "1400 SW Oak St",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.519665492628,
    "lng": -123.0054154949,
    "phone": "",
@@ -10835,7 +14598,7 @@
    "name": "Dollar Tree #2378",
    "address": "865 NE 25th Ave",
    "city": "Hillsboro",
-   "zip": "97124",
+   "zip": "",
    "lat": 45.529603306001,
    "lng": -122.956514274709,
    "phone": "",
@@ -10866,7 +14629,7 @@
    "name": "Dollar Tree #2985",
    "address": "2165 SE Tualatin Valley Highway",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.50643273324,
    "lng": -122.960158467531,
    "phone": "",
@@ -10897,7 +14660,7 @@
    "name": "Dollar Tree #8626",
    "address": "6215 SE Tualatin Valley Highway",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.499211324157,
    "lng": -122.91832435903,
    "phone": "",
@@ -10922,6 +14685,37 @@
    "deposit_labels": [
     "Retailer in RC zone: up to 24 containers"
    ]
+  },
+  {
+   "id": "osm-way-353081078",
+   "name": "Far West Recycling",
+   "address": "6440 Southeast Alexander Street",
+   "city": "Hillsboro",
+   "zip": "97123",
+   "lat": 45.4956433,
+   "lng": -122.915437,
+   "phone": "+1-503-255-2299",
+   "website": "",
+   "email": "info@farwestrecycling.com",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "appliances",
+    "electronics",
+    "glass",
+    "metals_scrap",
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
   },
   {
    "id": "bd-444",
@@ -11082,11 +14876,38 @@
    "deposit_labels": []
   },
   {
+   "id": "osm-way-331189695",
+   "name": "Goodwill Donation Center",
+   "address": "10738 Northeast Eider Court",
+   "city": "Hillsboro",
+   "zip": "97006",
+   "lat": 45.5308068,
+   "lng": -122.8691118,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "olcc-0183",
    "name": "Grocery Outlet - Hillsboro",
    "address": "354 S, 1st Ave",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.519413697748,
    "lng": -122.989749905309,
    "phone": "",
@@ -11148,7 +14969,7 @@
    "name": "Market of Choice #12",
    "address": "3515 SE Cornelius Pass Rd",
    "city": "Hillsboro",
-   "zip": "97124",
+   "zip": "",
    "lat": 45.545394010008,
    "lng": -122.900055530536,
    "phone": "",
@@ -11213,7 +15034,7 @@
    "name": "Safeway #0591",
    "address": "888 NE 25th Ave",
    "city": "Hillsboro",
-   "zip": "97124",
+   "zip": "",
    "lat": 45.530297742873,
    "lng": -122.956798346301,
    "phone": "",
@@ -11244,7 +15065,7 @@
    "name": "Safeway #1203",
    "address": "2525 SE Tualatin Valley Highway",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.504647090788,
    "lng": -122.955714906567,
    "phone": "",
@@ -11306,7 +15127,7 @@
    "name": "Target #T-362",
    "address": "2295 SE Tualatin Valley Highway",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.505787886789,
    "lng": -122.958553857563,
    "phone": "",
@@ -11401,7 +15222,7 @@
    "name": "Walgreens #13780",
    "address": "955 SE Baseline St",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.520033058006,
    "lng": -122.974652755498,
    "phone": "",
@@ -11432,7 +15253,7 @@
    "name": "Walgreens #6831",
    "address": "7010 NE Cornell Rd",
    "city": "Hillsboro",
-   "zip": "97124",
+   "zip": "",
    "lat": 45.535221104281,
    "lng": -122.907542210657,
    "phone": "",
@@ -11463,7 +15284,7 @@
    "name": "Walmart Neighborhood Market #2590",
    "address": "7650 NE Shaleen",
    "city": "Hillsboro",
-   "zip": "97006",
+   "zip": "",
    "lat": 45.516536847717,
    "lng": -122.898177350659,
    "phone": "",
@@ -11494,7 +15315,7 @@
    "name": "Winco Foods #28",
    "address": "1500 SW Oak St",
    "city": "Hillsboro",
-   "zip": "97123",
+   "zip": "",
    "lat": 45.519780806168,
    "lng": -123.006232462212,
    "phone": "",
@@ -12147,6 +15968,33 @@
    ]
   },
   {
+   "id": "osm-way-481313372",
+   "name": "Goodwill",
+   "address": "15595 Southwest 116th Avenue",
+   "city": "King City",
+   "zip": "97224",
+   "lat": 45.4068223,
+   "lng": -122.7969433,
+   "phone": "",
+   "website": "https://meetgoodwill.org/",
+   "email": "",
+   "hours": "09:00-20:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-173",
    "name": "King City Grocery Outlet",
    "address": "15705 SW 116th Ave",
@@ -12253,7 +16101,7 @@
    "name": "Dollar Tree #2757",
    "address": "3045 S 6th St",
    "city": "Klamath Falls",
-   "zip": "97603",
+   "zip": "",
    "lat": 42.208755188779,
    "lng": -121.751773616341,
    "phone": "",
@@ -12284,7 +16132,7 @@
    "name": "Eastside Liquor Store #1030",
    "address": "4335 S 6th St",
    "city": "Klamath Falls",
-   "zip": "97603",
+   "zip": "",
    "lat": 42.206550013971,
    "lng": -121.735637702938,
    "phone": "",
@@ -12464,7 +16312,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -12472,10 +16322,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 3/6/2015",
+   "notes": "Approved 3/6/2015; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -12491,7 +16342,7 @@
    "name": "Natural Grocers #U158",
    "address": "2800 S 6th St",
    "city": "Klamath Falls",
-   "zip": "97603",
+   "zip": "",
    "lat": 42.21056559867,
    "lng": -121.755627729965,
    "phone": "",
@@ -12653,7 +16504,7 @@
    "name": "Winco #176",
    "address": "2985 Shasta Way",
    "city": "Klamath Falls",
-   "zip": "97603",
+   "zip": "",
    "lat": 42.213876305942,
    "lng": -121.752535413158,
    "phone": "",
@@ -12823,17 +16674,47 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [],
-   "notes": "",
+   "notes": "Recycling centre",
    "sources": [
-    "BottleDrop location finder"
+    "BottleDrop location finder",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
     "Self-serve return machines"
    ]
+  },
+  {
+   "id": "osm-way-617751644",
+   "name": "Goodwill",
+   "address": "17162 Boones Ferry Road",
+   "city": "Lake Oswego",
+   "zip": "97035",
+   "lat": 45.4013866,
+   "lng": -122.7342462,
+   "phone": "",
+   "website": "https://meetgoodwill.org/",
+   "email": "",
+   "hours": "Mo-Su 10:00-19:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
   },
   {
    "id": "bd-",
@@ -13291,6 +17172,33 @@
    ]
   },
   {
+   "id": "osm-way-1196168389",
+   "name": "Schooner Creek Public Transfer Station",
+   "address": "288 South Anderson Creek Road",
+   "city": "Lincoln City",
+   "zip": "97367",
+   "lat": 44.9335129,
+   "lng": -123.9762582,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "Mo-Fr 08:00-16:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "ecy-0097",
    "name": "Madras Sanitary Service",
    "address": "1778 NW Mill St",
@@ -13508,7 +17416,7 @@
    "name": "BottleDrop Redemption Center - McMinnville",
    "address": "1250 NE Lafayette Ave",
    "city": "McMinnville",
-   "zip": "97128",
+   "zip": "",
    "lat": 45.215843129344,
    "lng": -123.184226672383,
    "phone": "",
@@ -13600,7 +17508,7 @@
    "name": "Lowe\u2019s #1693",
    "address": "1250 SW Booth Bend Rd",
    "city": "McMinnville",
-   "zip": "97128",
+   "zip": "",
    "lat": 45.192317849038,
    "lng": -123.212287595673,
    "phone": "",
@@ -13665,7 +17573,7 @@
    "name": "Natural Grocers #U182",
    "address": "448 NE Highway 99W",
    "city": "McMinnville",
-   "zip": "97128",
+   "zip": "",
    "lat": 45.222893413578,
    "lng": -123.194932947326,
    "phone": "",
@@ -13784,7 +17692,7 @@
    "name": "Safeway #1601",
    "address": "2490 NE Highway 99W",
    "city": "McMinnville",
-   "zip": "97128",
+   "zip": "",
    "lat": 45.228587015205,
    "lng": -123.173283254026,
    "phone": "",
@@ -13882,7 +17790,7 @@
    "name": "Walmart #1843",
    "address": "2375 NE Highway 99W",
    "city": "McMinnville",
-   "zip": "97128",
+   "zip": "",
    "lat": 45.228721165288,
    "lng": -123.173229401025,
    "phone": "",
@@ -13972,6 +17880,34 @@
    "deposit_labels": []
   },
   {
+   "id": "osm-way-1387070115",
+   "name": "AfterBits Electronic Recycling",
+   "address": "247 East Barnett Avenue",
+   "city": "Medford",
+   "zip": "97501",
+   "lat": 42.3186603,
+   "lng": -122.8612264,
+   "phone": "+1-541-444-3322",
+   "website": "https://www.afterbits.com/",
+   "email": "support@afterbits.com",
+   "hours": "Mo-Fr 09:00-17:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "batteries",
+    "electronics"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-999410016",
    "name": "Albertsons Medford (East) - 3508",
    "address": "910 N Phoenix Rd",
@@ -13990,12 +17926,15 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [],
-   "notes": "",
+   "notes": "Recycling centre",
    "sources": [
-    "BottleDrop location finder"
+    "BottleDrop location finder",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -14241,7 +18180,7 @@
    "name": "Dollar Tree #1371",
    "address": "2349 W Main St",
    "city": "Medford",
-   "zip": "97501",
+   "zip": "",
    "lat": 42.323585034117,
    "lng": -122.900358824757,
    "phone": "",
@@ -14303,7 +18242,7 @@
    "name": "Dollar Tree #1379",
    "address": "1050 Biddle Rd",
    "city": "Medford",
-   "zip": "97504",
+   "zip": "",
    "lat": 42.339508916273,
    "lng": -122.872150309099,
    "phone": "",
@@ -14334,7 +18273,7 @@
    "name": "Dollar Tree #3790",
    "address": "257 E Barnett Rd Ste 100",
    "city": "Medford",
-   "zip": "97501",
+   "zip": "",
    "lat": 42.315821729137,
    "lng": -122.860807756592,
    "phone": "",
@@ -14563,7 +18502,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -14571,10 +18512,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 9/3/2014",
+   "notes": "Approved 9/3/2014; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -14624,7 +18566,7 @@
    "name": "OK Market",
    "address": "1202 N Riverside",
    "city": "Medford",
-   "zip": "97501",
+   "zip": "",
    "lat": 42.338079061446,
    "lng": -122.875810464811,
    "phone": "",
@@ -15219,7 +19161,7 @@
    "name": "Dollar Tree #1843",
    "address": "10894 SE Oak St",
    "city": "Milwaukie",
-   "zip": "97222",
+   "zip": "",
    "lat": 45.444897719646,
    "lng": -122.628213275307,
    "phone": "",
@@ -15366,6 +19308,33 @@
    ]
   },
   {
+   "id": "osm-node-5255355924",
+   "name": "McFarlane's Bark Inc",
+   "address": "13345 Southeast Johnson Road",
+   "city": "Milwaukie",
+   "zip": "97222",
+   "lat": 45.4268994,
+   "lng": -122.5832149,
+   "phone": "+1 503 659 4240",
+   "website": "https://www.mcfarlanesbark.com/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-ML",
    "name": "Milwaukie Redemption Center",
    "address": "6100 SE King Rd",
@@ -15388,7 +19357,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -15396,10 +19367,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 10/4/2016",
+   "notes": "Approved 10/4/2016; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -15415,7 +19387,7 @@
    "name": "New Seasons Milwaukie",
    "address": "10830 SE Oak St",
    "city": "Milwaukie",
-   "zip": "97222",
+   "zip": "",
    "lat": 45.444910108118,
    "lng": -122.628201070336,
    "phone": "",
@@ -15542,7 +19514,7 @@
    "name": "Trader Joe's #275",
    "address": "15574 SE McLoughlin Blvd",
    "city": "Milwaukie",
-   "zip": "97267",
+   "zip": "",
    "lat": 45.410275604847,
    "lng": -122.627377399401,
    "phone": "",
@@ -16108,7 +20080,7 @@
    "name": "Dollar Tree #2484",
    "address": "44 S Coast Hwy",
    "city": "Newport",
-   "zip": "97365",
+   "zip": "",
    "lat": 44.635478912989,
    "lng": -124.053437122298,
    "phone": "",
@@ -16288,7 +20260,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -16296,10 +20270,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 2/5/2018",
+   "notes": "Approved 2/5/2018; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -16315,7 +20290,7 @@
    "name": "Safeway #378",
    "address": "2220 N Coast Hey",
    "city": "Newport",
-   "zip": "97365",
+   "zip": "",
    "lat": 44.65267558723,
    "lng": -124.052919696766,
    "phone": "",
@@ -16654,23 +20629,25 @@
    "address": "48977 Kitson Springs Road",
    "city": "Oakridge",
    "zip": "97463",
-   "lat": 43.721237821959,
-   "lng": -122.431465136403,
+   "lat": 43.7264811,
+   "lng": -122.4303541,
    "phone": "",
    "website": "",
    "email": "",
-   "hours": "",
+   "hours": "Nov-Mar We-Sa 08:00-18:00; Apr-Sep We-Sa 09:00-17:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -16808,7 +20785,7 @@
    "name": "Albertson\u2019s #131",
    "address": "1410 West Park Plaza",
    "city": "Ontario",
-   "zip": "97914",
+   "zip": "",
    "lat": 44.024708288653,
    "lng": -116.985505506311,
    "phone": "",
@@ -16869,11 +20846,40 @@
    ]
   },
   {
+   "id": "osm-way-511707064",
+   "name": "BottleDrop Express",
+   "address": "325 Northeast Goodfellow Lane",
+   "city": "Ontario",
+   "zip": "97914",
+   "lat": 44.0277895,
+   "lng": -116.9443494,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "olcc-0293",
    "name": "Dollar General #24464",
    "address": "2079 SW 4th Ave",
    "city": "Ontario",
-   "zip": "97914",
+   "zip": "",
    "lat": 44.024899275897,
    "lng": -116.99508662978,
    "phone": "",
@@ -16904,7 +20910,7 @@
    "name": "Dollar Tree #3727",
    "address": "184 East Lane",
    "city": "Ontario",
-   "zip": "97914",
+   "zip": "",
    "lat": 44.022849850311,
    "lng": -116.940355337391,
    "phone": "",
@@ -16935,7 +20941,7 @@
    "name": "Farmers Supply Co-op",
    "address": "514 SW 4th Ave",
    "city": "Ontario",
-   "zip": "97914",
+   "zip": "",
    "lat": 44.024251593776,
    "lng": -116.971511444371,
    "phone": "",
@@ -16966,7 +20972,7 @@
    "name": "Love's Travel Stop #372",
    "address": "1041 NW Washington Ave",
    "city": "Ontario",
-   "zip": "97914",
+   "zip": "",
    "lat": 44.044036874248,
    "lng": -116.97657257426,
    "phone": "",
@@ -17375,23 +21381,25 @@
    "address": "2001 Washington St",
    "city": "Oregon City",
    "zip": "97045",
-   "lat": 45.369404371444,
-   "lng": -122.590951726696,
-   "phone": "",
-   "website": "",
+   "lat": 45.3713379,
+   "lng": -122.5887175,
+   "phone": "+1-503-234-3000",
+   "website": "https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-oregon-city",
    "email": "",
-   "hours": "",
+   "hours": "Mo-Su 07:00-19:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -17453,7 +21461,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -17461,10 +21471,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 6/22/10",
+   "notes": "Approved 6/22/10; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -17690,7 +21701,7 @@
    "name": "Safeway #1642",
    "address": "201 SW 20th St",
    "city": "Pendleton",
-   "zip": "97801",
+   "zip": "",
    "lat": 45.666859250548,
    "lng": -118.806248246937,
    "phone": "",
@@ -17744,11 +21755,38 @@
    "deposit_labels": []
   },
   {
+   "id": "osm-way-1510393822",
+   "name": "Tribal Environmental Refuse Facility",
+   "address": "72292 South Market Road",
+   "city": "Pendleton",
+   "zip": "97801",
+   "lat": 45.6420668,
+   "lng": -118.6946037,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "olcc-0546",
    "name": "Rays Food Place #55",
    "address": "1555 Oregon Street",
    "city": "Port Orford",
-   "zip": "97465",
+   "zip": "",
    "lat": 42.750861181915,
    "lng": -124.497448403929,
    "phone": "",
@@ -18164,6 +22202,36 @@
    ]
   },
   {
+   "id": "osm-way-41499658",
+   "name": "BottleDrop Redemption Center",
+   "address": "1176 North Hayden Meadows Drive",
+   "city": "Portland",
+   "zip": "97217",
+   "lat": 45.5922768,
+   "lng": -122.6778781,
+   "phone": "",
+   "website": "https://www.bottledropcenters.com/location/delta-park-redemption-center/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap",
+    "plastics"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-220",
    "name": "Cash & Carry #537",
    "address": "910 N Hayden Meadows Dr",
@@ -18354,6 +22422,36 @@
    "deposit_labels": [
     "Retailer in RC zone: may refuse returns"
    ]
+  },
+  {
+   "id": "osm-way-482738258",
+   "name": "Far West Recycling",
+   "address": "4930 Southeast 26th Avenue",
+   "city": "Portland",
+   "zip": "97202",
+   "lat": 45.4876741,
+   "lng": -122.6390585,
+   "phone": "+1-503-238-1640",
+   "website": "https://www.farwestrecycling.com/",
+   "email": "",
+   "hours": "08:00-16:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "glass",
+    "metals_scrap",
+    "paper_cardboard",
+    "plastics"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
   },
   {
    "id": "bd-250",
@@ -18780,23 +22878,25 @@
    "address": "1731 SE 10th Ave",
    "city": "Portland",
    "zip": "97214",
-   "lat": 45.51055175147,
-   "lng": -122.655799084404,
+   "lat": 45.5103494,
+   "lng": -122.655978,
    "phone": "",
-   "website": "",
+   "website": "https://www.freegeek.org/",
    "email": "",
-   "hours": "",
+   "hours": "Tu-Sa 10:00-18:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
+    "appliances",
     "electronics"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -18824,7 +22924,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -18832,10 +22934,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 2/10/21",
+   "notes": "Approved 2/10/21; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -18879,23 +22982,26 @@
    "address": "7635 SW Barbur Blvd",
    "city": "Portland",
    "zip": "97219",
-   "lat": 45.469400503938,
-   "lng": -122.691333907951,
+   "lat": 45.4695233,
+   "lng": -122.6916264,
    "phone": "",
-   "website": "",
+   "website": "https://www.goodwill.org/",
    "email": "",
-   "hours": "",
+   "hours": "09:00-20:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "appliances",
+    "electronics",
+    "textiles"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -19085,6 +23191,33 @@
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
     "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-338279698",
+   "name": "Goodwill Donation Center",
+   "address": "5431 Southwest Beaverton Hillsdale Highway",
+   "city": "Portland",
+   "zip": "97221",
+   "lat": 45.487837,
+   "lng": -122.7337004,
+   "phone": "",
+   "website": "https://www.goodwill.org/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "textiles"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -19285,23 +23418,25 @@
    "address": "6161 NW 61st Ave",
    "city": "Portland",
    "zip": "97210",
-   "lat": 45.565106290416,
-   "lng": -122.748873456358,
+   "lat": 45.5678851,
+   "lng": -122.7475887,
    "phone": "",
-   "website": "",
+   "website": "https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland",
    "email": "",
-   "hours": "",
+   "hours": "08:00-17:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -19776,48 +23911,6 @@
    ]
   },
   {
-   "id": "bd-999260801",
-   "name": "Q.F.C. #206",
-   "address": "6411 SE Milwaukie",
-   "city": "Portland",
-   "zip": "97202",
-   "lat": 45.4762993,
-   "lng": -122.6491336,
-   "phone": "",
-   "website": "https://bottledrop.com/location/q-f-c-206/",
-   "email": "",
-   "hours": "8am - 8pm daily",
-   "deposit_types": [
-    "bottledrop_plus",
-    "dealer_redemption_center",
-    "green_bag_drop",
-    "self_serve_machine"
-   ],
-   "deposit_acceptance": "Accepts bag drop-offs and 24 containers per person per day by hand count or machine, 8AM-8PM",
-   "zone": "",
-   "near_redemption_center": "",
-   "materials": [
-    "beverage_containers"
-   ],
-   "services": [
-    "Buy Green Bags",
-    "Get account card",
-    "Withdraw BottleDrop account cash"
-   ],
-   "notes": "",
-   "sources": [
-    "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
-   ],
-   "last_verified": "2026-12-08",
-   "deposit_labels": [
-    "BottleDrop Plus (20% more for bag returns)",
-    "Dealer Redemption Center (bag drop + 24 containers)",
-    "Green/Blue Bag drop",
-    "Self-serve return machines"
-   ]
-  },
-  {
    "id": "bd-277",
    "name": "QFC #202",
    "address": "7525 SW Barnes Rd",
@@ -19891,6 +23984,48 @@
     "BottleDrop Plus (20% more for bag returns)",
     "Dealer Redemption Center (bag drop + 24 containers)",
     "Green/Blue Bag drop"
+   ]
+  },
+  {
+   "id": "bd-512",
+   "name": "QFC Sellwood - BottleDrop Dealer Redemption Center",
+   "address": "6411 SE Milwaukie Ave",
+   "city": "Portland",
+   "zip": "97202",
+   "lat": 45.476156,
+   "lng": -122.649395,
+   "phone": "",
+   "website": "https://bottledrop.com/location/qfc-sellwood/",
+   "email": "",
+   "hours": "8am - 8pm daily",
+   "deposit_types": [
+    "bottledrop_plus",
+    "dealer_redemption_center",
+    "green_bag_drop",
+    "self_serve_machine"
+   ],
+   "deposit_acceptance": "Accepts bag drop-offs and 24 containers per person per day by hand count or machine, 8AM-8PM",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers"
+   ],
+   "services": [
+    "Buy Green Bags",
+    "Get account card",
+    "Withdraw BottleDrop account cash"
+   ],
+   "notes": "",
+   "sources": [
+    "BottleDrop location finder",
+    "OLCC redemption center list (revised 11/14/2026)"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": [
+    "BottleDrop Plus (20% more for bag returns)",
+    "Dealer Redemption Center (bag drop + 24 containers)",
+    "Green/Blue Bag drop",
+    "Self-serve return machines"
    ]
   },
   {
@@ -21100,7 +25235,7 @@
    "name": "99 Market",
    "address": "10544 SE Washington St",
    "city": "Portland Glisan",
-   "zip": "97216",
+   "zip": "",
    "lat": 45.518270985816,
    "lng": -122.555749060987,
    "phone": "",
@@ -21131,7 +25266,7 @@
    "name": "Dollar Tree #2338",
    "address": "10534 SE Washington St",
    "city": "Portland Glisan",
-   "zip": "97216",
+   "zip": "",
    "lat": 45.51827117016,
    "lng": -122.555821580898,
    "phone": "",
@@ -21162,7 +25297,7 @@
    "name": "Dollar Tree #5227",
    "address": "1614 NE 122nd Ave",
    "city": "Portland Glisan",
-   "zip": "97230",
+   "zip": "",
    "lat": 45.53468257912,
    "lng": -122.537546344643,
    "phone": "",
@@ -21193,7 +25328,7 @@
    "name": "Dollar Tree #7285",
    "address": "3532 SE 122nd Ave",
    "city": "Portland Glisan",
-   "zip": "97236",
+   "zip": "",
    "lat": 45.496783054821,
    "lng": -122.537576643869,
    "phone": "",
@@ -21224,7 +25359,7 @@
    "name": "Hong Phat Food Center",
    "address": "101 SE 82nd Ave",
    "city": "Portland Glisan",
-   "zip": "97216",
+   "zip": "",
    "lat": 45.521936701104,
    "lng": -122.579139313491,
    "phone": "",
@@ -21255,7 +25390,7 @@
    "name": "Namaste Indian Bazaar",
    "address": "10306 NE Halsey St",
    "city": "Portland Glisan",
-   "zip": "97220",
+   "zip": "",
    "lat": 45.533475912809,
    "lng": -122.55659761691,
    "phone": "",
@@ -21286,7 +25421,7 @@
    "name": "Su Casa Super Mercado",
    "address": "16100 SE Stark",
    "city": "Portland Glisan",
-   "zip": "97233",
+   "zip": "",
    "lat": 45.519100494184,
    "lng": -122.497106510939,
    "phone": "",
@@ -21317,7 +25452,7 @@
    "name": "Target #T-1419",
    "address": "9800 SE Washington St",
    "city": "Portland Glisan",
-   "zip": "97216",
+   "zip": "",
    "lat": 45.518265244808,
    "lng": -122.562226447937,
    "phone": "",
@@ -21348,7 +25483,7 @@
    "name": "Walgreens #3925",
    "address": "3 NE 82nd Ave",
    "city": "Portland Glisan",
-   "zip": "97220",
+   "zip": "",
    "lat": 45.522852084248,
    "lng": -122.579137516485,
    "phone": "",
@@ -21406,7 +25541,7 @@
    "name": "Ericksons Thriftway",
    "address": "315 NW 3rd Street",
    "city": "Prineville",
-   "zip": "97754",
+   "zip": "",
    "lat": 44.30300333332,
    "lng": -120.849763049057,
    "phone": "",
@@ -21533,7 +25668,7 @@
    "name": "Dollar Tree #1989",
    "address": "2925 S Hwy 97 Ste 106",
    "city": "Redmond",
-   "zip": "97756",
+   "zip": "",
    "lat": 44.248936886693,
    "lng": -121.186863255805,
    "phone": "",
@@ -21627,7 +25762,7 @@
    "name": "Lowe's #2865",
    "address": "1313 SW Canal Blvd",
    "city": "Redmond",
-   "zip": "97756",
+   "zip": "",
    "lat": 44.263024115299,
    "lng": -121.178898895134,
    "phone": "",
@@ -21771,7 +25906,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -21779,10 +25916,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 6/13/2014",
+   "notes": "Approved 6/13/2014; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -21831,7 +25969,7 @@
    "name": "Safeway #1665",
    "address": "1705 Hwy 97",
    "city": "Redmond",
-   "zip": "97756",
+   "zip": "",
    "lat": 44.260781337721,
    "lng": -121.178563814545,
    "phone": "",
@@ -21862,7 +26000,7 @@
    "name": "The Trails 76 Gas Station",
    "address": "3709 SW 21st Place",
    "city": "Redmond",
-   "zip": "97756",
+   "zip": "",
    "lat": 44.242043940232,
    "lng": -121.19101626112,
    "phone": "",
@@ -22187,7 +26325,7 @@
    "name": "Dollar Tree #2198",
    "address": "780 NW Garden Valley",
    "city": "Roseburg",
-   "zip": "97471",
+   "zip": "",
    "lat": 43.227894618539,
    "lng": -123.364393861505,
    "phone": "",
@@ -22218,7 +26356,7 @@
    "name": "Douglas Co Farmers Co-op",
    "address": "3171 NE Stephens St",
    "city": "Roseburg",
-   "zip": "97470",
+   "zip": "",
    "lat": 43.245573846599,
    "lng": -123.352744350647,
    "phone": "",
@@ -22285,7 +26423,7 @@
    "name": "Lowe's #1741",
    "address": "3300 NW Aviation Dr",
    "city": "Roseburg",
-   "zip": "97470",
+   "zip": "",
    "lat": 43.25006004834,
    "lng": -123.357128603082,
    "phone": "",
@@ -22394,7 +26532,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -22402,10 +26542,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 3/8/2017",
+   "notes": "Approved 3/8/2017; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -22593,7 +26734,7 @@
    "name": "Winco #172",
    "address": "2757 NW Stewart Parkway",
    "city": "Roseburg",
-   "zip": "97471",
+   "zip": "",
    "lat": 43.240041985345,
    "lng": -123.365420291051,
    "phone": "",
@@ -22644,6 +26785,33 @@
    "notes": "",
    "sources": [
     "BottleDrop location finder"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
+   "id": "osm-way-868881463",
+   "name": "Hudson Garbage Service",
+   "address": "2115 Gable Road",
+   "city": "Saint Helens",
+   "zip": "97051",
+   "lat": 45.8461577,
+   "lng": -122.820971,
+   "phone": "+1-503-397-1534",
+   "website": "https://www.hudsongarbage.com/",
+   "email": "",
+   "hours": "Mo-Fr 08:00-16:30",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -22819,6 +26987,33 @@
    ]
   },
   {
+   "id": "osm-way-769167662",
+   "name": "D&O Garbage Service",
+   "address": "1140 Boone Road Southeast",
+   "city": "Salem",
+   "zip": "",
+   "lat": 44.8825846,
+   "lng": -123.0321722,
+   "phone": "",
+   "website": "https://dogarbage.com/recycle-deposit-24-hour-drop-sites/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "general_recycling"
+   ],
+   "services": [],
+   "notes": "",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-21",
    "name": "Fred Meyer East Salem - 090",
    "address": "3740 Market NW",
@@ -22918,7 +27113,9 @@
    "zone": "Low Impact Zone (0 - 3.0 miles radius from RC)",
    "near_redemption_center": "Salem South",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -22928,7 +27125,8 @@
    "notes": "Bag drop facility 7AM-10PM",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -23127,7 +27325,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -23135,10 +27335,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 6/28/2013",
+   "notes": "Approved 6/28/2013; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -23215,51 +27416,6 @@
    "last_verified": "2026-12-08",
    "deposit_labels": [
     "Retailer in RC zone: may refuse returns"
-   ]
-  },
-  {
-   "id": "bd-NE",
-   "name": "NE Salem Redemption Center",
-   "address": "1880 Commercial St NE",
-   "city": "Salem",
-   "zip": "97302",
-   "lat": 44.957145690918,
-   "lng": -123.03231048584,
-   "phone": "",
-   "website": "https://bottledrop.com/location/northeast-salem-redemption-center/",
-   "email": "",
-   "hours": "8am - 6pm daily",
-   "deposit_types": [
-    "bottledrop_plus",
-    "full_service_redemption_center",
-    "green_bag_drop",
-    "hand_count",
-    "self_serve_machine"
-   ],
-   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
-   "zone": "",
-   "near_redemption_center": "",
-   "materials": [
-    "beverage_containers"
-   ],
-   "services": [
-    "Buy Green Bags",
-    "Get account card",
-    "Pick up Blue Bags",
-    "Withdraw BottleDrop account cash"
-   ],
-   "notes": "Approved 7/15/2015",
-   "sources": [
-    "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
-   ],
-   "last_verified": "2026-12-08",
-   "deposit_labels": [
-    "BottleDrop Plus (20% more for bag returns)",
-    "Full-service BottleDrop Redemption Center",
-    "Green/Blue Bag drop",
-    "Hand count available",
-    "Self-serve return machines"
    ]
   },
   {
@@ -23650,10 +27806,10 @@
    "address": "3250 Deer Park Drive SE",
    "city": "Salem",
    "zip": "97317",
-   "lat": 44.89998625574,
-   "lng": -122.939804582443,
+   "lat": 44.8967129,
+   "lng": -122.9395587,
    "phone": "",
-   "website": "",
+   "website": "https://www.co.marion.or.us/PW/ES/disposal/Pages/skrts.aspx",
    "email": "",
    "hours": "",
    "deposit_types": [],
@@ -23661,12 +27817,14 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -23705,6 +27863,54 @@
    "deposit_labels": [
     "BottleDrop Plus (20% more for bag returns)",
     "Retailer in RC zone: may refuse returns"
+   ]
+  },
+  {
+   "id": "bd-SS",
+   "name": "Salem Redemption Center",
+   "address": "4815 Commercial St SE",
+   "city": "Salem",
+   "zip": "97302",
+   "lat": 44.885833740234,
+   "lng": -123.03359222412,
+   "phone": "",
+   "website": "https://bottledrop.com/location/salem-redemption-center/",
+   "email": "",
+   "hours": "8am - 6pm daily",
+   "deposit_types": [
+    "bottledrop_plus",
+    "full_service_redemption_center",
+    "green_bag_drop",
+    "hand_count",
+    "self_serve_machine"
+   ],
+   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [
+    "Buy Green Bags",
+    "Get account card",
+    "Pick up Blue Bags",
+    "Withdraw BottleDrop account cash"
+   ],
+   "notes": "Approved 12/13/2011; Recycling centre",
+   "sources": [
+    "BottleDrop location finder",
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": [
+    "BottleDrop Plus (20% more for bag returns)",
+    "Full-service BottleDrop Redemption Center",
+    "Green/Blue Bag drop",
+    "Hand count available",
+    "Self-serve return machines"
    ]
   },
   {
@@ -24203,7 +28409,7 @@
    "name": "Dick's Sporting Goods #674",
    "address": "275 Lancaster Dr NE",
    "city": "Salem Lancaster",
-   "zip": "97301",
+   "zip": "",
    "lat": 44.931123587686,
    "lng": -122.983336574288,
    "phone": "",
@@ -24234,7 +28440,7 @@
    "name": "Dollar Tree #1745",
    "address": "2789 Lancaster Dr NE",
    "city": "Salem Lancaster",
-   "zip": "97305",
+   "zip": "",
    "lat": 44.962414804988,
    "lng": -122.983640981169,
    "phone": "",
@@ -24265,7 +28471,7 @@
    "name": "Dollar Tree #8772",
    "address": "803 Lancaster Dr NE",
    "city": "Salem Lancaster",
-   "zip": "97301",
+   "zip": "",
    "lat": 44.940729839437,
    "lng": -122.983149784319,
    "phone": "",
@@ -24327,7 +28533,7 @@
    "name": "El Torito Supermarket",
    "address": "628 Lancaster Dr NE",
    "city": "Salem Lancaster",
-   "zip": "97301",
+   "zip": "",
    "lat": 44.938526284906,
    "lng": -122.98293284172,
    "phone": "",
@@ -24358,7 +28564,7 @@
    "name": "Walmart #1784",
    "address": "3025 Lancaster Dr NE",
    "city": "Salem Lancaster",
-   "zip": "97305",
+   "zip": "",
    "lat": 44.964565450889,
    "lng": -122.983606711064,
    "phone": "",
@@ -24389,7 +28595,7 @@
    "name": "Wheeler Dealer",
    "address": "3011 Market St NE",
    "city": "Salem Lancaster",
-   "zip": "97301",
+   "zip": "",
    "lat": 44.950207803887,
    "lng": -122.997664329301,
    "phone": "",
@@ -24416,11 +28622,45 @@
    ]
   },
   {
+   "id": "olcc-0378",
+   "name": "BottleDrop Redemption Center - Salem Northeast",
+   "address": "1880 Commercial St NE",
+   "city": "Salem Northeast",
+   "zip": "",
+   "lat": 44.9570156,
+   "lng": -123.0323829,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "Apr-Sep 08:00-19:00; Oct-Mar 08:00-18:00; Dec 24 08:00-16:00; Dec 25 off; Dec 31 08:00-16:00; Jan 01 off",
+   "deposit_types": [
+    "full_service_redemption_center"
+   ],
+   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Approved 7/15/2015; Recycling centre; Listed by OLCC but not on BottleDrop's finder, verify before visiting",
+   "sources": [
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": [
+    "Full-service BottleDrop Redemption Center"
+   ]
+  },
+  {
    "id": "olcc-0391",
    "name": "Dollar Tree #1900",
    "address": "2927 Broadway NE #120",
    "city": "Salem Northeast",
-   "zip": "97303",
+   "zip": "",
    "lat": 44.969913816883,
    "lng": -123.028596889991,
    "phone": "",
@@ -24482,7 +28722,7 @@
    "name": "Battlecreek Liquor Outlet #1198",
    "address": "5107 Commercial St SE",
    "city": "Salem South",
-   "zip": "97306",
+   "zip": "",
    "lat": 44.880804024101,
    "lng": -123.029550826435,
    "phone": "",
@@ -24509,42 +28749,11 @@
    ]
   },
   {
-   "id": "olcc-0393",
-   "name": "BottleDrop Redemption Center - Salem South",
-   "address": "4815 Commercial St SE",
-   "city": "Salem South",
-   "zip": "97302",
-   "lat": 44.886090685097,
-   "lng": -123.032677425036,
-   "phone": "",
-   "website": "",
-   "email": "",
-   "hours": "",
-   "deposit_types": [
-    "full_service_redemption_center"
-   ],
-   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
-   "zone": "",
-   "near_redemption_center": "",
-   "materials": [
-    "beverage_containers"
-   ],
-   "services": [],
-   "notes": "Approved 12/13/2011; Listed by OLCC but not on BottleDrop's finder, verify before visiting",
-   "sources": [
-    "OLCC redemption center list (revised 11/14/2026)"
-   ],
-   "last_verified": "2026-12-08",
-   "deposit_labels": [
-    "Full-service BottleDrop Redemption Center"
-   ]
-  },
-  {
    "id": "olcc-0411",
    "name": "Dollar Tree #2062",
    "address": "5080 Commercial St SE",
    "city": "Salem South",
-   "zip": "97306",
+   "zip": "",
    "lat": 44.881224473791,
    "lng": -123.029651448043,
    "phone": "",
@@ -24575,7 +28784,7 @@
    "name": "Dollar Tree #4148",
    "address": "1495 Edgewater St NW",
    "city": "Salem South",
-   "zip": "97304",
+   "zip": "",
    "lat": 44.938181844819,
    "lng": -123.063268368193,
    "phone": "",
@@ -24606,7 +28815,7 @@
    "name": "Grocery Outlet - South Salem",
    "address": "3975 Commercial St SE",
    "city": "Salem South",
-   "zip": "97302",
+   "zip": "",
    "lat": 44.899095743304,
    "lng": -123.038696675035,
    "phone": "",
@@ -24819,7 +29028,7 @@
    "name": "Fred Meyer #462",
    "address": "51501 Lower Columbia River Hwy",
    "city": "Scappoose",
-   "zip": "97056",
+   "zip": "",
    "lat": 45.742638528652,
    "lng": -122.876814247753,
    "phone": "",
@@ -25461,7 +29670,7 @@
    "name": "Chef'Store #527",
    "address": "3585 Gateway St",
    "city": "Springfield",
-   "zip": "97477",
+   "zip": "",
    "lat": 44.085804932836,
    "lng": -123.04221941869,
    "phone": "",
@@ -25492,7 +29701,7 @@
    "name": "Dollar Tree #1470",
    "address": "2090 Olympic St",
    "city": "Springfield",
-   "zip": "97477",
+   "zip": "",
    "lat": 44.05971104619,
    "lng": -122.994492337709,
    "phone": "",
@@ -25523,7 +29732,7 @@
    "name": "Dollar Tree #8513",
    "address": "1028 Harlow Rd",
    "city": "Springfield",
-   "zip": "97477",
+   "zip": "",
    "lat": 44.069695587317,
    "lng": -123.046052348478,
    "phone": "",
@@ -25675,7 +29884,7 @@
    "name": "Northgate Liquor 1195",
    "address": "1408 Mohawk Blvd",
    "city": "Springfield",
-   "zip": "97477",
+   "zip": "",
    "lat": 44.057575763505,
    "lng": -123.001337520595,
    "phone": "",
@@ -25794,7 +30003,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -25802,10 +30013,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 11/6/2017",
+   "notes": "Approved 11/6/2017; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -26114,23 +30326,30 @@
    "address": "1601 Railroad Avenue",
    "city": "St Helens",
    "zip": "97051",
-   "lat": 45.843486115071,
-   "lng": -122.816680645652,
-   "phone": "",
+   "lat": 45.8425865,
+   "lng": -122.8162431,
+   "phone": "+1-503-366-2613",
    "website": "",
    "email": "",
-   "hours": "",
+   "hours": "Mo-Sa 08:00-17:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "beverage_containers",
+    "electronics",
+    "glass",
+    "household_hazardous_waste",
+    "metals_scrap",
+    "motor_oil",
+    "paper_cardboard"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -26331,6 +30550,36 @@
    ]
   },
   {
+   "id": "osm-way-863107045",
+   "name": "Sunriver Recycling Center",
+   "address": "57570 Sun Eagle Lane",
+   "city": "Sunriver",
+   "zip": "97707",
+   "lat": 43.8860641,
+   "lng": -121.440545,
+   "phone": "+1-541-593-2483",
+   "website": "https://www.sunriverowners.org/departments/public-works/recycling-center",
+   "email": "",
+   "hours": "Mo-Su 08:00-20:00",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap",
+    "paper_cardboard"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-999460010",
    "name": "Priceless Foods #56",
    "address": "811 East Central",
@@ -26486,7 +30735,7 @@
    "name": "Bimart #645",
    "address": "3300 W 6th Street",
    "city": "The Dalles",
-   "zip": "97058",
+   "zip": "",
    "lat": 45.622254448123,
    "lng": -121.213137292029,
    "phone": "",
@@ -26638,6 +30887,33 @@
    "deposit_labels": []
   },
   {
+   "id": "osm-way-675584137",
+   "name": "Agilyx",
+   "address": "13240 Southwest Wall Street",
+   "city": "Tigard",
+   "zip": "97223",
+   "lat": 45.4241871,
+   "lng": -122.7612193,
+   "phone": "+1-503-217-3160",
+   "website": "https://www.agilyx.com/",
+   "email": "",
+   "hours": "",
+   "deposit_types": [],
+   "deposit_acceptance": "",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "styrofoam"
+   ],
+   "services": [],
+   "notes": "Recycling centre",
+   "sources": [
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": []
+  },
+  {
    "id": "bd-214",
    "name": "Albertsons Tigard - 3542",
    "address": "14300 SW Barrows Rd",
@@ -26780,7 +31056,7 @@
    "name": "Dick's Sporting Goods #342",
    "address": "9402 SW Washington Sq Rd",
    "city": "Tigard",
-   "zip": "97223",
+   "zip": "",
    "lat": 45.449117062094,
    "lng": -122.78295320966,
    "phone": "",
@@ -26811,7 +31087,7 @@
    "name": "Dollar Tree #3244",
    "address": "12244 SW Scholls Ferry",
    "city": "Tigard",
-   "zip": "97223",
+   "zip": "",
    "lat": 45.443899972167,
    "lng": -122.802095527131,
    "phone": "",
@@ -26842,7 +31118,7 @@
    "name": "Dollar Tree #3701",
    "address": "11945 SW Pacific Hwy",
    "city": "Tigard",
-   "zip": "97223",
+   "zip": "",
    "lat": 45.433850264212,
    "lng": -122.7655792461,
    "phone": "",
@@ -26964,7 +31240,7 @@
    "name": "Grocery Outlet",
    "address": "16920 SW 72nd Ave",
    "city": "Tigard",
-   "zip": "97224",
+   "zip": "",
    "lat": 45.39799399049,
    "lng": -122.748994253604,
    "phone": "",
@@ -26995,7 +31271,7 @@
    "name": "Lowe's #1108",
    "address": "12615 SW 72nd Ave",
    "city": "Tigard",
-   "zip": "97223",
+   "zip": "",
    "lat": 45.42907748724,
    "lng": -122.751657666982,
    "phone": "",
@@ -27026,7 +31302,7 @@
    "name": "Natural Grocers #U151",
    "address": "13125 SW Pacific Hwy",
    "city": "Tigard",
-   "zip": "97223",
+   "zip": "",
    "lat": 45.424902382758,
    "lng": -122.781313888427,
    "phone": "",
@@ -27145,7 +31421,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -27153,10 +31431,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 10/5/2015",
+   "notes": "Approved 10/5/2015; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -27172,7 +31451,7 @@
    "name": "Trader Joe's #169",
    "address": "16200 SW Pacific Hwy",
    "city": "Tigard",
-   "zip": "97224",
+   "zip": "",
    "lat": 45.404350794044,
    "lng": -122.796580664653,
    "phone": "",
@@ -27399,7 +31678,7 @@
    "name": "Winco #23",
    "address": "7501 Dartmouth Rd",
    "city": "Tigard",
-   "zip": "97223",
+   "zip": "",
    "lat": 45.433728418309,
    "lng": -122.754757463937,
    "phone": "",
@@ -27618,23 +31897,25 @@
    "address": "5441 West Highway 20",
    "city": "Toledo",
    "zip": "97391",
-   "lat": 44.631348008911,
-   "lng": -123.951436058977,
-   "phone": "",
-   "website": "",
-   "email": "",
-   "hours": "",
+   "lat": 44.6319247,
+   "lng": -123.9528434,
+   "phone": "+1-541-336-2932",
+   "website": "https://www.dahldisposalservice.com",
+   "email": "dds@www.dahldisposalservice.com",
+   "hours": "Mo-Sa 08:30-16:30",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -27731,17 +32012,20 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
     "Get account card",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "",
+   "notes": "Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -27771,17 +32055,20 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
     "Get account card",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "",
+   "notes": "Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -27915,23 +32202,25 @@
    "address": "235 SW Dahl Avenue",
    "city": "Waldport",
    "zip": "97394",
-   "lat": 44.402363082219,
-   "lng": -124.068344901286,
-   "phone": "",
-   "website": "",
+   "lat": 44.4017891,
+   "lng": -124.0706469,
+   "phone": "+1-541-563-3888",
+   "website": "https://www.dahldisposalservice.com/",
    "email": "",
-   "hours": "",
+   "hours": "Tu-Sa 08:30-16:30",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
    "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -27972,7 +32261,7 @@
    "name": "Fred Meyer #218",
    "address": "695 US 101",
    "city": "Warrenton",
-   "zip": "97146",
+   "zip": "",
    "lat": 46.159937513124,
    "lng": -123.901181666204,
    "phone": "",
@@ -28226,23 +32515,25 @@
    "address": "8001 Table Rock Road",
    "city": "White City",
    "zip": "97503",
-   "lat": 42.431789848427,
-   "lng": -122.887760722244,
+   "lat": 42.4324634,
+   "lng": -122.889191,
    "phone": "",
-   "website": "",
+   "website": "https://roguedisposal.com/",
    "email": "",
-   "hours": "",
+   "hours": "Mo-Sa 07:00-17:00",
    "deposit_types": [],
    "deposit_acceptance": "",
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []
@@ -28419,7 +32710,7 @@
    "name": "Dollar Tree #1863",
    "address": "2485 S Cherry Park Rd",
    "city": "Wood Village",
-   "zip": "97060",
+   "zip": "",
    "lat": 45.528359808302,
    "lng": -122.410680710056,
    "phone": "",
@@ -28517,7 +32808,7 @@
    "name": "Love's Travel Stop #449",
    "address": "400 NW Frontage Rd",
    "city": "Wood Village",
-   "zip": "97060",
+   "zip": "",
    "lat": 45.544373172686,
    "lng": -122.392195605406,
    "phone": "",
@@ -28548,7 +32839,7 @@
    "name": "Lowe's #1114",
    "address": "1000 NE Wood Village Blvd",
    "city": "Wood Village",
-   "zip": "97060",
+   "zip": "",
    "lat": 45.528942628237,
    "lng": -122.427913274681,
    "phone": "",
@@ -28579,7 +32870,7 @@
    "name": "Travel Centers of America #183",
    "address": "790 NW Frontage Rd",
    "city": "Wood Village",
-   "zip": "97060",
+   "zip": "",
    "lat": 45.544470692311,
    "lng": -122.394834292938,
    "phone": "",
@@ -28662,7 +32953,9 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "beverage_containers"
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
    ],
    "services": [
     "Buy Green Bags",
@@ -28670,10 +32963,11 @@
     "Pick up Blue Bags",
     "Withdraw BottleDrop account cash"
    ],
-   "notes": "Approved 4/20/2010",
+   "notes": "Approved 4/20/2010; Recycling centre",
    "sources": [
     "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": [
@@ -28748,10 +33042,10 @@
    "address": "17827 Whitney Ln NE",
    "city": "Woodburn",
    "zip": "97071",
-   "lat": 45.175588656244,
-   "lng": -122.856171303683,
+   "lat": 45.178557,
+   "lng": -122.8564862,
    "phone": "",
-   "website": "",
+   "website": "https://www.co.marion.or.us/PW/ES/disposal/Pages/nmrts.aspx",
    "email": "",
    "hours": "",
    "deposit_types": [],
@@ -28759,12 +33053,14 @@
    "zone": "",
    "near_redemption_center": "",
    "materials": [
-    "electronics"
+    "electronics",
+    "general_recycling"
    ],
    "services": [],
-   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice",
+   "notes": "Oregon E-Cycles: free recycling of computers, monitors, TVs, printers, keyboards and mice; Recycling centre",
    "sources": [
-    "DEQ Oregon E-Cycles list (Feb. 24, 2025)"
+    "DEQ Oregon E-Cycles list (Feb. 24, 2025)",
+    "OpenStreetMap"
    ],
    "last_verified": "2026-12-08",
    "deposit_labels": []

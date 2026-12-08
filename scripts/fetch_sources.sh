@@ -49,12 +49,20 @@ area["ISO3166-2"="US-OR"][admin_level=4]->.or;
 out center tags;
 Q
 echo "== osm_oregon_recycling.json <- overpass"
+# Keep the last good copy if every mirror fails or returns an error page
+ok=0
 for ep in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter https://overpass.private.coffee/api/interpreter; do
-  code=$(curl -sS --retry 2 -m 300 -A "recycle-me-bdlocator/0.1 (github.com/slayerhippie/recycle-me-bdlocator)" \
-    -H "Accept: application/json" --data-urlencode "data@/tmp/osm.q" \
-    -o "$OUT/osm_oregon_recycling.json" -w "%{http_code}" "$ep") || code=000
-  echo "   $ep HTTP $code"
-  [ "$code" = "200" ] && break
+  for attempt in 1 2; do
+    code=$(curl -sS -m 300 -A "recycle-me-bdlocator/0.1 (github.com/slayerhippie/recycle-me-bdlocator)" \
+      -H "Accept: application/json" --data-urlencode "data@/tmp/osm.q" \
+      -o /tmp/osm.json -w "%{http_code}" "$ep") || code=000
+    echo "   $ep attempt $attempt HTTP $code"
+    if [ "$code" = "200" ] && python3 -c "import json,sys; d=json.load(open('/tmp/osm.json')); sys.exit(0 if len(d.get('elements',[]))>50 else 1)"; then
+      mv /tmp/osm.json "$OUT/osm_oregon_recycling.json"; ok=1; break 2
+    fi
+    sleep 30
+  done
 done
+[ $ok = 1 ] || echo "   OpenStreetMap download failed; keeping previous copy"
 
 ls -la "$OUT"
