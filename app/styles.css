@@ -19,7 +19,7 @@ body { display: flex; flex-direction: column; }
 .topbar { display: flex; gap: 12px; align-items: center; padding: 10px 14px; padding-top: max(10px, env(safe-area-inset-top)); background: var(--green); color: #fff; }
 .brand { margin: 0; font-size: 1.25rem; white-space: nowrap; }
 .brand span { opacity: .75; }
-.search { flex: 1; display: flex; gap: 6px; }
+.search { flex: 1; display: flex; gap: 6px; min-width: 0; }
 .search input { flex: 1; min-width: 0; padding: 10px 12px; border-radius: 10px; border: 0; font-size: 1rem; }
 .icon-btn { border: 0; border-radius: 10px; background: rgba(255,255,255,.18); color: #fff; font-size: 1.1rem; width: 44px; cursor: pointer; }
 .icon-btn.listening { background: #d9534f; animation: pulse 1s infinite; }
@@ -78,3 +78,57 @@ body { display: flex; flex-direction: column; }
 .item-name { flex: 1; }
 .link-btn[aria-pressed="true"] { font-weight: 700; text-decoration: underline; }
 .report { font-size: .75rem; color: var(--muted); }
+
+/* ---------- distance filter ---------- */
+.radius { display: inline-flex; align-items: center; gap: 4px; color: var(--text); white-space: nowrap; }
+.radius select { font-size: .85rem; padding: 3px 4px; border-radius: 6px; border: 1px solid var(--border); background: var(--card); color: var(--text); }
+.radius[hidden] { display: none; }
+.filter-status { flex-wrap: wrap; row-gap: 4px; }
+
+/* ---------- route search ---------- */
+.route-toggle { width: auto; padding: 0 10px; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.route-toggle .btn-label { font-size: .85rem; }
+.route-toggle[aria-pressed="true"] { background: #fff; color: var(--green); }
+.route-panel { background: var(--card); border-bottom: 1px solid var(--border); padding: 8px 14px; }
+.route-form { display: flex; flex-direction: column; gap: 6px; }
+.route-row { display: flex; gap: 6px; align-items: center; }
+.route-row input[type="text"] { flex: 1; min-width: 0; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); font-size: 1rem; background: var(--bg); color: var(--text); }
+.icon-btn.small { background: var(--chip); color: var(--text); border: 1px solid var(--border); height: 38px; width: 40px; font-size: 1rem; }
+.route-controls { flex-wrap: wrap; }
+.detour-label { font-size: .85rem; white-space: nowrap; }
+.detour-label output { font-weight: 700; display: inline-block; min-width: 3.2em; }
+#detour { flex: 1; min-width: 120px; accent-color: var(--green); }
+.pin { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; color: #fff; font-weight: 700; font-size: .85rem; flex: none; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
+.pin-a { background: #1f7a4d; }
+.pin-b { background: #c0392b; }
+.route-pin { background: none; border: 0; }
+.route-info { margin-top: 6px; font-size: .88rem; }
+.route-info p { margin: 4px 0; }
+.route-info .warn { color: #8a5a00; }
+@media (prefers-color-scheme: dark) { .route-info .warn { color: #f0c36d; } }
+.route-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+#turns { flex: 1; min-width: 220px; }
+#turns summary { cursor: pointer; color: var(--green); padding: 7px 0; }
+#turn-list { max-height: 30vh; overflow-y: auto; margin: 4px 0; padding-left: 22px; font-size: .85rem; }
+#turn-list li { margin: 3px 0; }
+.credit { font-size: .72rem; color: var(--muted); }
+.map.picking, .map.picking .leaflet-interactive { cursor: crosshair; }
+.item-dist { text-align: right; }
+.item-dist small { display: block; font-size: .75rem; }
+.btn.stop[aria-pressed="true"] { background: #e3f3ea; border-color: var(--green); color: #134d31; }
+@media (max-width: 760px) {
+  .route-toggle .btn-label { display: none; }
+  .route-controls .btn { flex: 1; }
+  #detour { flex-basis: 100%; order: -1; }
+  .detour-label { order: -2; }
+}
+#r-edit { display: none; }
+@media (max-width: 760px) {
+  .route-toggle { width: 44px; padding: 0; justify-content: center; }
+  .route-panel.collapsed .route-row.ends,
+  .route-panel.collapsed .route-controls .btn,
+  .route-panel.collapsed .credit { display: none; }
+  .route-panel.collapsed #r-edit { display: inline; }
+  .route-info { margin-top: 0; }
+  .route-links .btn { padding: 6px 10px; }
+}
