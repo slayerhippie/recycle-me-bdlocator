@@ -39,12 +39,17 @@ get deq_material_lists.html "https://www.oregon.gov/deq/recycling/pages/material
 
 # Household hazardous waste programs by county (DEQ)
 get deq_hhw_by_county.html "https://www.oregon.gov/deq/Hazards-and-Cleanup/hw/Pages/HHW-by-County.aspx"
+curl -sS -m 120 -A "$UA" -H "Accept: application/json;odata=nometadata" -o "$OUT/deq_hhw_by_county_item.json" \
+  "https://www.oregon.gov/deq/Hazards-and-Cleanup/hw/_api/web/lists(guid'9c89480c-c88d-44b3-98b8-d0703eac03c4')/items(17)" \
+  -w "   deq_hhw_by_county_item.json HTTP %{http_code}\n" || echo "   FAILED"
 get deq_hhw_events.html "https://www.oregon.gov/deq/Hazards-and-Cleanup/hw/Pages/HHW-Events.aspx"
 # PaintCare paint drop-off sites
 get paintcare_locator.html "https://www.paintcare.org/drop-off-locations/"
 get paintcare_oregon.html "https://www.paintcare.org/states/oregon/"
 # Call2Recycle battery drop-off sites
 get call2recycle_locator.html "https://www.call2recycle.org/locator/"
+get batterynetwork_locator.html "https://locator.batterynetwork.org/"
+get paintcare_sites.json "https://www.paintcare.org/wp-content/uploads/pc-site-locator/sites.json"
 # Oregon Metro "Find a recycler" (Portland region)
 get metro_find_recycler.html "https://www.oregonmetro.gov/tools-living/garbage-and-recycling/find-a-recycler"
 get metro_need_rid.html "https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something"
@@ -76,5 +81,27 @@ for ep in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/
   done
 done
 [ $ok = 1 ] || echo "   OpenStreetMap download failed; keeping previous copy"
+
+# OpenStreetMap: Oregon stores with phone numbers (to fill in phones for retail return sites)
+cat > /tmp/osm_shops.q <<'Q'
+[out:json][timeout:240];
+area["ISO3166-2"="US-OR"][admin_level=4]->.or;
+(
+  nwr["shop"~"^(supermarket|convenience|department_store|alcohol|variety_store|doityourself|hardware|wholesale|chemist|sports|general|beverages)$"]["phone"](area.or);
+  nwr["shop"~"^(supermarket|convenience|department_store|alcohol|variety_store|doityourself|hardware|wholesale|chemist|sports|general|beverages)$"]["contact:phone"](area.or);
+  nwr["amenity"="pharmacy"]["phone"](area.or);
+);
+out center tags;
+Q
+sleep 20
+for ep in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter; do
+  code=$(curl -sS -m 300 -A "recycle-me-bdlocator/0.1 (github.com/slayerhippie/recycle-me-bdlocator)" \
+    -H "Accept: application/json" --data-urlencode "data@/tmp/osm_shops.q" -o /tmp/osm_shops.json -w "%{http_code}" "$ep") || code=000
+  echo "   shops $ep HTTP $code"
+  if [ "$code" = "200" ] && python3 -c "import json,sys; d=json.load(open('/tmp/osm_shops.json')); sys.exit(0 if len(d.get('elements',[]))>100 else 1)"; then
+    mv /tmp/osm_shops.json "$OUT/osm_oregon_shops.json"; break
+  fi
+  sleep 30
+done
 
 ls -la "$OUT"
