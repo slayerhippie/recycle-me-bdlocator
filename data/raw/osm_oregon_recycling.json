@@ -1,7 +1,6181 @@
-<html>
-<head><title>406 Not Acceptable</title></head>
-<body>
-<center><h1>406 Not Acceptable</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-08T08:35:19Z",
+    "timestamp_areas_base": "2026-12-08T01:37:00Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 364002504,
+  "lat": 44.9109957,
+  "lon": -122.9946615,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Willamette Valley Recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 501023422,
+  "lat": 45.2235062,
+  "lon": -122.8424437,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 566889027,
+  "lat": 45.4199336,
+  "lon": -122.6582123,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Recycling Center"
+  }
+},
+{
+  "type": "node",
+  "id": 1155731825,
+  "lat": 44.2729648,
+  "lon": -121.4284669,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Northwest Transfer Station",
+    "recycling:batteries": "yes",
+    "recycling:cans": "yes",
+    "recycling:clothes": "yes",
+    "recycling:glass": "yes",
+    "recycling:paper": "yes",
+    "recycling:scrap_metal": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1157191829,
+  "lat": 45.5357088,
+  "lon": -122.8698200,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 1511154438,
+  "lat": 45.5272638,
+  "lon": -122.8053069,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 2337782192,
+  "lat": 44.8760555,
+  "lon": -122.6540706,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 2474782323,
+  "lat": 44.5456845,
+  "lon": -122.8782552,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Recycling depot"
+  }
+},
+{
+  "type": "node",
+  "id": 2550366494,
+  "lat": 46.1826678,
+  "lon": -123.9637336,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2594257422,
+  "lat": 42.4325600,
+  "lon": -122.8890926,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2825764842,
+  "lat": 44.1008951,
+  "lon": -121.6220817,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2935011749,
+  "lat": 45.4784470,
+  "lon": -122.6940899,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3036609869,
+  "lat": 45.4661987,
+  "lon": -122.6964833,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3079076894,
+  "lat": 45.4852715,
+  "lon": -122.7519280,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic_film": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3197907305,
+  "lat": 45.4665639,
+  "lon": -122.7082623,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "The Arc",
+    "phone": "+1-503-777-4736",
+    "recycling:clothes": "yes",
+    "recycling_type": "container",
+    "website": "https://thearcmult.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 3197911837,
+  "lat": 45.4763067,
+  "lon": -122.7154024,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Gemtext",
+    "recycling:clothes": "yes",
+    "recycling_type": "container",
+    "website": "https://gemtextrecycling.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3220602661,
+  "lat": 44.5584992,
+  "lon": -123.3261924,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3220704797,
+  "lat": 45.4698093,
+  "lon": -122.6916663,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 3243457886,
+  "lat": 45.4930579,
+  "lon": -122.7822934,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3291287497,
+  "lat": 45.4679565,
+  "lon": -122.7172198,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3322428417,
+  "lat": 45.5141343,
+  "lon": -122.7905019,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 3394761452,
+  "lat": 45.4424747,
+  "lon": -122.8013290,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3401237499,
+  "lat": 45.3623856,
+  "lon": -123.9686480,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3420043124,
+  "lat": 45.4669954,
+  "lon": -122.7167036,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3423088255,
+  "lat": 45.4866582,
+  "lon": -122.7715531,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3442391731,
+  "lat": 45.4569055,
+  "lon": -122.7133711,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3497706023,
+  "lat": 45.5215865,
+  "lon": -122.6771642,
+  "tags": {
+    "amenity": "recycling",
+    "check_date": "2022-04-23",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3590482037,
+  "lat": 43.8521570,
+  "lon": -123.0213352,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3590482043,
+  "lat": 43.8520783,
+  "lon": -123.0213877,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:beverage_cartons": "no",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3607807459,
+  "lat": 45.3938004,
+  "lon": -122.7522281,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Gemtext",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container",
+    "website": "https://gemtextrecycling.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3614227626,
+  "lat": 45.1254608,
+  "lon": -122.8551130,
+  "tags": {
+    "amenity": "recycling",
+    "name": "M & M Towing"
+  }
+},
+{
+  "type": "node",
+  "id": 3638066704,
+  "lat": 45.7373950,
+  "lon": -123.1923989,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:glass": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3638066705,
+  "lat": 45.7373916,
+  "lon": -123.1923688,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:cardboard": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3638066706,
+  "lat": 45.7373984,
+  "lon": -123.1924252,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:glass": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3638066707,
+  "lat": 45.7374043,
+  "lon": -123.1924627,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:cans": "yes",
+    "recycling:glass": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3657305420,
+  "lat": 45.5169054,
+  "lon": -122.6785100,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3657306134,
+  "lat": 45.5173604,
+  "lon": -122.6782848,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295143,
+  "lat": 45.5232515,
+  "lon": -122.6754812,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295146,
+  "lat": 45.5232667,
+  "lon": -122.6753599,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295172,
+  "lat": 45.5236809,
+  "lon": -122.6753843,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295176,
+  "lat": 45.5237035,
+  "lon": -122.6754853,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295187,
+  "lat": 45.5238474,
+  "lon": -122.6755914,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295189,
+  "lat": 45.5239167,
+  "lon": -122.6753925,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295202,
+  "lat": 45.5243641,
+  "lon": -122.6755311,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3678295207,
+  "lat": 45.5244172,
+  "lon": -122.6753934,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3682791245,
+  "lat": 45.5236255,
+  "lon": -122.6830334,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3683239573,
+  "lat": 45.5230676,
+  "lon": -122.6832233,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3683239588,
+  "lat": 45.5236237,
+  "lon": -122.6834023,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3698130408,
+  "lat": 45.5188957,
+  "lon": -122.6774531,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3711429276,
+  "lat": 45.5919324,
+  "lon": -122.6634006,
+  "tags": {
+    "amenity": "recycling",
+    "opening_hours": "24/7",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3744750462,
+  "lat": 45.4472436,
+  "lon": -122.6002980,
+  "tags": {
+    "addr:city": "Milwaukie",
+    "addr:housenumber": "6100",
+    "addr:postcode": "97222",
+    "addr:street": "Southeast King Road",
+    "amenity": "recycling",
+    "branch": "Milwaukee",
+    "brand": "BottleDrop",
+    "name": "BottleDrop Redemption Center",
+    "not:brand:wikidata": "Q107673127",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.bottledropcenters.com/Locations/Detail/RedemptionCenter/ML"
+  }
+},
+{
+  "type": "node",
+  "id": 3746114958,
+  "lat": 45.5105402,
+  "lon": -122.6833624,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3920039818,
+  "lat": 45.5087485,
+  "lon": -122.6733188,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4017445532,
+  "lat": 45.5245749,
+  "lon": -122.6821126,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4033539950,
+  "lat": 45.5158173,
+  "lon": -122.6853886,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Safeway",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4036977671,
+  "lat": 45.5006570,
+  "lon": -122.6539126,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4044769737,
+  "lat": 45.4474520,
+  "lon": -122.7658399,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4126942542,
+  "lat": 45.5589536,
+  "lon": -122.6433651,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4170511443,
+  "lat": 45.3964474,
+  "lon": -122.7431970,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4177481712,
+  "lat": 45.5237765,
+  "lon": -122.6831090,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4177481739,
+  "lat": 45.5242877,
+  "lon": -122.6831248,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4178671797,
+  "lat": 45.5243237,
+  "lon": -122.6840637,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4333513461,
+  "lat": 45.5706524,
+  "lon": -122.5541836,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4333513463,
+  "lat": 45.5706585,
+  "lon": -122.5541848,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4453842404,
+  "lat": 43.7744215,
+  "lon": -121.5389591,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4503709983,
+  "lat": 45.4863643,
+  "lon": -122.7785935,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509374283,
+  "lat": 45.5279117,
+  "lon": -122.6756650,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509374286,
+  "lat": 45.5272706,
+  "lon": -122.6756248,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509375089,
+  "lat": 45.5272635,
+  "lon": -122.6755131,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509375095,
+  "lat": 45.5265259,
+  "lon": -122.6754863,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509375099,
+  "lat": 45.5267448,
+  "lon": -122.6754783,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509375102,
+  "lat": 45.5267042,
+  "lon": -122.6756577,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509375104,
+  "lat": 45.5267664,
+  "lon": -122.6765257,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509375108,
+  "lat": 45.5267481,
+  "lon": -122.6766527,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4509375122,
+  "lat": 45.5279319,
+  "lon": -122.6766960,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4510119687,
+  "lat": 45.5260449,
+  "lon": -122.6755777,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4510120990,
+  "lat": 45.5260485,
+  "lon": -122.6754677,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4511148591,
+  "lat": 44.7405847,
+  "lon": -123.0534858,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4551754885,
+  "lat": 45.4790765,
+  "lon": -122.6199237,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4581909211,
+  "lat": 45.4986688,
+  "lon": -122.6707114,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:aluminium": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 4709942947,
+  "lat": 44.0165768,
+  "lon": -121.2527937,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 5000734231,
+  "lat": 44.0177081,
+  "lon": -116.9734103,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "compactor"
+  }
+},
+{
+  "type": "node",
+  "id": 5000734232,
+  "lat": 44.0177211,
+  "lon": -116.9734553,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5000734233,
+  "lat": 44.0178007,
+  "lon": -116.9734774,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5047048823,
+  "lat": 45.5429264,
+  "lon": -118.4638665,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5049834883,
+  "lat": 45.1577841,
+  "lon": -122.8761623,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5049842097,
+  "lat": 45.1575790,
+  "lon": -122.8765368,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5049842098,
+  "lat": 45.1576610,
+  "lon": -122.8767760,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5050112539,
+  "lat": 45.5377886,
+  "lon": -118.4608582,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5050112959,
+  "lat": 45.5389449,
+  "lon": -118.4600937,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5098858609,
+  "lat": 45.6102418,
+  "lon": -123.1131497,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass": "no",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5102046091,
+  "lat": 45.4972979,
+  "lon": -122.6534419,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5250643012,
+  "lat": 44.0639914,
+  "lon": -123.0206826,
+  "tags": {
+    "access": "private",
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5255355924,
+  "lat": 45.4268994,
+  "lon": -122.5832149,
+  "tags": {
+    "addr:city": "Milwaukie",
+    "addr:housenumber": "13345",
+    "addr:postcode": "97222",
+    "addr:state": "OR",
+    "addr:street": "Southeast Johnson Road",
+    "amenity": "recycling",
+    "description": "Seller of compost, bark, dirt.",
+    "name": "McFarlane's Bark Inc",
+    "phone": "+1 503 659 4240",
+    "recycling_type": "centre",
+    "website": "https://www.mcfarlanesbark.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5282914092,
+  "lat": 45.7831097,
+  "lon": -122.9031220,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "yes",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5301296796,
+  "lat": 44.2376660,
+  "lon": -123.0617752,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "no",
+    "indoor": "no",
+    "material": "metal",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5314103950,
+  "lat": 45.3974444,
+  "lon": -122.2635582,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5341535013,
+  "lat": 44.0932097,
+  "lon": -121.2629166,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5408933428,
+  "lat": 45.8495127,
+  "lon": -122.8327736,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Oregon BottleDrop Express",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 5408934062,
+  "lat": 45.8493109,
+  "lon": -122.8328380,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Lions Club newspaper recycle box",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5408936842,
+  "lat": 45.7417458,
+  "lon": -122.8783805,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Oregon BottleDrop Express",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 5460600324,
+  "lat": 45.2508395,
+  "lon": -122.8859787,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5559738382,
+  "lat": 45.8373517,
+  "lon": -119.6993143,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5559738383,
+  "lat": 45.8373591,
+  "lon": -119.6992446,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5559738384,
+  "lat": 45.8373890,
+  "lon": -119.6991856,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5559738385,
+  "lat": 45.8374264,
+  "lon": -119.6990783,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5678326412,
+  "lat": 45.4610106,
+  "lon": -122.7940238,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5752644787,
+  "lat": 45.5395447,
+  "lon": -122.6291000,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 5914924229,
+  "lat": 45.8979830,
+  "lon": -123.9556541,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Community Recycle Center",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6267530603,
+  "lat": 45.5143420,
+  "lon": -122.8272003,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "no",
+    "recycling:cardboard": "yes",
+    "recycling:glass": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6267530604,
+  "lat": 45.5144197,
+  "lon": -122.8267821,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "no",
+    "recycling:cardboard": "yes",
+    "recycling:glass": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6284847676,
+  "lat": 45.5345417,
+  "lon": -122.6328000,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6345999973,
+  "lat": 45.4964837,
+  "lon": -122.6707803,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6561431490,
+  "lat": 45.2103632,
+  "lon": -117.8823391,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Union Recycling Center"
+  }
+},
+{
+  "type": "node",
+  "id": 6594003578,
+  "lat": 45.7121321,
+  "lon": -121.5390545,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6635793045,
+  "lat": 45.3319123,
+  "lon": -122.5777920,
+  "tags": {
+    "addr:city": "Oregon City",
+    "addr:housenumber": "14214",
+    "addr:postcode": "97045",
+    "addr:state": "OR",
+    "addr:street": "Fir Street",
+    "amenity": "recycling",
+    "branch": "Oregon City",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6681606947,
+  "lat": 44.0544115,
+  "lon": -123.3766222,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6681618224,
+  "lat": 44.0562921,
+  "lon": -123.3795710,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6681620165,
+  "lat": 44.0554387,
+  "lon": -123.3801543,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6699222268,
+  "lat": 44.0565439,
+  "lon": -123.3785230,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6699230979,
+  "lat": 44.0523529,
+  "lon": -123.3786200,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6699248478,
+  "lat": 44.0557522,
+  "lon": -123.3795580,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6699279756,
+  "lat": 44.0531824,
+  "lon": -123.3764736,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6699298151,
+  "lat": 44.0545245,
+  "lon": -123.3745410,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6699314949,
+  "lat": 44.0512479,
+  "lon": -123.3883300,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6699330303,
+  "lat": 44.0516076,
+  "lon": -123.3840345,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6714699805,
+  "lat": 44.4287042,
+  "lon": -121.6635740,
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "name": "Camp Sherman Transfer Site"
+  }
+},
+{
+  "type": "node",
+  "id": 6742277263,
+  "lat": 44.0534163,
+  "lon": -123.3713971,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_basket",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6742283401,
+  "lat": 44.0591722,
+  "lon": -123.3748689,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6742289952,
+  "lat": 44.0568881,
+  "lon": -123.3736765,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July).",
+    "name": "Recycle Camp",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6742290214,
+  "lat": 44.0555035,
+  "lon": -123.3739815,
+  "tags": {
+    "amenity": "recycling",
+    "amenity_1": "waste_disposal",
+    "description": "Recycling and garbage bins are here during the Oregon Country Fair (2nd weekend of every July)."
+  }
+},
+{
+  "type": "node",
+  "id": 6831702659,
+  "lat": 42.1842730,
+  "lon": -122.6730717,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6833793867,
+  "lat": 44.0253937,
+  "lon": -123.0914991,
+  "tags": {
+    "access": "private",
+    "amenity": "recycling",
+    "collection_times": "Fr 09:00",
+    "covered": "yes",
+    "operator": "Portland Street Park, LLC",
+    "recycling:beverage_cartons": "yes",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:cartons": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6923867386,
+  "lat": 45.8422019,
+  "lon": -119.2881130,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Sanitation Services",
+    "recycling:batteries": "no",
+    "recycling:cans": "no",
+    "recycling:cardboard": "yes",
+    "recycling:clothes": "no",
+    "recycling:glass": "no",
+    "recycling:glass_bottles": "no",
+    "recycling:paper": "no",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "no",
+    "recycling:waste": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6941767683,
+  "lat": 44.9135747,
+  "lon": -120.4101153,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6961022012,
+  "lat": 45.4330567,
+  "lon": -122.6174021,
+  "tags": {
+    "access": "private",
+    "amenity": "recycling",
+    "collection_times": "Fr 07:00",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 6961022016,
+  "lat": 45.4339397,
+  "lon": -122.6173117,
+  "tags": {
+    "access": "private",
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7022471920,
+  "lat": 43.4695489,
+  "lon": -123.3154047,
+  "tags": {
+    "amenity": "recycling",
+    "check_date:recycling": "2025-01-08",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7100461917,
+  "lat": 44.1351733,
+  "lon": -124.1227459,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7130263445,
+  "lat": 44.6039969,
+  "lon": -124.0620857,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:aluminium": "yes",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7131973114,
+  "lat": 44.0405449,
+  "lon": -123.0860098,
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "fee": "no",
+    "recycling": "yes",
+    "trash": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7134533212,
+  "lat": 45.5103494,
+  "lon": -122.6559780,
+  "tags": {
+    "addr:city": "Portland",
+    "addr:housenumber": "1731",
+    "addr:postcode": "97214",
+    "addr:street": "Southeast 10th Avenue",
+    "amenity": "recycling",
+    "name": "Free Geek",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "recycling:computers": "yes",
+    "recycling:electrical_appliances": "yes",
+    "recycling:tv_monitor": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.freegeek.org/",
+    "wikidata": "Q5499858"
+  }
+},
+{
+  "type": "node",
+  "id": 7143590778,
+  "lat": 44.0405403,
+  "lon": -123.0860199,
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "fee": "no",
+    "operator": "AG Campus",
+    "operator:type": "private",
+    "waste": "recycling;trash"
+  }
+},
+{
+  "type": "node",
+  "id": 7492538514,
+  "lat": 42.3166470,
+  "lon": -122.9651898,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:glass": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7686283188,
+  "lat": 43.8498195,
+  "lon": -123.0204828,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7686283190,
+  "lat": 43.8496490,
+  "lon": -123.0205452,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7708246544,
+  "lat": 44.0568159,
+  "lon": -123.3698101,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7830833328,
+  "lat": 45.4956231,
+  "lon": -122.8724640,
+  "tags": {
+    "amenity": "recycling",
+    "description": "A donation bin for a non-profit; a place to recycle unwanted clothes and shoes for those in need.",
+    "name": "Donation Bin",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7833261056,
+  "lat": 45.4939093,
+  "lon": -122.8719680,
+  "tags": {
+    "amenity": "recycling",
+    "description": "A drop-box to donate clothes and shoes.",
+    "name": "Donation Box",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 7881494991,
+  "lat": 45.5947203,
+  "lon": -122.7602629,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "lime",
+    "covered": "yes",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 8222714915,
+  "lat": 45.4857319,
+  "lon": -122.7680289,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "green",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8222714916,
+  "lat": 45.4857136,
+  "lon": -122.7679282,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "green",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8255989646,
+  "lat": 45.7659017,
+  "lon": -122.8820761,
+  "tags": {
+    "amenity": "recycling",
+    "check_date:recycling": "2023-03-30",
+    "operator": "Gaia Movement USA",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8577033130,
+  "lat": 44.8858235,
+  "lon": -123.0332840,
+  "tags": {
+    "addr:city": "Salem",
+    "addr:housenumber": "4815",
+    "addr:postcode": "97302",
+    "addr:state": "OR",
+    "addr:street": "Commercial Street Southeast",
+    "amenity": "recycling",
+    "branch": "Salem",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "Apr-Sep 08:00-19:00; Oct-Mar 08:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8758901134,
+  "lat": 45.5690419,
+  "lon": -122.7481145,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:hazardous_waste": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8758932466,
+  "lat": 45.3704590,
+  "lon": -122.5899312,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Metro South Hazardous Waste Facility",
+    "recycling:hazardous_waste": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8816194985,
+  "lat": 44.9528793,
+  "lon": -122.9844680,
+  "tags": {
+    "addr:housenumber": "1917",
+    "addr:street": "Lancaster Drive Northeast",
+    "amenity": "recycling",
+    "branch": "Lancaster",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "Apr-Sep 08:00-19:00; Oct-Mar 08:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8937071223,
+  "lat": 42.2033749,
+  "lon": -122.7003124,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8937071226,
+  "lat": 42.2033689,
+  "lon": -122.7003081,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:aluminium": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8940029084,
+  "lat": 42.2021463,
+  "lon": -122.7118799,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8973350907,
+  "lat": 44.0332447,
+  "lon": -123.0815541,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:aluminium": "yes",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8984427885,
+  "lat": 45.5001589,
+  "lon": -122.9133752,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Express",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8984427888,
+  "lat": 45.4754463,
+  "lon": -122.8687489,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "description": "Hand count service, no machines",
+    "name": "BottleDrop",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8984435828,
+  "lat": 45.5206814,
+  "lon": -123.0942490,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Express",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8984435839,
+  "lat": 45.5303121,
+  "lon": -122.9550956,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8984435841,
+  "lat": 45.5298969,
+  "lon": -122.9550364,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8984435845,
+  "lat": 45.5509249,
+  "lon": -122.9020403,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Express",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 9021961493,
+  "lat": 44.9140528,
+  "lon": -120.4095904,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9021961494,
+  "lat": 44.9140608,
+  "lon": -120.4095824,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9039087368,
+  "lat": 45.4757737,
+  "lon": -122.8687397,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Express",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 9157293458,
+  "lat": 44.1231945,
+  "lon": -122.6412687,
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "name": "Lane County Transfer Station"
+  }
+},
+{
+  "type": "node",
+  "id": 9278909969,
+  "lat": 44.2375931,
+  "lon": -123.0617853,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "no",
+    "indoor": "no",
+    "material": "metal",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9311475745,
+  "lat": 45.4675924,
+  "lon": -122.7229689,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9382201258,
+  "lat": 43.4693774,
+  "lon": -123.3153894,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9382936485,
+  "lat": 45.3378784,
+  "lon": -122.5886849,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9443469220,
+  "lat": 44.4287250,
+  "lon": -124.0611648,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9443469270,
+  "lat": 44.4249460,
+  "lon": -124.0682696,
+  "tags": {
+    "amenity": "recycling",
+    "check_date:recycling": "2025-05-15",
+    "colour": "lime",
+    "material": "metal",
+    "name": "Clothes & Shoes Donation Center",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9625284417,
+  "lat": 44.9392187,
+  "lon": -122.9972037,
+  "tags": {
+    "amenity": "recycling",
+    "description": "Styrofoam (\"6PS\") only",
+    "opening_hours": "Mo-Fr 07:00-17:00",
+    "recycling:plastic_packaging": "yes",
+    "recycling:polystyrene_foam": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9625316716,
+  "lat": 44.9137992,
+  "lon": -123.0460973,
+  "tags": {
+    "amenity": "recycling",
+    "name": "The UPS Store",
+    "recycling:packing_peanuts": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 9851551917,
+  "lat": 45.4934033,
+  "lon": -122.8734452,
+  "tags": {
+    "addr:housenumber": "19040",
+    "addr:postcode": "97076",
+    "amenity": "recycling",
+    "name": "SBC Recycle",
+    "name:en": "SBC Recycle",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-17:00",
+    "phone": "+15033344146",
+    "recycling_type": "centre",
+    "website": "https://www.sbcrecycle.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10017138118,
+  "lat": 43.8037041,
+  "lon": -123.0596111,
+  "tags": {
+    "amenity": "recycling",
+    "opening_hours": "24/7",
+    "operator": "Elks Lodge",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10148393509,
+  "lat": 43.7983260,
+  "lon": -123.0517970,
+  "tags": {
+    "amenity": "recycling",
+    "name:signed": "no",
+    "operator": "Safeway",
+    "operator:type": "business",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10160079445,
+  "lat": 44.1617544,
+  "lon": -124.1131936,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10164917727,
+  "lat": 43.9257617,
+  "lon": -124.1111569,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:aluminium": "yes",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10172245674,
+  "lat": 43.1541564,
+  "lon": -124.3980044,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10176042920,
+  "lat": 43.9159779,
+  "lon": -122.9948306,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10181761551,
+  "lat": 42.8320226,
+  "lon": -124.5499745,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10187299375,
+  "lat": 42.6905463,
+  "lon": -124.4349216,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10202744694,
+  "lat": 42.0677097,
+  "lon": -124.3091602,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10220537603,
+  "lat": 44.2355962,
+  "lon": -123.0597699,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "blue",
+    "covered": "no",
+    "indoor": "no",
+    "material": "metal",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10220537606,
+  "lat": 44.2354623,
+  "lon": -123.0597754,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "blue",
+    "covered": "no",
+    "indoor": "no",
+    "material": "metal",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10220537610,
+  "lat": 44.2355321,
+  "lon": -123.0597715,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "blue",
+    "covered": "no",
+    "indoor": "no",
+    "material": "metal",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10316327718,
+  "lat": 45.5983074,
+  "lon": -122.6795141,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10689401816,
+  "lat": 44.5760660,
+  "lon": -123.2602555,
+  "tags": {
+    "addr:city": "Corvallis",
+    "addr:housenumber": "1111",
+    "addr:postcode": "97330",
+    "addr:state": "OR",
+    "addr:street": "Northwest 9th Street",
+    "amenity": "recycling",
+    "branch": "Corvallis",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10820702155,
+  "lat": 44.0571024,
+  "lon": -123.1054967,
+  "tags": {
+    "addr:city": "Eugene",
+    "addr:housenumber": "245",
+    "addr:postcode": "97402",
+    "addr:state": "OR",
+    "addr:street": "Jackson Street",
+    "amenity": "recycling",
+    "contact:facebook": "NextStepReUse",
+    "contact:youtube": "https://www.youtube.com/channel/UCTlY0ZX-1RobAQB1LsT9C6A",
+    "email": "learnmore@nextsteprecycling.org",
+    "fixme": "Is this business occupying the whole building? Merge to area if it is.",
+    "name": "NextStep Electronics Recycling Center",
+    "opening_hours": "Mo-Fr 08:30-14:00",
+    "phone": "+1 541 686 2366",
+    "recycling_type": "centre",
+    "website": "https://www.nextsteprecycling.org/recycling-services/"
+  }
+},
+{
+  "type": "node",
+  "id": 10888606778,
+  "lat": 44.8974068,
+  "lon": -122.9405520,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10943139363,
+  "lat": 45.4203405,
+  "lon": -122.6700458,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10944655376,
+  "lat": 45.5267613,
+  "lon": -122.8141478,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10960360008,
+  "lat": 44.0921785,
+  "lon": -123.1198539,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10995830982,
+  "lat": 45.4872479,
+  "lon": -122.7942944,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Express",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 11034421939,
+  "lat": 45.5776036,
+  "lon": -122.1172476,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11034569115,
+  "lat": 45.5772238,
+  "lon": -122.1167198,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11280974997,
+  "lat": 43.8001633,
+  "lon": -123.0428277,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "ecoATM",
+    "brand:wikidata": "Q108793413",
+    "name": "ecoATM",
+    "recycling:mobile_phones": "yes",
+    "recycling_type": "vending_machine"
+  }
+},
+{
+  "type": "node",
+  "id": 11288742182,
+  "lat": 44.9584401,
+  "lon": -124.0099243,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lincoln City Outlets",
+    "recycling:cooking_oil": "yes",
+    "recycling_type": "container",
+    "waste": "coo"
+  }
+},
+{
+  "type": "node",
+  "id": 11363360900,
+  "lat": 45.1623968,
+  "lon": -123.9510604,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11367408396,
+  "lat": 46.1812946,
+  "lon": -123.8184172,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11367483028,
+  "lat": 46.1897965,
+  "lon": -123.8291171,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11367940941,
+  "lat": 46.1892953,
+  "lon": -123.8262928,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11372517353,
+  "lat": 45.9917337,
+  "lon": -123.9204179,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "BottleDrop",
+    "recycling:beverage_cartons": "no",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11435705794,
+  "lat": 44.5510580,
+  "lon": -123.3069358,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11506774772,
+  "lat": 44.5674559,
+  "lon": -123.2619194,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12001163030,
+  "lat": 44.9131832,
+  "lon": -122.9834629,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:batteries": "yes",
+    "recycling:electrical_appliances": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12001163031,
+  "lat": 44.9482717,
+  "lon": -122.9852162,
+  "tags": {
+    "amenity": "recycling",
+    "fixme": "Location may need adjustment",
+    "recycling:plastic_packaging": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12001163032,
+  "lat": 44.9066790,
+  "lon": -123.0412371,
+  "tags": {
+    "amenity": "recycling",
+    "fixme": "Location may need adjustment",
+    "recycling:plastic_packaging": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12001163033,
+  "lat": 44.9406044,
+  "lon": -123.0241984,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic_packaging": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12007766897,
+  "lat": 44.8895727,
+  "lon": -123.0339417,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12036418009,
+  "lat": 44.9408717,
+  "lon": -123.0240486,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:drugs": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12050212345,
+  "lat": 44.9297510,
+  "lon": -123.3304574,
+  "tags": {
+    "addr:city": "Dallas",
+    "addr:housenumber": "1030",
+    "addr:postcode": "97338",
+    "addr:state": "OR",
+    "addr:street": "West Ellendale Avenue",
+    "amenity": "recycling",
+    "name": "Republic Services",
+    "operator": "Republic Services",
+    "operator:type": "private",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 12144841201,
+  "lat": 44.2808549,
+  "lon": -124.1084622,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12177415458,
+  "lat": 45.4935569,
+  "lon": -122.9517713,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:beverage_cartons": "no",
+    "recycling:cans": "yes",
+    "recycling:plastic": "no",
+    "recycling:plastic_bottles": "yes",
+    "recycling:plastic_packaging": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12177744134,
+  "lat": 44.5636229,
+  "lon": -123.2757217,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12177744544,
+  "lat": 44.5644133,
+  "lon": -123.2748836,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12177744545,
+  "lat": 44.5644129,
+  "lon": -123.2747934,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12183327773,
+  "lat": 44.5654345,
+  "lon": -123.2766098,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12183327775,
+  "lat": 44.5651751,
+  "lon": -123.2766888,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12219361644,
+  "lat": 44.5646336,
+  "lon": -123.2767218,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12219373272,
+  "lat": 44.5662677,
+  "lon": -123.2774257,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12219373275,
+  "lat": 44.5644733,
+  "lon": -123.2784165,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12219376752,
+  "lat": 44.5661723,
+  "lon": -123.2767465,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12219392635,
+  "lat": 44.5646484,
+  "lon": -123.2813862,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12219397044,
+  "lat": 44.5663790,
+  "lon": -123.2797517,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12219398718,
+  "lat": 44.5644645,
+  "lon": -123.2793286,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12272092200,
+  "lat": 44.0889710,
+  "lon": -123.0648305,
+  "tags": {
+    "amenity": "recycling",
+    "check_date": "2024-10-20",
+    "name:signed": "no",
+    "operator": "Costco",
+    "operator:type": "business",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 12332569275,
+  "lat": 44.5659633,
+  "lon": -123.2809088,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12332569276,
+  "lat": 44.5656235,
+  "lon": -123.2809119,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12586989578,
+  "lat": 44.5667187,
+  "lon": -123.2776582,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12586990044,
+  "lat": 44.5660293,
+  "lon": -123.2769287,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12586990088,
+  "lat": 44.5652648,
+  "lon": -123.2769304,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12586990133,
+  "lat": 44.5647136,
+  "lon": -123.2776692,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12586990207,
+  "lat": 44.5648483,
+  "lon": -123.2769843,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12703769501,
+  "lat": 43.8494849,
+  "lon": -123.0206018,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12724506201,
+  "lat": 42.4324634,
+  "lon": -122.8891910,
+  "tags": {
+    "addr:housenumber": "8001",
+    "addr:street": "Table Rock Road",
+    "amenity": "recycling",
+    "name": "Rogue Disposal & Recycling",
+    "opening_hours": "Mo-Sa 07:00-17:00",
+    "recycling_type": "centre",
+    "website": "https://roguedisposal.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12752941821,
+  "lat": 44.5512857,
+  "lon": -123.3071161,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12798639028,
+  "lat": 42.3166149,
+  "lon": -122.8147493,
+  "tags": {
+    "addr:city": "Medford",
+    "addr:housenumber": "910",
+    "addr:postcode": "97504",
+    "addr:state": "OR",
+    "addr:street": "North Phoenix Road",
+    "amenity": "recycling",
+    "branch": "Albertsons Medford (East)",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "operator:type": "business",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "ref": "3508",
+    "website": "https://bottledrop.com/location/albertsons-medford-3508/"
+  }
+},
+{
+  "type": "node",
+  "id": 12828822063,
+  "lat": 45.4252044,
+  "lon": -122.4849837,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "Goodwill",
+    "brand:wikidata": "Q5583655",
+    "operator": "Goodwill Industries of the Columbia Willamette",
+    "operator:wikidata": "Q109923923"
+  }
+},
+{
+  "type": "node",
+  "id": 12840605554,
+  "lat": 42.3187331,
+  "lon": -122.8612952,
+  "tags": {
+    "amenity": "recycling",
+    "collection_times": "17:00",
+    "note": "Call 541-262-5005 to unlock and open.",
+    "operator": "AfterBits Electronic Recycling",
+    "recycling:batteries": "yes",
+    "recycling:electrical_items": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12840605560,
+  "lat": 42.3188570,
+  "lon": -122.8617840,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "#1a5fb4",
+    "operator": "VFW Post #1833",
+    "recycling:flags": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12962215897,
+  "lat": 44.0681615,
+  "lon": -121.3018115,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:batteries": "no",
+    "recycling:cans": "no",
+    "recycling:cardboard": "no",
+    "recycling:clothes": "no",
+    "recycling:cooking_oil": "no",
+    "recycling:engine_oil": "no",
+    "recycling:glass": "no",
+    "recycling:glass_bottles": "no",
+    "recycling:green_waste": "no",
+    "recycling:paper": "no",
+    "recycling:plastic": "no",
+    "recycling:plastic_bags": "yes",
+    "recycling:plastic_bottles": "no",
+    "recycling:scrap_metal": "no",
+    "recycling:shoes": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12968803401,
+  "lat": 45.4035728,
+  "lon": -122.5593216,
+  "tags": {
+    "addr:housenumber": "10151",
+    "addr:postcode": "97015",
+    "addr:street": "Southeast Jennifer Street",
+    "amenity": "recycling",
+    "name": "Universal Recycling Technologies, LLC (URT)",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "recycling_type": "centre",
+    "website": "https://www.urtsolutions.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12991036239,
+  "lat": 45.3083483,
+  "lon": -122.9450550,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13046490974,
+  "lat": 44.0446227,
+  "lon": -123.0698213,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "green",
+    "operator": "University of Oregon",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13154175707,
+  "lat": 43.8004095,
+  "lon": -123.0428184,
+  "tags": {
+    "amenity": "recycling",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13232034133,
+  "lat": 45.2633874,
+  "lon": -122.6910047,
+  "tags": {
+    "addr:city": "Canby",
+    "addr:housenumber": "225",
+    "addr:postcode": "97013",
+    "addr:state": "OR",
+    "addr:street": "Northeast 2nd Avenue",
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Express",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13232043660,
+  "lat": 45.3845086,
+  "lon": -122.7567952,
+  "tags": {
+    "addr:city": "Tualatin",
+    "addr:housenumber": "7703",
+    "addr:postcode": "97062",
+    "addr:state": "OR",
+    "addr:street": "Southwest Nyberg Street",
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "check_date": "2025-10-11",
+    "name": "BottleDrop Express",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13232043661,
+  "lat": 45.3803656,
+  "lon": -122.7582415,
+  "tags": {
+    "addr:city": "Tualatin",
+    "addr:housenumber": "19200",
+    "addr:postcode": "97062",
+    "addr:state": "OR",
+    "addr:street": "Southwest Martinazzi Avenue",
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "check_date": "2026-10-17",
+    "check_date:opening_hours": "2026-10-17",
+    "name": "BottleDrop Express",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13260786644,
+  "lat": 44.0095743,
+  "lon": -123.0349851,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "blue",
+    "opening_hours": "24/7",
+    "operator": "LCC",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13349323657,
+  "lat": 44.0446502,
+  "lon": -121.2867185,
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "name": "Cascade Disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13436974750,
+  "lat": 44.5649244,
+  "lon": -123.2826192,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13436974871,
+  "lat": 44.5646830,
+  "lon": -123.2780623,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13441812202,
+  "lat": 44.5644759,
+  "lon": -123.2763138,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13513628298,
+  "lat": 44.5666976,
+  "lon": -123.2800450,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13513650076,
+  "lat": 44.5668482,
+  "lon": -123.2774036,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13513675051,
+  "lat": 44.5664034,
+  "lon": -123.2796081,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13520720097,
+  "lat": 44.5668542,
+  "lon": -123.2756404,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13520760943,
+  "lat": 44.5673602,
+  "lon": -123.2769037,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13520788902,
+  "lat": 44.5668490,
+  "lon": -123.2766094,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13525448244,
+  "lat": 44.5657795,
+  "lon": -123.2799889,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13525483532,
+  "lat": 44.5671987,
+  "lon": -123.2800600,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13525485059,
+  "lat": 44.5649334,
+  "lon": -123.2813836,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13525489164,
+  "lat": 44.5650528,
+  "lon": -123.2801538,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13525492924,
+  "lat": 44.5676274,
+  "lon": -123.2794583,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13539258659,
+  "lat": 44.5665127,
+  "lon": -123.2804520,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13539320434,
+  "lat": 44.5643988,
+  "lon": -123.2857023,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13542251456,
+  "lat": 44.5674909,
+  "lon": -123.2758122,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13542270508,
+  "lat": 44.5662454,
+  "lon": -123.2750387,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13614220080,
+  "lat": 45.4096515,
+  "lon": -122.7224672,
+  "tags": {
+    "addr:city": "Lake Grove",
+    "addr:housenumber": "16199",
+    "addr:postcode": "97035",
+    "addr:state": "OR",
+    "addr:street": "Boones Ferry Road",
+    "amenity": "recycling",
+    "operator": "Albertsons",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13621569328,
+  "lat": 45.5364121,
+  "lon": -122.7080849,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "no",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13659079653,
+  "lat": 45.5061624,
+  "lon": -122.7642574,
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Haven at Golf Creek",
+    "recycling:cardboard": "yes",
+    "recycling:clothes": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13702694631,
+  "lat": 44.0682396,
+  "lon": -121.3017843,
+  "tags": {
+    "amenity": "recycling",
+    "brand": "ecoATM",
+    "brand:wikidata": "Q108793413",
+    "name": "ecoATM",
+    "recycling:mobile_phones": "yes",
+    "recycling_type": "vending_machine"
+  }
+},
+{
+  "type": "node",
+  "id": 13743816688,
+  "lat": 44.0029416,
+  "lon": -122.9803484,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13786661499,
+  "lat": 45.4903526,
+  "lon": -122.5820684,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13786661500,
+  "lat": 45.4903527,
+  "lon": -122.5820768,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13859487867,
+  "lat": 44.0458960,
+  "lon": -122.9046483,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:newspaper": "yes",
+    "recycling:paper": "no",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13878958029,
+  "lat": 45.3974504,
+  "lon": -122.7432805,
+  "tags": {
+    "amenity": "recycling",
+    "colour": "green",
+    "covered": "no",
+    "material": "metal",
+    "opening_hours": "24/7",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13906358345,
+  "lat": 45.5666352,
+  "lon": -122.6748081,
+  "tags": {
+    "amenity": "recycling",
+    "check_date": "2026-06-02",
+    "recycling:cans": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13946102295,
+  "lat": 42.1118561,
+  "lon": -124.1878189,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14006966881,
+  "lat": 45.7179171,
+  "lon": -123.8948709,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14024095780,
+  "lat": 45.4947141,
+  "lon": -122.8727264,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:shoes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14046341032,
+  "lat": 46.1967176,
+  "lon": -123.7974763,
+  "tags": {
+    "amenity": "recycling",
+    "check_date": "2026-07-24",
+    "recycling:cans": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14069829011,
+  "lat": 45.5250259,
+  "lon": -122.3966237,
+  "tags": {
+    "access": "private",
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14184183002,
+  "lat": 45.6323361,
+  "lon": -120.9132989,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14208092232,
+  "lat": 42.2223634,
+  "lon": -122.7453295,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 14225561145,
+  "lat": 45.5011904,
+  "lon": -122.4293742,
+  "tags": {
+    "addr:city": "Gresham",
+    "addr:housenumber": "510",
+    "addr:postcode": "97030",
+    "addr:state": "OR",
+    "addr:street": "Northeast Roberts Avenue",
+    "addr:unit": "Suite 401",
+    "amenity": "waste_transfer_station",
+    "name": "Dumpster Rental Gresham",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "phone": "+1-971-571-7248",
+    "website": "https://www.dumpsterrentalgresham.com"
+  }
+},
+{
+  "type": "node",
+  "id": 14236282723,
+  "lat": 44.0093789,
+  "lon": -123.0349787,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14308130840,
+  "lat": 45.6654405,
+  "lon": -118.8049821,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cardboard": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14321851431,
+  "lat": 44.0095093,
+  "lon": -123.0327540,
+  "tags": {
+    "amenity": "recycling",
+    "level": "0",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14353531720,
+  "lat": 44.0100134,
+  "lon": -123.0300340,
+  "tags": {
+    "amenity": "recycling",
+    "level": "0",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14353532274,
+  "lat": 44.0100424,
+  "lon": -123.0297155,
+  "tags": {
+    "amenity": "recycling",
+    "level": "1",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container",
+    "repeat_on": "1;2"
+  }
+},
+{
+  "type": "node",
+  "id": 14379024527,
+  "lat": 44.0090242,
+  "lon": -123.0346658,
+  "tags": {
+    "access": "yes",
+    "amenity": "recycling",
+    "colour": "blue",
+    "opening_hours": "24/7",
+    "operator": "Lane Community College",
+    "recycling:cans": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container",
+    "survey:date": "2026-11-14"
+  }
+},
+{
+  "type": "node",
+  "id": 14384555051,
+  "lat": 44.0098551,
+  "lon": -123.0315740,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14388007064,
+  "lat": 44.0108080,
+  "lon": -123.0331513,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14388105504,
+  "lat": 44.0108014,
+  "lon": -123.0332007,
+  "tags": {
+    "amenity": "recycling",
+    "opening_hours": "24/7",
+    "recycling:cardboard": "yes",
+    "recycling_type": "container",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14410861483,
+  "lat": 44.0098450,
+  "lon": -123.0298948,
+  "tags": {
+    "access": "yes",
+    "amenity": "recycling",
+    "colour": "blue",
+    "opening_hours": "24/7",
+    "operator": "Lane Community College",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container",
+    "survey:date": "2026-11-24"
+  }
+},
+{
+  "type": "node",
+  "id": 14454196201,
+  "lat": 45.5338652,
+  "lon": -122.5919270,
+  "tags": {
+    "addr:housenumber": "6929",
+    "addr:postcode": "97213",
+    "addr:street": "Northeast Halsey Street",
+    "amenity": "recycling",
+    "check_date": "2026-12-04",
+    "check_date:opening_hours": "2026-12-04",
+    "contact:instagram": "thearcpdxmetro",
+    "email": "repurposing@thearcpdx.org",
+    "name": "The Arc of Portland",
+    "opening_hours": "Th-Sa 09:00-17:00; Su 09:00-16:00",
+    "phone": "+1-503-223-7279",
+    "recycling_type": "centre",
+    "website": "https://thearcpdx.org/repurposing/"
+  }
+},
+{
+  "type": "node",
+  "id": 14454213201,
+  "lat": 45.5206534,
+  "lon": -122.6643524,
+  "tags": {
+    "addr:housenumber": "333",
+    "addr:postcode": "97214",
+    "addr:street": "Southeast 2nd Avenue",
+    "amenity": "recycling",
+    "check_date": "2026-12-04",
+    "check_date:opening_hours": "2026-12-04",
+    "email": "info@trashforpeace.org",
+    "name": "Trash for Peace",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+1-503-389-0354",
+    "recycling_type": "centre",
+    "website": "https://www.trashforpeace.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 41499658,
+  "center": {
+    "lat": 45.5922768,
+    "lon": -122.6778781
+  },
+  "tags": {
+    "addr:city": "Portland",
+    "addr:housenumber": "1176",
+    "addr:postcode": "97217",
+    "addr:state": "OR",
+    "addr:street": "North Hayden Meadows Drive",
+    "amenity": "recycling",
+    "branch": "Delta Park",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "yes",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.bottledropcenters.com/location/delta-park-redemption-center/"
+  }
+},
+{
+  "type": "way",
+  "id": 112651143,
+  "center": {
+    "lat": 45.5595999,
+    "lon": -122.5449173
+  },
+  "tags": {
+    "amenity": "recycling",
+    "building": "yes",
+    "name": "Columbia Recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 168743766,
+  "center": {
+    "lat": 42.2012347,
+    "lon": -122.7132259
+  },
+  "tags": {
+    "amenity": "recycling",
+    "name": "Ashland Recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 171844701,
+  "center": {
+    "lat": 44.6359578,
+    "lon": -124.0511478
+  },
+  "tags": {
+    "addr:city": "Newport",
+    "addr:housenumber": "158",
+    "addr:postcode": "97365",
+    "addr:state": "OR",
+    "addr:street": "East Olive Street",
+    "amenity": "recycling",
+    "branch": "Newport",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 200676604,
+  "center": {
+    "lat": 44.0592261,
+    "lon": -122.9921772
+  },
+  "tags": {
+    "addr:city": "Springfield",
+    "addr:housenumber": "2289",
+    "addr:postcode": "97477",
+    "addr:state": "OR",
+    "addr:street": "Olympic Street",
+    "amenity": "recycling",
+    "branch": "Springfield",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "building:levels": "1",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "operator:type": "private_non_profit",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "start_date": "1978"
+  }
+},
+{
+  "type": "way",
+  "id": 238133375,
+  "center": {
+    "lat": 42.4238153,
+    "lon": -123.3193621
+  },
+  "tags": {
+    "addr:city": "Grants Pass",
+    "addr:housenumber": "1040",
+    "addr:postcode": "97527",
+    "addr:state": "OR",
+    "addr:street": "Rogue River Highway",
+    "amenity": "recycling",
+    "atm": "yes",
+    "branch": "Grants Pass",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 271498623,
+  "center": {
+    "lat": 45.5339135,
+    "lon": -122.6341080
+  },
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "operator:type": "private",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 283542331,
+  "center": {
+    "lat": 44.0411254,
+    "lon": -123.0432956
+  },
+  "tags": {
+    "addr:city": "Eugene",
+    "addr:housenumber": "3425",
+    "addr:postcode": "97403",
+    "addr:state": "OR",
+    "addr:street": "East 17th Avenue",
+    "amenity": "recycling",
+    "building": "yes",
+    "name": "EcoSort",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Waste Connections",
+    "operator:type": "private",
+    "recycling:aluminium": "yes",
+    "recycling:asphalt": "yes",
+    "recycling:concrete": "yes",
+    "recycling:scrap_metal": "yes",
+    "recycling:wood": "yes",
+    "recycling_type": "centre",
+    "source": "Bing",
+    "website": "https://www.ecosort.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 298681151,
+  "center": {
+    "lat": 45.4695233,
+    "lon": -122.6916264
+  },
+  "tags": {
+    "addr:city": "Portland",
+    "addr:housenumber": "7635",
+    "addr:postcode": "97219",
+    "addr:street": "Southwest Barbur Boulevard",
+    "amenity": "recycling",
+    "brand": "Goodwill",
+    "brand:wikidata": "Q5583655",
+    "building": "retail",
+    "drive_through": "yes",
+    "name": "Goodwill Donation Center",
+    "opening_hours": "09:00-20:00",
+    "operator": "Goodwill Industries of Lane and South Coast Counties",
+    "operator:wikidata": "Q114921244",
+    "recycling:books": "yes",
+    "recycling:clothes": "yes",
+    "recycling:electrical_appliances": "yes",
+    "recycling:electrical_items": "yes",
+    "recycling:shoes": "yes",
+    "recycling:small_appliances": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.goodwill.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 317137621,
+  "center": {
+    "lat": 45.5205617,
+    "lon": -123.0943130
+  },
+  "tags": {
+    "addr:city": "Forest Grove",
+    "addr:housenumber": "2933",
+    "addr:postcode": "97116",
+    "addr:street": "Pacific Avenue",
+    "amenity": "recycling",
+    "branch": "Forest Grove",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 328702638,
+  "center": {
+    "lat": 45.5509373,
+    "lon": -122.9020761
+  },
+  "tags": {
+    "amenity": "recycling",
+    "building": "yes",
+    "ele": "65.4",
+    "height": "4.7",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 331189695,
+  "center": {
+    "lat": 45.5308068,
+    "lon": -122.8691118
+  },
+  "tags": {
+    "addr:city": "Hillsboro",
+    "addr:housenumber": "10738",
+    "addr:postcode": "97006",
+    "addr:street": "Northeast Eider Court",
+    "amenity": "recycling",
+    "building": "yes",
+    "height": "9.6",
+    "name": "Goodwill Donation Center",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 331409180,
+  "center": {
+    "lat": 45.4869879,
+    "lon": -122.7727019
+  },
+  "tags": {
+    "addr:city": "Beaverton",
+    "addr:housenumber": "9307",
+    "addr:postcode": "97005",
+    "addr:state": "OR",
+    "addr:street": "Southwest Beaverton Hillsdale Highway",
+    "amenity": "recycling",
+    "branch": "Beaverton",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "yes",
+    "height": "8.6",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "09:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "phone": "+1-877-912-2019",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://bottledrop.com/location/beaverton-redemption-center/"
+  }
+},
+{
+  "type": "way",
+  "id": 338279698,
+  "center": {
+    "lat": 45.4878370,
+    "lon": -122.7337004
+  },
+  "tags": {
+    "addr:city": "Portland",
+    "addr:housenumber": "5431",
+    "addr:postcode": "97221",
+    "addr:state": "OR",
+    "addr:street": "Southwest Beaverton Hillsdale Highway",
+    "amenity": "recycling",
+    "brand:wikipedia": "en:Goodwill Industries",
+    "building": "yes",
+    "name": "Goodwill Donation Center",
+    "recycling:clothes": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.goodwill.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 349936751,
+  "center": {
+    "lat": 45.8425865,
+    "lon": -122.8162431
+  },
+  "tags": {
+    "addr:city": "Saint Helens",
+    "addr:housenumber": "1601",
+    "addr:postcode": "97051",
+    "addr:state": "OR",
+    "addr:street": "Railroad Avenue",
+    "amenity": "recycling",
+    "landuse": "industrial",
+    "name": "Columbia County Transfer Station",
+    "note": "waste_transfer_station",
+    "opening_hours": "Mo-Sa 08:00-17:00",
+    "phone": "+1-503-366-2613",
+    "recycling:aluminium": "yes",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:drugs": "no",
+    "recycling:engine_oil": "yes",
+    "recycling:glass": "yes",
+    "recycling:hazardous_waste": "yes",
+    "recycling:magazines": "yes",
+    "recycling:newspaper": "yes",
+    "recycling:paper": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 353081078,
+  "center": {
+    "lat": 45.4956433,
+    "lon": -122.9154370
+  },
+  "tags": {
+    "addr:city": "Hillsboro",
+    "addr:housenumber": "6440",
+    "addr:postcode": "97123",
+    "addr:street": "Southeast Alexander Street",
+    "amenity": "recycling",
+    "building": "yes",
+    "ele": "60.6",
+    "email": "info@farwestrecycling.com",
+    "height": "11.3",
+    "name": "Far West Recycling",
+    "phone": "+1-503-255-2299",
+    "recycling:electrical_appliances": "yes",
+    "recycling:glass": "yes",
+    "recycling:paper": "yes",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 368810809,
+  "center": {
+    "lat": 45.5368830,
+    "lon": -122.4229668
+  },
+  "tags": {
+    "addr:city": "Wood Village",
+    "addr:housenumber": "23345",
+    "addr:postcode": "97060",
+    "addr:state": "OR",
+    "addr:street": "Northeast Halsey Street",
+    "amenity": "recycling",
+    "branch": "Wood Village",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "ele": "44.1",
+    "height": "6.8",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 371066384,
+  "center": {
+    "lat": 45.4984699,
+    "lon": -122.4181475
+  },
+  "tags": {
+    "addr:city": "Gresham",
+    "addr:housenumber": "1313",
+    "addr:postcode": "97030",
+    "addr:state": "OR",
+    "addr:street": "East Powell Boulevard",
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "yes",
+    "check_date": "2026-05-19",
+    "contact:facebook": "https://www.facebook.com/oregonbottledrop",
+    "contact:instagram": "https://www.instagram.com/oregonbottledrop",
+    "ele": "108.7",
+    "height": "5.2",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "operator:type": "private",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://bottledrop.com/location/gresham-redemption-center/"
+  }
+},
+{
+  "type": "way",
+  "id": 438736577,
+  "center": {
+    "lat": 45.4162248,
+    "lon": -122.7918068
+  },
+  "tags": {
+    "addr:city": "Tigard",
+    "addr:housenumber": "14411",
+    "addr:postcode": "97224",
+    "addr:state": "OR",
+    "addr:street": "Southwest Pacific Highway",
+    "amenity": "recycling",
+    "branch": "Tigard",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "yes",
+    "description": "Oregon Redemption Center",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "08:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://bottledrop.com/location/tigard-redemption-center/"
+  }
+},
+{
+  "type": "way",
+  "id": 439771774,
+  "center": {
+    "lat": 44.0422772,
+    "lon": -123.0466951
+  },
+  "tags": {
+    "addr:city": "Springfield",
+    "addr:housenumber": "3100",
+    "addr:postcode": "97403",
+    "addr:state": "OR",
+    "addr:street": "East 17th Avenue",
+    "amenity": "waste_transfer_station",
+    "charge": "13 USD",
+    "contact:facebook": "WasteWiseLaneCounty",
+    "contact:instagram": "wastewiselanecounty",
+    "email": "wastemgmt@lanecountyor.gov",
+    "fee": "no",
+    "name": "Glenwood Transfer Station",
+    "note": "boundary approximate",
+    "opening_hours": "Mo-Sa 08:00-18:00; Su 08:00-17:00",
+    "operator": "Lane County Public Works - Waste Management Division",
+    "operator:type": "government",
+    "phone": "+1 541 682 4120",
+    "source": "Bing",
+    "website": "https://www.lanecounty.org/government/county_departments/public_works/waste_management"
+  }
+},
+{
+  "type": "way",
+  "id": 452147882,
+  "center": {
+    "lat": 44.8967129,
+    "lon": -122.9395587
+  },
+  "tags": {
+    "addr:city": "Salem",
+    "addr:housenumber": "3250",
+    "addr:postcode": "97317",
+    "addr:state": "OR",
+    "addr:street": "Deer Park Drive Southeast",
+    "amenity": "waste_transfer_station",
+    "name": "Salem-Keizer Recycling and Transfer Station",
+    "operator": "Marion County",
+    "recycling_type": "centre",
+    "website": "https://www.co.marion.or.us/PW/ES/disposal/Pages/skrts.aspx"
+  }
+},
+{
+  "type": "way",
+  "id": 471177120,
+  "center": {
+    "lat": 44.4017891,
+    "lon": -124.0706469
+  },
+  "tags": {
+    "addr:city": "Waldport",
+    "addr:housenumber": "235",
+    "addr:postcode": "97394",
+    "addr:state": "OR",
+    "addr:street": "Southwest Dahl Avenue",
+    "amenity": "waste_transfer_station",
+    "building": "office",
+    "name": "Dahl Disposal Service - Waldport",
+    "opening_hours": "Tu-Sa 08:30-16:30",
+    "operator": "Dahl Disposal Service",
+    "operator:type": "private",
+    "phone": "+1-541-563-3888",
+    "waste": "household;trash;recycling",
+    "website": "https://www.dahldisposalservice.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 473249699,
+  "center": {
+    "lat": 45.2999238,
+    "lon": -122.7712671
+  },
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "yes",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 481143154,
+  "center": {
+    "lat": 45.7109567,
+    "lon": -123.9272128
+  },
+  "tags": {
+    "amenity": "recycling",
+    "check_date": "2026-07-12",
+    "landuse": "industrial",
+    "name": "Manzanita Transfer Station",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 481313372,
+  "center": {
+    "lat": 45.4068223,
+    "lon": -122.7969433
+  },
+  "tags": {
+    "addr:city": "King City",
+    "addr:housenumber": "15595",
+    "addr:postcode": "97224",
+    "addr:state": "OR",
+    "addr:street": "Southwest 116th Avenue",
+    "amenity": "recycling",
+    "building": "yes",
+    "ele": "59.7",
+    "height": "7.0",
+    "name": "Goodwill",
+    "opening_hours": "09:00-20:00",
+    "recycling:clothes": "yes",
+    "recycling_type": "centre",
+    "website": "https://meetgoodwill.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 482738258,
+  "center": {
+    "lat": 45.4876741,
+    "lon": -122.6390585
+  },
+  "tags": {
+    "addr:city": "Portland",
+    "addr:housenumber": "4930",
+    "addr:postcode": "97202",
+    "addr:state": "OR",
+    "addr:street": "Southeast 26th Avenue",
+    "amenity": "recycling",
+    "building": "industrial",
+    "name": "Far West Recycling",
+    "opening_hours": "08:00-16:00",
+    "phone": "+1-503-238-1640",
+    "recycling:glass": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.farwestrecycling.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 492651962,
+  "center": {
+    "lat": 45.4550756,
+    "lon": -122.7250562
+  },
+  "tags": {
+    "amenity": "recycling",
+    "building": "yes",
+    "recycling:clothes": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 500320872,
+  "center": {
+    "lat": 45.5274555,
+    "lon": -122.5382225
+  },
+  "tags": {
+    "addr:city": "Portland",
+    "addr:housenumber": "555",
+    "addr:postcode": "97230",
+    "addr:state": "OR",
+    "addr:street": "Northeast 122nd Avenue",
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "yes",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://bottledrop.com/location/glisan-redemption-center/"
+  }
+},
+{
+  "type": "way",
+  "id": 503284899,
+  "center": {
+    "lat": 44.0576735,
+    "lon": -121.3044350
+  },
+  "tags": {
+    "addr:city": "Bend",
+    "addr:housenumber": "755",
+    "addr:postcode": "97701",
+    "addr:state": "OR",
+    "addr:street": "Northeast 2nd Street",
+    "amenity": "recycling",
+    "branch": "Redemption Center",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Express",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 511707064,
+  "center": {
+    "lat": 44.0277895,
+    "lon": -116.9443494
+  },
+  "tags": {
+    "addr:city": "Ontario",
+    "addr:housenumber": "325",
+    "addr:postcode": "97914",
+    "addr:state": "OR",
+    "addr:street": "Northeast Goodfellow Lane",
+    "amenity": "recycling",
+    "branch": "Ontario",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Express",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 545411612,
+  "center": {
+    "lat": 43.2449764,
+    "lon": -123.3532245
+  },
+  "tags": {
+    "amenity": "recycling",
+    "brand": "The Salvation Army",
+    "brand:wikidata": "Q188307",
+    "building": "yes",
+    "name": "The Salvation Army",
+    "recycling:clothes": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 552239345,
+  "center": {
+    "lat": 43.2272133,
+    "lon": -123.3461449
+  },
+  "tags": {
+    "addr:city": "Roseburg",
+    "addr:housenumber": "740",
+    "addr:postcode": "97470",
+    "addr:state": "OR",
+    "addr:street": "Northeast Garden Valley Boulevard",
+    "amenity": "recycling",
+    "branch": "Roseburg",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 605500410,
+  "center": {
+    "lat": 45.4282079,
+    "lon": -122.4862792
+  },
+  "tags": {
+    "amenity": "recycling",
+    "building": "yes",
+    "name": "Fred Meyer",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 617751644,
+  "center": {
+    "lat": 45.4013866,
+    "lon": -122.7342462
+  },
+  "tags": {
+    "addr:city": "Lake Oswego",
+    "addr:housenumber": "17162",
+    "addr:postcode": "97035",
+    "addr:state": "OR",
+    "addr:street": "Boones Ferry Road",
+    "amenity": "recycling",
+    "brand": "Goodwill",
+    "brand:wikidata": "Q5583655",
+    "building": "yes",
+    "name": "Goodwill",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "recycling:clothes": "yes",
+    "recycling_type": "centre",
+    "website": "https://meetgoodwill.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 632249319,
+  "center": {
+    "lat": 44.0354316,
+    "lon": -121.2990979
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 632249320,
+  "center": {
+    "lat": 44.0350098,
+    "lon": -121.2993867
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 656303788,
+  "center": {
+    "lat": 44.2652644,
+    "lon": -121.1703331
+  },
+  "tags": {
+    "addr:city": "Redmond",
+    "addr:housenumber": "1204",
+    "addr:postcode": "97756",
+    "addr:state": "OR",
+    "addr:street": "Southeast Lake Road",
+    "amenity": "recycling",
+    "branch": "Redmond",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 675584137,
+  "center": {
+    "lat": 45.4241871,
+    "lon": -122.7612193
+  },
+  "tags": {
+    "addr:city": "Tigard",
+    "addr:housenumber": "13240",
+    "addr:postcode": "97223",
+    "addr:state": "OR",
+    "addr:street": "Southwest Wall Street",
+    "amenity": "recycling",
+    "building": "yes",
+    "fax": "+1-503-217-3161",
+    "name": "Agilyx",
+    "phone": "+1-503-217-3160",
+    "recycling:polystyrene_foam": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.agilyx.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 691553200,
+  "center": {
+    "lat": 44.0607245,
+    "lon": -121.0260183
+  },
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "landuse": "industrial",
+    "name": "Alfalfa Transfer Station"
+  }
+},
+{
+  "type": "way",
+  "id": 736784439,
+  "center": {
+    "lat": 45.5678851,
+    "lon": -122.7475887
+  },
+  "tags": {
+    "addr:city": "Portland",
+    "addr:country": "US",
+    "addr:housenumber": "6161",
+    "addr:postcode": "97210",
+    "addr:state": "OR",
+    "addr:street": "Northwest 61st Avenue",
+    "amenity": "waste_transfer_station",
+    "hazmat": "yes",
+    "landuse": "industrial",
+    "name": "Metro Central Transfer Station",
+    "opening_hours": "08:00-17:00",
+    "operator": "Metro",
+    "operator:type": "public",
+    "operator:wikidata": "Q10793118",
+    "smoking": "no",
+    "website": "https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 755371389,
+  "center": {
+    "lat": 44.0505584,
+    "lon": -123.1250505
+  },
+  "tags": {
+    "addr:city": "Eugene",
+    "addr:housenumber": "2105",
+    "addr:postcode": "97402",
+    "addr:state": "OR",
+    "addr:street": "West Broadway",
+    "amenity": "recycling",
+    "branch": "Eugene",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "Apr-Sep 08:00-18:00; Oct-Mar 08:00-19:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "toilets": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 769167662,
+  "center": {
+    "lat": 44.8825846,
+    "lon": -123.0321722
+  },
+  "tags": {
+    "addr:city": "Salem",
+    "addr:housenumber": "1140",
+    "addr:state": "OR",
+    "addr:street": "Boone Road Southeast",
+    "amenity": "waste_transfer_station",
+    "building": "yes",
+    "operator": "D&O Garbage Service",
+    "website": "https://dogarbage.com/recycle-deposit-24-hour-drop-sites/"
+  }
+},
+{
+  "type": "way",
+  "id": 769194090,
+  "center": {
+    "lat": 45.1785570,
+    "lon": -122.8564862
+  },
+  "tags": {
+    "addr:city": "Woodburn",
+    "addr:housenumber": "17827",
+    "addr:postcode": "97071",
+    "addr:state": "OR",
+    "addr:street": "Whitney Lane Northeast",
+    "amenity": "recycling",
+    "name": "North Marion Recycling & Transfer Station",
+    "recycling_type": "centre",
+    "website": "https://www.co.marion.or.us/PW/ES/disposal/Pages/nmrts.aspx"
+  }
+},
+{
+  "type": "way",
+  "id": 863107045,
+  "center": {
+    "lat": 43.8860641,
+    "lon": -121.4405450
+  },
+  "tags": {
+    "addr:city": "Sunriver",
+    "addr:housenumber": "57570",
+    "addr:postcode": "97707",
+    "addr:state": "OR",
+    "addr:street": "Sun Eagle Lane",
+    "amenity": "recycling",
+    "building": "industrial",
+    "name": "Sunriver Recycling Center",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Sunriver Owners Association",
+    "operator:type": "community",
+    "phone": "+1-541-593-2483",
+    "recycling:aluminium": "yes",
+    "recycling:beverage_cartons": "yes",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:cartons": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:magazines": "yes",
+    "recycling:newspaper": "yes",
+    "recycling:paper": "yes",
+    "recycling:paper_packaging": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://www.sunriverowners.org/departments/public-works/recycling-center"
+  }
+},
+{
+  "type": "way",
+  "id": 868881463,
+  "center": {
+    "lat": 45.8461577,
+    "lon": -122.8209710
+  },
+  "tags": {
+    "addr:city": "Saint Helens",
+    "addr:housenumber": "2115",
+    "addr:postcode": "97051",
+    "addr:state": "OR",
+    "addr:street": "Gable Road",
+    "amenity": "waste_transfer_station",
+    "building": "yes",
+    "fee": "yes",
+    "name": "Hudson Garbage Service",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "phone": "+1-503-397-1534",
+    "waste": "household;recycling",
+    "website": "https://www.hudsongarbage.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 880457471,
+  "center": {
+    "lat": 42.3377668,
+    "lon": -122.8979901
+  },
+  "tags": {
+    "addr:city": "Medford",
+    "addr:housenumber": "1179",
+    "addr:postcode": "97501",
+    "addr:state": "OR",
+    "addr:street": "Stowe Avenue",
+    "amenity": "recycling",
+    "branch": "Medford",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 889069033,
+  "center": {
+    "lat": 45.4978771,
+    "lon": -122.9116668
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 908168662,
+  "center": {
+    "lat": 45.4938748,
+    "lon": -122.9714335
+  },
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 922364322,
+  "center": {
+    "lat": 44.3296781,
+    "lon": -123.3603707
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 932368239,
+  "center": {
+    "lat": 42.2024847,
+    "lon": -122.7112547
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling:compost": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 951844074,
+  "center": {
+    "lat": 44.9570156,
+    "lon": -123.0323829
+  },
+  "tags": {
+    "addr:city": "Salem",
+    "addr:housenumber": "1880",
+    "addr:state": "OR",
+    "addr:street": "Commercial Street Northeast",
+    "amenity": "recycling",
+    "branch": "Northeast Salem",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "retail",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "Apr-Sep 08:00-19:00; Oct-Mar 08:00-18:00; Dec 24 08:00-16:00; Dec 25 off; Dec 31 08:00-16:00; Jan 01 off",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 985172301,
+  "center": {
+    "lat": 45.8410784,
+    "lon": -119.3017531
+  },
+  "tags": {
+    "addr:city": "Herminston",
+    "addr:housenumber": "740",
+    "addr:postcode": "97838",
+    "addr:state": "OR",
+    "addr:street": "West Herminston Avenue",
+    "amenity": "recycling",
+    "branch": "Herminston",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 985173667,
+  "center": {
+    "lat": 42.2173744,
+    "lon": -121.7567818
+  },
+  "tags": {
+    "addr:city": "Klamath Falls",
+    "addr:housenumber": "2702",
+    "addr:postcode": "97603",
+    "addr:state": "OR",
+    "addr:street": "Eberlein Avenue",
+    "amenity": "recycling",
+    "branch": "Klamath Falls",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 995999474,
+  "center": {
+    "lat": 43.8594861,
+    "lon": -123.2567950
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling:green_waste": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1030542770,
+  "center": {
+    "lat": 45.4976428,
+    "lon": -122.9093981
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1030542779,
+  "center": {
+    "lat": 45.4970318,
+    "lon": -122.9115902
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1035737328,
+  "center": {
+    "lat": 44.6319247,
+    "lon": -123.9528434
+  },
+  "tags": {
+    "addr:city": "Toledo",
+    "addr:full": "5441 Highway 20",
+    "addr:housenumber": "5441",
+    "addr:postcode": "97391",
+    "addr:state": "OR",
+    "addr:street": "Highway 20",
+    "alt_name": "Toledo Transfer Station",
+    "amenity": "waste_transfer_station",
+    "email": "dds@www.dahldisposalservice.com",
+    "name": "Dahl Disposal Service - Toledo",
+    "opening_hours": "Mo-Sa 08:30-16:30",
+    "phone": "+1-541-336-2932",
+    "website": "https://www.dahldisposalservice.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1040971520,
+  "center": {
+    "lat": 43.7981687,
+    "lon": -123.0413170
+  },
+  "tags": {
+    "addr:city": "Cottage Grove",
+    "addr:housenumber": "2494",
+    "addr:postcode": "97424",
+    "addr:state": "OR",
+    "addr:street": "East Whiteaker Avenue",
+    "amenity": "recycling",
+    "recycling:electrical_items": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1044082423,
+  "center": {
+    "lat": 45.5410461,
+    "lon": -122.7035355
+  },
+  "tags": {
+    "amenity": "recycling",
+    "landuse": "industrial",
+    "name": "Calbag Metals Recycling",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1044621894,
+  "center": {
+    "lat": 45.7111231,
+    "lon": -123.9268020
+  },
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "building": "yes",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1044622166,
+  "center": {
+    "lat": 45.7107911,
+    "lon": -123.9271826
+  },
+  "tags": {
+    "amenity": "recycling",
+    "building": "yes",
+    "recycling_type": "centre",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1064552536,
+  "center": {
+    "lat": 44.6336603,
+    "lon": -123.0786651
+  },
+  "tags": {
+    "addr:city": "Albany",
+    "addr:housenumber": "2141",
+    "addr:postcode": "97322",
+    "addr:state": "OR",
+    "addr:street": "Santiam Highway Southeast",
+    "amenity": "recycling",
+    "branch": "Albany",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "commercial",
+    "name": "BottleDrop Redemption Center",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "source": "node #9108119573"
+  }
+},
+{
+  "type": "way",
+  "id": 1075391960,
+  "center": {
+    "lat": 43.6113991,
+    "lon": -123.2896801
+  },
+  "tags": {
+    "amenity": "waste_transfer_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1082574579,
+  "center": {
+    "lat": 43.7993949,
+    "lon": -123.0264817
+  },
+  "tags": {
+    "addr:city": "Cottage Grove",
+    "addr:housenumber": "78760",
+    "addr:postcode": "97424",
+    "addr:state": "OR",
+    "addr:street": "Sears Road",
+    "amenity": "waste_transfer_station",
+    "charge": "13 USD",
+    "dog": "no",
+    "fee": "yes",
+    "name": "Cottage Grove Dump",
+    "official_name": "Cottage Grove Transfer Site",
+    "opening_hours": "We-Sa 08:00-18:00",
+    "operator": "Lane County",
+    "operator:type": "government",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+1 541 942 8986;+1 541 954 1935",
+    "waste": "mixed;household;trash"
+  }
+},
+{
+  "type": "way",
+  "id": 1082574583,
+  "center": {
+    "lat": 43.7992397,
+    "lon": -123.0257533
+  },
+  "tags": {
+    "amenity": "recycling",
+    "dog": "no",
+    "opening_hours": "We-Sa 08:00-18:00",
+    "operator": "Lane County",
+    "operator:type": "government",
+    "recycling:aluminium": "yes",
+    "recycling:batteries": "yes",
+    "recycling:cans": "yes",
+    "recycling:electrical_appliances": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic_packaging": "yes",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1091237939,
+  "center": {
+    "lat": 44.9050365,
+    "lon": -123.0411305
+  },
+  "tags": {
+    "addr:city": "Salem",
+    "addr:housenumber": "3450",
+    "addr:postcode": "97302",
+    "addr:state": "OR",
+    "addr:street": "Commercial Street Southeast",
+    "amenity": "recycling",
+    "building": "kiosk",
+    "building:levels": "1",
+    "name": "BottleDrop Express",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container",
+    "roof:shape": "gabled",
+    "source": "microsoft/BuildingFootprints",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1096366352,
+  "center": {
+    "lat": 44.5921528,
+    "lon": -123.2491255
+  },
+  "tags": {
+    "addr:city": "Corvallis",
+    "addr:housenumber": "110",
+    "addr:postcode": "97330",
+    "addr:state": "OR",
+    "addr:street": "Northwest Walnut Boulevard",
+    "amenity": "recycling",
+    "check_date": "2026-07-30",
+    "name": "Republic Services Corvallis Recycle Depot",
+    "opening_hours": "07:00-19:00",
+    "operator": "Republic Services",
+    "phone": "+1 541 754 0444",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1096840774,
+  "center": {
+    "lat": 44.5530918,
+    "lon": -123.2641537
+  },
+  "tags": {
+    "amenity": "recycling",
+    "check_date": "2026-10-24",
+    "check_date:opening_hours": "2026-10-24",
+    "name": "First Alternative Co-op Recycling Center",
+    "opening_hours": "09:00-17:00",
+    "operator:type": "private",
+    "recycling:aluminium": "yes",
+    "recycling:batteries": "no",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:cork": "no",
+    "recycling:electrical_appliances": "no",
+    "recycling:electronics": "no",
+    "recycling:engine_oil": "no",
+    "recycling:furniture": "no",
+    "recycling:glass": "no",
+    "recycling:glass_bottles": "yes",
+    "recycling:light_bulbs": "no",
+    "recycling:packing_peanuts": "no",
+    "recycling:paint": "no",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling:plastic_bags": "no",
+    "recycling:scrap_metal": "yes",
+    "recycling:styrofoam": "yes",
+    "recycling:tires": "no",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1098730402,
+  "center": {
+    "lat": 44.0421558,
+    "lon": -123.0299127
+  },
+  "tags": {
+    "addr:city": "Eugene",
+    "addr:postcode": "97403",
+    "addr:state": "OR",
+    "addr:street": "Franklin Boulevard",
+    "amenity": "recycling",
+    "building": "yes",
+    "name": "BRING Recycling",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843909,
+  "center": {
+    "lat": 44.0427872,
+    "lon": -123.0468549
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843910,
+  "center": {
+    "lat": 44.0427449,
+    "lon": -123.0468262
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843911,
+  "center": {
+    "lat": 44.0427243,
+    "lon": -123.0468116
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843912,
+  "center": {
+    "lat": 44.0427295,
+    "lon": -123.0467100
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843913,
+  "center": {
+    "lat": 44.0426653,
+    "lon": -123.0466448
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:tires": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843914,
+  "center": {
+    "lat": 44.0426400,
+    "lon": -123.0466542
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:wood": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843915,
+  "center": {
+    "lat": 44.0426176,
+    "lon": -123.0466619
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:wood": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843916,
+  "center": {
+    "lat": 44.0425922,
+    "lon": -123.0466686
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:wood": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843917,
+  "center": {
+    "lat": 44.0423170,
+    "lon": -123.0466670
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:yard_waste": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1104843918,
+  "center": {
+    "lat": 44.0423152,
+    "lon": -123.0465937
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:concrete": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1105112759,
+  "center": {
+    "lat": 44.0428129,
+    "lon": -123.0471316
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:cardboard": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1105112760,
+  "center": {
+    "lat": 44.0428156,
+    "lon": -123.0470325
+  },
+  "tags": {
+    "amenity": "recycling",
+    "operator": "Lane County Waste Management",
+    "recycling:cardboard": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1112302508,
+  "center": {
+    "lat": 43.9162966,
+    "lon": -122.9951067
+  },
+  "tags": {
+    "addr:city": "Creswell",
+    "addr:housenumber": "34293",
+    "addr:postcode": "97426",
+    "addr:state": "OR",
+    "addr:street": "East Cloverdale Road",
+    "amenity": "waste_transfer_station",
+    "fixme": "Visit and get fee amount, accepted recycling, etc.",
+    "name": "Creswell Dump"
+  }
+},
+{
+  "type": "way",
+  "id": 1125949110,
+  "center": {
+    "lat": 43.9817978,
+    "lon": -123.0115407
+  },
+  "tags": {
+    "addr:city": "Eugene",
+    "addr:housenumber": "85386",
+    "addr:postcode": "97405",
+    "addr:state": "OR",
+    "addr:street": "Highway 99 South",
+    "amenity": "recycling",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/people/Staton-Metal-Recycling/61550261912465/",
+    "email": "info@statonco.com",
+    "name": "Staton Metal Recycling",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+1 541 726 9422;+1 541 744 1303",
+    "recycling_type": "centre",
+    "source": "microsoft/BuildingFootprints",
+    "website": "https://www.statonco.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1156894686,
+  "center": {
+    "lat": 45.4920537,
+    "lon": -122.6252924
+  },
+  "tags": {
+    "amenity": "recycling",
+    "content": "manure",
+    "recycling:compost": "yes",
+    "recycling:organic_waste": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1156894690,
+  "center": {
+    "lat": 45.4918044,
+    "lon": -122.6254846
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling:compost": "yes",
+    "recycling:green_waste": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1160037796,
+  "center": {
+    "lat": 45.4698062,
+    "lon": -122.6916868
+  },
+  "tags": {
+    "amenity": "recycling",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "name": "BottleDrop Express",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1166028029,
+  "center": {
+    "lat": 43.7828305,
+    "lon": -121.4461583
+  },
+  "tags": {
+    "addr:state": "OR",
+    "amenity": "waste_transfer_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1196168389,
+  "center": {
+    "lat": 44.9335129,
+    "lon": -123.9762582
+  },
+  "tags": {
+    "addr:city": "Lincoln City",
+    "addr:housenumber": "288",
+    "addr:postcode": "97367",
+    "addr:state": "OR",
+    "addr:street": "South Anderson Creek Road",
+    "amenity": "waste_transfer_station",
+    "charge": "22.00 USD/1 cubic yard",
+    "fee": "yes",
+    "name": "Schooner Creek Public Transfer Station",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "operator": "North Lincoln Sanitary Service",
+    "operator:type": "public",
+    "waste": "woody_debris;household;trash;scrap_metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1225144999,
+  "center": {
+    "lat": 45.5381717,
+    "lon": -122.5361887
+  },
+  "tags": {
+    "amenity": "recycling",
+    "name": "Environmentally Conscious Recycling",
+    "recycling:cardboard": "yes",
+    "recycling:wood": "yes",
+    "recycling_type": "centre",
+    "short_name": "ECR"
+  }
+},
+{
+  "type": "way",
+  "id": 1251743425,
+  "center": {
+    "lat": 42.4214408,
+    "lon": -123.3558435
+  },
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "name": "Souther Oregon Sanitation"
+  }
+},
+{
+  "type": "way",
+  "id": 1287752297,
+  "center": {
+    "lat": 45.2380237,
+    "lon": -120.1830067
+  },
+  "tags": {
+    "addr:city": "Condon",
+    "addr:housenumber": "125",
+    "addr:postcode": "97823",
+    "addr:state": "OR",
+    "addr:street": "North East Street",
+    "amenity": "recycling",
+    "name": "Condon Recycle Depot",
+    "operator": "City of Condon",
+    "operator:type": "government",
+    "recycling:cans": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "centre",
+    "website": "https://cityofcondon.com/recycling/"
+  }
+},
+{
+  "type": "way",
+  "id": 1303819362,
+  "center": {
+    "lat": 43.7264811,
+    "lon": -122.4303541
+  },
+  "tags": {
+    "addr:city": "Oakridge",
+    "addr:housenumber": "48977",
+    "addr:postcode": "97463",
+    "addr:state": "OR",
+    "addr:street": "Kitson Springs Road",
+    "amenity": "waste_transfer_station",
+    "name": "Oakridge Transfer Station",
+    "opening_hours": "Nov-Mar We-Sa 08:00-18:00; Apr-Sep We-Sa 09:00-17:00"
+  }
+},
+{
+  "type": "way",
+  "id": 1358514672,
+  "center": {
+    "lat": 43.9088919,
+    "lon": -122.8524740
+  },
+  "tags": {
+    "addr:city": "Dexter",
+    "addr:housenumber": "82572",
+    "addr:postcode": "97431",
+    "addr:state": "OR",
+    "addr:street": "Rattlesnake Road",
+    "amenity": "waste_transfer_station",
+    "name": "Rattlesnake Dump",
+    "official_name": "Rattlesnake Transfer Site",
+    "opening_hours": "Apr-Sep 08:00-18:00; Oct-Mar 09:00-17:00",
+    "operator": "Lane County",
+    "operator:type": "government",
+    "payment:cash": "yes",
+    "payment:cheque": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1361586742,
+  "center": {
+    "lat": 43.6524986,
+    "lon": -123.6273195
+  },
+  "tags": {
+    "addr:city": "Elkton",
+    "addr:housenumber": "250",
+    "addr:postcode": "97436",
+    "addr:state": "OR",
+    "addr:street": "Elkton Transfer Road",
+    "amenity": "waste_transfer_station",
+    "name": "Elkton Dump",
+    "opening_hours": "We 08:00-18:00; Sa[2] 08:00-18:00",
+    "operator": "Douglas County Solid Waste Department",
+    "operator:type": "government",
+    "website": "https://douglascountyor.gov/396/Solid-Waste"
+  }
+},
+{
+  "type": "way",
+  "id": 1387070115,
+  "center": {
+    "lat": 42.3186603,
+    "lon": -122.8612264
+  },
+  "tags": {
+    "addr:city": "Medford",
+    "addr:housenumber": "247",
+    "addr:postcode": "97501",
+    "addr:state": "OR",
+    "addr:street": "East Barnett Avenue",
+    "addr:unit": "108",
+    "amenity": "recycling",
+    "building": "commercial",
+    "building:units": "6",
+    "email": "support@afterbits.com",
+    "name": "AfterBits Electronic Recycling",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-541-444-3322",
+    "recycling:batteries": "yes",
+    "recycling:electrical_items": "yes",
+    "recycling_type": "centre",
+    "source": "esri/Jackson_County_OR_Buildings",
+    "website": "https://www.afterbits.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1395900016,
+  "center": {
+    "lat": 43.7991849,
+    "lon": -123.0256306
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1395900017,
+  "center": {
+    "lat": 43.7992414,
+    "lon": -123.0256380
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1395900018,
+  "center": {
+    "lat": 43.7990549,
+    "lon": -123.0256328
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1395900020,
+  "center": {
+    "lat": 43.7993372,
+    "lon": -123.0256109
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1395900021,
+  "center": {
+    "lat": 43.7993995,
+    "lon": -123.0256234
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling:scrap_metal": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1413632011,
+  "center": {
+    "lat": 43.6452489,
+    "lon": -123.0838807
+  },
+  "tags": {
+    "addr:city": "Cottage Grove",
+    "addr:housenumber": "73111",
+    "addr:postcode": "97424",
+    "addr:state": "OR",
+    "addr:street": "London Road",
+    "amenity": "waste_transfer_station",
+    "fee": "yes",
+    "opening_hours": "Sa 09:00-17:00",
+    "payment:cash": "yes",
+    "payment:cheque": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1417654113,
+  "center": {
+    "lat": 45.2849280,
+    "lon": -122.9474029
+  },
+  "tags": {
+    "amenity": "waste_transfer_station",
+    "name": "Waste Management"
+  }
+},
+{
+  "type": "way",
+  "id": 1427875784,
+  "center": {
+    "lat": 45.1812124,
+    "lon": -123.9299388
+  },
+  "tags": {
+    "amenity": "waste_transfer_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1456339108,
+  "center": {
+    "lat": 45.8954464,
+    "lon": -119.5036970
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1482711835,
+  "center": {
+    "lat": 42.3484555,
+    "lon": -122.8739647
+  },
+  "tags": {
+    "amenity": "recycling",
+    "note": "Any color, up to 1 gallon in size",
+    "opening_hours": "24/7",
+    "operator": "Rogue Disposal & Recycling",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container",
+    "website": "https://roguedisposal.com/resources/waste-disposal-guide#!rc-page=279419"
+  }
+},
+{
+  "type": "way",
+  "id": 1492512677,
+  "center": {
+    "lat": 42.2798549,
+    "lon": -122.8224096
+  },
+  "tags": {
+    "amenity": "recycling",
+    "contact:phone": "+1-541-779-4161",
+    "note": "Accepts glass bottles and jars, any color, up to one gallon in size. No glassware (drinking and wine glasses), window glass and lightbulbs of any kind.",
+    "opening_hours": "24/7",
+    "operator": "Rogue Disposal & Recycling",
+    "recycling:glass_bottles": "yes",
+    "recycling_type": "container",
+    "website": "https://roguedisposal.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1510393822,
+  "center": {
+    "lat": 45.6420668,
+    "lon": -118.6946037
+  },
+  "tags": {
+    "addr:city": "Pendleton",
+    "addr:housenumber": "72292",
+    "addr:postcode": "97801",
+    "addr:state": "OR",
+    "addr:street": "South Market Road",
+    "amenity": "waste_transfer_station",
+    "fee": "no",
+    "name": "Tribal Environmental Refuse Facility",
+    "operator": "Confederated Tribes of the Umatilla Indian Reservation",
+    "operator:type": "government",
+    "waste": "trash"
+  }
+},
+{
+  "type": "way",
+  "id": 1512289684,
+  "center": {
+    "lat": 45.6685042,
+    "lon": -118.7924119
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "relation",
+  "id": 20457202,
+  "center": {
+    "lat": 45.3713379,
+    "lon": -122.5887175
+  },
+  "tags": {
+    "addr:city": "Oregon City",
+    "addr:housenumber": "2001",
+    "addr:postcode": "97045",
+    "addr:street": "Washington Street",
+    "amenity": "waste_transfer_station",
+    "landuse": "industrial",
+    "name": "Metro South Transfer Station",
+    "opening_hours": "Mo-Su 07:00-19:00",
+    "phone": "+1-503-234-3000",
+    "type": "multipolygon",
+    "website": "https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-oregon-city"
+  }
+}
+
+  ]
+}
