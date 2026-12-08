@@ -19,8 +19,41 @@
       <input id="q" type="search" placeholder="City, ZIP, site name or material…" aria-label="Search" autocomplete="off">
       <button type="button" id="mic" class="icon-btn" aria-label="Search by voice" title="Search by voice">🎤</button>
       <button type="button" id="locate" class="icon-btn" aria-label="Use my location" title="Use my location">📍</button>
+      <button type="button" id="route-btn" class="icon-btn route-toggle" aria-pressed="false" aria-controls="route-panel" title="Find sites along a route">🛣️<span class="btn-label">Route</span></button>
     </form>
   </header>
+
+  <section id="route-panel" class="route-panel" aria-label="Plan a route" hidden>
+    <form id="route-form" class="route-form">
+      <div class="route-row ends">
+        <span class="pin pin-a" aria-hidden="true">A</span>
+        <input id="r-from" type="text" placeholder="Start: address, city, ZIP" aria-label="Start" autocomplete="off">
+        <button type="button" class="icon-btn small" data-here="from" title="Start from my location" aria-label="Start from my location">📍</button>
+        <button type="button" class="icon-btn small" data-pick="from" title="Pick start on the map" aria-label="Pick start on the map">🗺️</button>
+      </div>
+      <div class="route-row ends">
+        <span class="pin pin-b" aria-hidden="true">B</span>
+        <input id="r-to" type="text" placeholder="End: address, city, ZIP" aria-label="End" autocomplete="off">
+        <button type="button" class="icon-btn small" data-here="to" title="End at my location" aria-label="End at my location">📍</button>
+        <button type="button" class="icon-btn small" data-pick="to" title="Pick end on the map" aria-label="Pick end on the map">🗺️</button>
+      </div>
+      <div class="route-row route-controls">
+        <label for="detour" class="detour-label">Max detour <output id="detour-out">2 mi</output></label>
+        <input id="detour" type="range" min="0.5" max="25" step="0.5" value="2" aria-label="Maximum distance off the route, in miles">
+        <button type="button" id="r-swap" class="btn" title="Swap start and end">⇅ Swap</button>
+        <button type="submit" class="btn primary">Find along route</button>
+        <button type="button" id="r-clear" class="btn">Clear route</button>
+      </div>
+    </form>
+    <div id="route-info" class="route-info" hidden>
+      <p><span id="route-summary"></span> <button type="button" id="r-edit" class="link-btn">Edit start/end</button></p>
+      <div class="route-links">
+        <a id="trip-link" class="btn primary" target="_blank" rel="noopener">Open trip in Google Maps</a>
+        <details id="turns"><summary>Turn-by-turn directions</summary><ol id="turn-list"></ol></details>
+      </div>
+      <p class="credit">Routes: OSRM / FOSSGIS · Address search: Nominatim · © OpenStreetMap contributors</p>
+    </div>
+  </section>
 
   <section class="filters" aria-label="Filters">
     <div class="filter-group">
@@ -32,6 +65,13 @@
       <div id="material-filters" class="chips"></div>
     </div>
     <div class="filter-status">
+      <label class="radius" id="radius-wrap">Within
+        <select id="radius" aria-label="Distance">
+          <option value="0">any distance</option>
+          <option value="1">1 mi</option><option value="2">2 mi</option><option value="5">5 mi</option>
+          <option value="10">10 mi</option><option value="25">25 mi</option><option value="50">50 mi</option><option value="100">100 mi</option>
+        </select>
+      </label>
       <span id="status" aria-live="polite">Loading sites…</span>
       <button type="button" id="favs" class="link-btn" aria-pressed="false">★ Favorites</button>
       <button type="button" id="clear" class="link-btn">Clear filters</button>
@@ -63,6 +103,7 @@
         <a class="btn call">Call</a>
         <a class="btn web" target="_blank" rel="noopener">Website</a>
         <button type="button" class="btn show">Show on map</button>
+        <button type="button" class="btn stop" aria-pressed="false" hidden>＋ Add stop</button>
       </div>
       <p class="item-src"></p>
       <a class="report" target="_blank" rel="noopener">Report a problem with this site</a>
