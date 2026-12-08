@@ -70,3 +70,11 @@ body { display: flex; flex-direction: column; }
   .filter-title { min-width: auto; }
 }
 .leaflet-popup-content { font-size: .85rem; }
+
+.offline { background: #fff3cd; color: #664d03; padding: 8px 14px; font-size: .85rem; border-bottom: 1px solid #ffe69c; }
+.fav { background: none; border: 0; font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--muted); padding: 0 2px; }
+.fav[aria-pressed="true"] { color: #e0a800; }
+.item-head { align-items: flex-start; }
+.item-name { flex: 1; }
+.link-btn[aria-pressed="true"] { font-weight: 700; text-decoration: underline; }
+.report { font-size: .75rem; color: var(--muted); }

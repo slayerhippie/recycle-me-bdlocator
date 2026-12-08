@@ -33,11 +33,14 @@
     </div>
     <div class="filter-status">
       <span id="status" aria-live="polite">Loading sites…</span>
+      <button type="button" id="favs" class="link-btn" aria-pressed="false">★ Favorites</button>
       <button type="button" id="clear" class="link-btn">Clear filters</button>
+      <button type="button" id="export" class="link-btn">Export list</button>
       <button type="button" id="toggle-view" class="link-btn only-mobile">Show map</button>
     </div>
   </section>
 
+  <div id="offline" class="offline" hidden>You're offline. Showing saved sites from <span id="data-date"></span>. Phone calls still work. Directions need a connection.</div>
   <main class="layout">
     <ol id="list" class="list" aria-label="Results"></ol>
     <div id="map" class="map" aria-label="Map"></div>
@@ -47,6 +50,7 @@
     <li class="item">
       <div class="item-head">
         <h2 class="item-name"></h2>
+        <button type="button" class="fav" aria-pressed="false" aria-label="Save to favorites" title="Save to favorites">☆</button>
         <span class="item-dist"></span>
       </div>
       <p class="item-addr"></p>
@@ -61,6 +65,7 @@
         <button type="button" class="btn show">Show on map</button>
       </div>
       <p class="item-src"></p>
+      <a class="report" target="_blank" rel="noopener">Report a problem with this site</a>
     </li>
   </template>
 
