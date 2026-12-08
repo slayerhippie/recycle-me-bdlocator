@@ -23911,6 +23911,48 @@
    ]
   },
   {
+   "id": "bd-999260801",
+   "name": "Q.F.C. #206",
+   "address": "6411 SE Milwaukie",
+   "city": "Portland",
+   "zip": "97202",
+   "lat": 45.4762993,
+   "lng": -122.6491336,
+   "phone": "",
+   "website": "https://bottledrop.com/location/q-f-c-206/",
+   "email": "",
+   "hours": "8am - 8pm daily",
+   "deposit_types": [
+    "bottledrop_plus",
+    "dealer_redemption_center",
+    "green_bag_drop",
+    "self_serve_machine"
+   ],
+   "deposit_acceptance": "Accepts bag drop-offs and 24 containers per person per day by hand count or machine, 8AM-8PM",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers"
+   ],
+   "services": [
+    "Buy Green Bags",
+    "Get account card",
+    "Withdraw BottleDrop account cash"
+   ],
+   "notes": "",
+   "sources": [
+    "BottleDrop location finder",
+    "OLCC redemption center list (revised 11/14/2026)"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": [
+    "BottleDrop Plus (20% more for bag returns)",
+    "Dealer Redemption Center (bag drop + 24 containers)",
+    "Green/Blue Bag drop",
+    "Self-serve return machines"
+   ]
+  },
+  {
    "id": "bd-277",
    "name": "QFC #202",
    "address": "7525 SW Barnes Rd",
@@ -23984,48 +24026,6 @@
     "BottleDrop Plus (20% more for bag returns)",
     "Dealer Redemption Center (bag drop + 24 containers)",
     "Green/Blue Bag drop"
-   ]
-  },
-  {
-   "id": "bd-512",
-   "name": "QFC Sellwood - BottleDrop Dealer Redemption Center",
-   "address": "6411 SE Milwaukie Ave",
-   "city": "Portland",
-   "zip": "97202",
-   "lat": 45.476156,
-   "lng": -122.649395,
-   "phone": "",
-   "website": "https://bottledrop.com/location/qfc-sellwood/",
-   "email": "",
-   "hours": "8am - 8pm daily",
-   "deposit_types": [
-    "bottledrop_plus",
-    "dealer_redemption_center",
-    "green_bag_drop",
-    "self_serve_machine"
-   ],
-   "deposit_acceptance": "Accepts bag drop-offs and 24 containers per person per day by hand count or machine, 8AM-8PM",
-   "zone": "",
-   "near_redemption_center": "",
-   "materials": [
-    "beverage_containers"
-   ],
-   "services": [
-    "Buy Green Bags",
-    "Get account card",
-    "Withdraw BottleDrop account cash"
-   ],
-   "notes": "",
-   "sources": [
-    "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)"
-   ],
-   "last_verified": "2026-12-08",
-   "deposit_labels": [
-    "BottleDrop Plus (20% more for bag returns)",
-    "Dealer Redemption Center (bag drop + 24 containers)",
-    "Green/Blue Bag drop",
-    "Self-serve return machines"
    ]
   },
   {
@@ -27419,6 +27419,54 @@
    ]
   },
   {
+   "id": "bd-NE",
+   "name": "NE Salem Redemption Center",
+   "address": "1880 Commercial St NE",
+   "city": "Salem",
+   "zip": "97302",
+   "lat": 44.957145690918,
+   "lng": -123.03231048584,
+   "phone": "",
+   "website": "https://bottledrop.com/location/northeast-salem-redemption-center/",
+   "email": "",
+   "hours": "8am - 6pm daily",
+   "deposit_types": [
+    "bottledrop_plus",
+    "full_service_redemption_center",
+    "green_bag_drop",
+    "hand_count",
+    "self_serve_machine"
+   ],
+   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [
+    "Buy Green Bags",
+    "Get account card",
+    "Pick up Blue Bags",
+    "Withdraw BottleDrop account cash"
+   ],
+   "notes": "Approved 7/15/2015; Recycling centre",
+   "sources": [
+    "BottleDrop location finder",
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": [
+    "BottleDrop Plus (20% more for bag returns)",
+    "Full-service BottleDrop Redemption Center",
+    "Green/Blue Bag drop",
+    "Hand count available",
+    "Self-serve return machines"
+   ]
+  },
+  {
    "id": "bd-143",
    "name": "Rite Aid #5361",
    "address": "435 liberty St NE",
@@ -27863,54 +27911,6 @@
    "deposit_labels": [
     "BottleDrop Plus (20% more for bag returns)",
     "Retailer in RC zone: may refuse returns"
-   ]
-  },
-  {
-   "id": "bd-SS",
-   "name": "Salem Redemption Center",
-   "address": "4815 Commercial St SE",
-   "city": "Salem",
-   "zip": "97302",
-   "lat": 44.885833740234,
-   "lng": -123.03359222412,
-   "phone": "",
-   "website": "https://bottledrop.com/location/salem-redemption-center/",
-   "email": "",
-   "hours": "8am - 6pm daily",
-   "deposit_types": [
-    "bottledrop_plus",
-    "full_service_redemption_center",
-    "green_bag_drop",
-    "hand_count",
-    "self_serve_machine"
-   ],
-   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
-   "zone": "",
-   "near_redemption_center": "",
-   "materials": [
-    "beverage_containers",
-    "glass",
-    "metals_scrap"
-   ],
-   "services": [
-    "Buy Green Bags",
-    "Get account card",
-    "Pick up Blue Bags",
-    "Withdraw BottleDrop account cash"
-   ],
-   "notes": "Approved 12/13/2011; Recycling centre",
-   "sources": [
-    "BottleDrop location finder",
-    "OLCC redemption center list (revised 11/14/2026)",
-    "OpenStreetMap"
-   ],
-   "last_verified": "2026-12-08",
-   "deposit_labels": [
-    "BottleDrop Plus (20% more for bag returns)",
-    "Full-service BottleDrop Redemption Center",
-    "Green/Blue Bag drop",
-    "Hand count available",
-    "Self-serve return machines"
    ]
   },
   {
@@ -28622,40 +28622,6 @@
    ]
   },
   {
-   "id": "olcc-0378",
-   "name": "BottleDrop Redemption Center - Salem Northeast",
-   "address": "1880 Commercial St NE",
-   "city": "Salem Northeast",
-   "zip": "",
-   "lat": 44.9570156,
-   "lng": -123.0323829,
-   "phone": "",
-   "website": "",
-   "email": "",
-   "hours": "Apr-Sep 08:00-19:00; Oct-Mar 08:00-18:00; Dec 24 08:00-16:00; Dec 25 off; Dec 31 08:00-16:00; Jan 01 off",
-   "deposit_types": [
-    "full_service_redemption_center"
-   ],
-   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
-   "zone": "",
-   "near_redemption_center": "",
-   "materials": [
-    "beverage_containers",
-    "glass",
-    "metals_scrap"
-   ],
-   "services": [],
-   "notes": "Approved 7/15/2015; Recycling centre; Listed by OLCC but not on BottleDrop's finder, verify before visiting",
-   "sources": [
-    "OLCC redemption center list (revised 11/14/2026)",
-    "OpenStreetMap"
-   ],
-   "last_verified": "2026-12-08",
-   "deposit_labels": [
-    "Full-service BottleDrop Redemption Center"
-   ]
-  },
-  {
    "id": "olcc-0391",
    "name": "Dollar Tree #1900",
    "address": "2927 Broadway NE #120",
@@ -28746,6 +28712,40 @@
    "last_verified": "2026-12-08",
    "deposit_labels": [
     "Retailer in RC zone: may refuse returns"
+   ]
+  },
+  {
+   "id": "olcc-0393",
+   "name": "BottleDrop Redemption Center - Salem South",
+   "address": "4815 Commercial St SE",
+   "city": "Salem South",
+   "zip": "97302",
+   "lat": 44.8858235,
+   "lng": -123.033284,
+   "phone": "",
+   "website": "",
+   "email": "",
+   "hours": "Apr-Sep 08:00-19:00; Oct-Mar 08:00-18:00",
+   "deposit_types": [
+    "full_service_redemption_center"
+   ],
+   "deposit_acceptance": "Full service: hand count, return machines, Green Bag drop",
+   "zone": "",
+   "near_redemption_center": "",
+   "materials": [
+    "beverage_containers",
+    "glass",
+    "metals_scrap"
+   ],
+   "services": [],
+   "notes": "Approved 12/13/2011; Recycling centre; Listed by OLCC but not on BottleDrop's finder, verify before visiting",
+   "sources": [
+    "OLCC redemption center list (revised 11/14/2026)",
+    "OpenStreetMap"
+   ],
+   "last_verified": "2026-12-08",
+   "deposit_labels": [
+    "Full-service BottleDrop Redemption Center"
    ]
   },
   {
