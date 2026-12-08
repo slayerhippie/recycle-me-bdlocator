@@ -37,6 +37,18 @@ get deq_ecycles_sites.pdf "https://www.oregon.gov/deq/ecycles/Documents/ecCollSi
 get deq_rem_list.pdf "https://www.oregon.gov/deq/recycling/Documents/recREMlist.pdf"
 get deq_material_lists.html "https://www.oregon.gov/deq/recycling/pages/material-lists.aspx"
 
+# Household hazardous waste programs by county (DEQ)
+get deq_hhw_by_county.html "https://www.oregon.gov/deq/Hazards-and-Cleanup/hw/Pages/HHW-by-County.aspx"
+get deq_hhw_events.html "https://www.oregon.gov/deq/Hazards-and-Cleanup/hw/Pages/HHW-Events.aspx"
+# PaintCare paint drop-off sites
+get paintcare_locator.html "https://www.paintcare.org/drop-off-locations/"
+get paintcare_oregon.html "https://www.paintcare.org/states/oregon/"
+# Call2Recycle battery drop-off sites
+get call2recycle_locator.html "https://www.call2recycle.org/locator/"
+# Oregon Metro "Find a recycler" (Portland region)
+get metro_find_recycler.html "https://www.oregonmetro.gov/tools-living/garbage-and-recycling/find-a-recycler"
+get metro_need_rid.html "https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something"
+
 # OpenStreetMap: all recycling points and centres in Oregon
 cat > /tmp/osm.q <<'Q'
 [out:json][timeout:180];
