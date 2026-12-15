@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-08T08:35:19Z",
-    "timestamp_areas_base": "2026-12-08T01:37:00Z",
+    "timestamp_osm_base": "2026-12-15T09:41:48Z",
+    "timestamp_areas_base": "2026-12-15T07:58:04Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1760,16 +1760,17 @@
 {
   "type": "node",
   "id": 7134533212,
-  "lat": 45.5103494,
-  "lon": -122.6559780,
+  "lat": 45.5105536,
+  "lon": -122.6603915,
   "tags": {
     "addr:city": "Portland",
-    "addr:housenumber": "1731",
+    "addr:housenumber": "1700",
     "addr:postcode": "97214",
-    "addr:street": "Southeast 10th Avenue",
+    "addr:state": "OR",
+    "addr:street": "Southeast Grand Avenue",
     "amenity": "recycling",
     "name": "Free Geek",
-    "opening_hours": "Tu-Sa 10:00-18:00",
+    "opening_hours": "We-Sa 11:00-16:00",
     "recycling:computers": "yes",
     "recycling:electrical_appliances": "yes",
     "recycling:tv_monitor": "yes",
@@ -4011,6 +4012,19 @@
   }
 },
 {
+  "type": "node",
+  "id": 14465803906,
+  "lat": 44.0109781,
+  "lon": -123.0328796,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
   "type": "way",
   "id": 41499658,
   "center": {
@@ -4395,6 +4409,35 @@
     "recycling:paper": "yes",
     "recycling:scrap_metal": "yes",
     "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 353911282,
+  "center": {
+    "lat": 45.5084189,
+    "lon": -122.9607360
+  },
+  "tags": {
+    "addr:city": "Hillsboro",
+    "addr:housenumber": "1500",
+    "addr:postcode": "97123",
+    "addr:state": "OR",
+    "addr:street": "Southeast 21st Avenue",
+    "amenity": "recycling",
+    "branch": "Hillsboro",
+    "brand": "BottleDrop",
+    "brand:wikidata": "Q107673127",
+    "building": "retail",
+    "height": "7.1",
+    "name": "BottleDrop Redemption Center",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "operator": "Oregon Beverage Recycling Cooperative",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "centre",
+    "website": "https://bottledrop.com/location/hillsboro-redemption-center/"
   }
 },
 {
