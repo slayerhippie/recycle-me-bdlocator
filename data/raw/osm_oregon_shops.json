@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-21T21:09:36Z",
-    "timestamp_areas_base": "2026-12-21T16:03:19Z",
+    "timestamp_osm_base": "2026-12-28T22:08:19Z",
+    "timestamp_areas_base": "2026-12-28T19:13:40Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -572,8 +572,8 @@
 {
   "type": "node",
   "id": 1271647095,
-  "lat": 45.1510022,
-  "lon": -122.5758640,
+  "lat": 45.1510391,
+  "lon": -122.5758455,
   "tags": {
     "addr:city": "Molalla",
     "addr:housenumber": "103",
@@ -896,26 +896,6 @@
     "phone": "+1 541-772-5792",
     "shop": "convenience",
     "website": "http://westhillscountrystore.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 1937569999,
-  "lat": 42.3249764,
-  "lon": -122.9006360,
-  "tags": {
-    "addr:city": "Medford",
-    "addr:housenumber": "113",
-    "addr:postcode": "97501",
-    "addr:state": "OR",
-    "addr:street": "Ross Lane",
-    "brand": "Albertsons",
-    "brand:wikidata": "Q2831861",
-    "name": "Albertsons",
-    "opening_hours": "06:00-23:00",
-    "phone": "+1 541-858-5937",
-    "shop": "supermarket",
-    "website": "https://local.albertsons.com/or/medford/113-ross-ln.html"
   }
 },
 {
@@ -2854,15 +2834,15 @@
     "addr:state": "OR",
     "addr:street": "Northeast 25th Avenue",
     "amenity": "pharmacy",
+    "brand": "Sav-on",
+    "brand:wikidata": "Q143095275",
     "dispensing": "yes",
     "healthcare": "pharmacy",
     "name": "Sav-on",
     "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-19:00; Su 10:00-16:00",
     "phone": "+1-503-681-8640",
     "ref": "591",
-    "website": "http://www.albertsonssavonpharmacies.com/",
-    "wikidata": "Q7106428",
-    "wikipedia": "en:Osco Drug and Sav-on Drugs"
+    "website": "http://www.albertsonssavonpharmacies.com/"
   }
 },
 {
@@ -10046,6 +10026,66 @@
   }
 },
 {
+  "type": "node",
+  "id": 14517950255,
+  "lat": 45.1507737,
+  "lon": -122.5760360,
+  "tags": {
+    "addr:city": "Molalla",
+    "addr:housenumber": "103",
+    "addr:postcode": "97038",
+    "addr:state": "OR",
+    "addr:street": "North Molalla Avenue",
+    "fax": "+1-503-829-4884",
+    "name": "Cutter's Hi-School",
+    "opening_hours": "Mo-Fr 09:00-12:30,13:30-18:00; Sa 09:00-14:00",
+    "phone": "+1-503-829-9111",
+    "shop": "convenience",
+    "website": "https://www.hi-schoolpharmacy.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14517950256,
+  "lat": 45.1506618,
+  "lon": -122.5755631,
+  "tags": {
+    "addr:city": "Molalla",
+    "addr:housenumber": "107",
+    "addr:postcode": "97038",
+    "addr:state": "OR",
+    "addr:street": "Robbins Street",
+    "brand": "Ace Hardware",
+    "brand:wikidata": "Q4672981",
+    "building": "yes",
+    "fax": "+1 503-829-8665",
+    "name": "Ace Hardware",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 09:00-18:00",
+    "phone": "+1 503-829-2022",
+    "ref": "15718",
+    "shop": "doityourself",
+    "website": "https://www.acehardware.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14528607302,
+  "lat": 44.6363017,
+  "lon": -123.1088043,
+  "tags": {
+    "addr:city": "Albany",
+    "addr:housenumber": "401",
+    "addr:state": "OR",
+    "addr:street": "2nd Avenue Southwest",
+    "addr:unit": "101",
+    "email": "precisiongolfstudio@gmail.com",
+    "name": "Precision Golf Studio",
+    "phone": "+1-541-525-9146",
+    "shop": "sports",
+    "website": "https://www.precisiongolfstudio.com/"
+  }
+},
+{
   "type": "way",
   "id": 25710091,
   "center": {
@@ -11942,7 +11982,8 @@
     "addr:street": "Willamette Drive",
     "brand": "Walmart",
     "brand:wikidata": "Q483551",
-    "building": "yes",
+    "building": "retail",
+    "check_date": "2026-12-24",
     "drink:beer": "retail",
     "drink:wine": "retail",
     "name": "Walmart West Linn Market",
@@ -12101,8 +12142,9 @@
     "brand": "Market of Choice",
     "brand:wikidata": "Q6770822",
     "building": "yes",
+    "check_date:opening_hours": "2026-12-27",
     "name": "Market of Choice",
-    "opening_hours": "07:00-23:00",
+    "opening_hours": "07:00-22:00",
     "phone": "+1-503-594-2901",
     "shop": "supermarket",
     "website": "https://marketofchoice.com/locations-west-linn/"
@@ -12345,31 +12387,6 @@
     "ref": "4013",
     "shop": "doityourself",
     "website": "https://www.homedepot.com/l/E-Portland-Mall/OR/Portland/97216/4013"
-  }
-},
-{
-  "type": "way",
-  "id": 111662561,
-  "center": {
-    "lat": 45.1508012,
-    "lon": -122.5754858
-  },
-  "tags": {
-    "addr:city": "Molalla",
-    "addr:housenumber": "107",
-    "addr:postcode": "97038",
-    "addr:state": "OR",
-    "addr:street": "Robbins Street",
-    "brand": "Ace Hardware",
-    "brand:wikidata": "Q4672981",
-    "building": "yes",
-    "fax": "+1 503-829-8665",
-    "name": "Ace Hardware",
-    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 09:00-18:00",
-    "phone": "+1 503-829-2022",
-    "ref": "15718",
-    "shop": "doityourself",
-    "website": "https://www.acehardware.com/"
   }
 },
 {
@@ -15831,7 +15848,8 @@
     "atm": "yes",
     "brand": "7-Eleven",
     "brand:wikidata": "Q259340",
-    "building": "yes",
+    "building": "retail",
+    "check_date": "2026-12-24",
     "delivery": "yes",
     "fast_food": "yes",
     "fuel:propane": "yes",
@@ -16038,6 +16056,31 @@
     "ref": "12596",
     "shop": "chemist",
     "website": "https://www.walgreens.com/locator/walgreens-2280+w+main+st-medford-or-97501/id=12596"
+  }
+},
+{
+  "type": "way",
+  "id": 204664809,
+  "center": {
+    "lat": 42.3251643,
+    "lon": -122.9007335
+  },
+  "tags": {
+    "addr:city": "Medford",
+    "addr:housenumber": "113",
+    "addr:postcode": "97501",
+    "addr:state": "OR",
+    "addr:street": "Ross Lane",
+    "brand": "Albertsons",
+    "brand:wikidata": "Q2831861",
+    "building": "retail",
+    "name": "Albertsons",
+    "opening_hours": "Sa-We 06:00-23:00; Th 06:00-19:00; Fr closed",
+    "phone": "+1-541-858-5937",
+    "roof:colour": "#cdab8f",
+    "roof:shape": "flat",
+    "shop": "supermarket",
+    "website": "https://local.albertsons.com/or/medford/113-ross-ln.html"
   }
 },
 {
@@ -26122,28 +26165,6 @@
 },
 {
   "type": "way",
-  "id": 460580658,
-  "center": {
-    "lat": 45.1508980,
-    "lon": -122.5759908
-  },
-  "tags": {
-    "addr:city": "Molalla",
-    "addr:housenumber": "103",
-    "addr:postcode": "97038",
-    "addr:state": "OR",
-    "addr:street": "North Molalla Avenue",
-    "building": "yes",
-    "fax": "+1-503-829-7667",
-    "name": "Cutter's Hi-School",
-    "opening_hours": "Mo-Sa 09:00-19:00; Su 09:00-18:00",
-    "phone": "+1-503-829-7655",
-    "shop": "chemist",
-    "website": "https://www.hi-schoolpharmacy.com/"
-  }
-},
-{
-  "type": "way",
   "id": 462698155,
   "center": {
     "lat": 45.6244751,
@@ -32596,8 +32617,8 @@
   "type": "way",
   "id": 931236557,
   "center": {
-    "lat": 45.5439384,
-    "lon": -122.4776341
+    "lat": 45.5439356,
+    "lon": -122.4776489
   },
   "tags": {
     "addr:city": "Portland",
@@ -32605,7 +32626,10 @@
     "addr:postcode": "97230",
     "addr:state": "OR",
     "addr:street": "Northeast 181st Avenue",
+    "brand": "7-Eleven",
+    "brand:wikidata": "Q259340",
     "building": "yes",
+    "name": "7-Eleven",
     "phone": "+15037019572",
     "shop": "convenience",
     "website": "https://www.7-eleven.com/locations/or/portland/2869-ne-181st-ave-38601"
