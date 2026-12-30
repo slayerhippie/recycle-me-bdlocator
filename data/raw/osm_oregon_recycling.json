@@ -1,11 +1,12 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-28T22:07:21Z",
-    "timestamp_areas_base": "2026-12-28T19:13:40Z",
+    "timestamp_osm_base": "2026-12-30T23:08:51Z",
+    "timestamp_areas_base": "2026-12-30T15:44:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
-  },
+  ,
+    "note": "Served by backend: Overpass9"},
   "elements": [
 
 {
@@ -1013,6 +1014,7 @@
   "lon": -122.6707114,
   "tags": {
     "amenity": "recycling",
+    "check_date": "2026-12-29",
     "recycling:aluminium": "yes",
     "recycling:glass_bottles": "yes",
     "recycling:paper": "yes",
@@ -4029,8 +4031,8 @@
   "type": "way",
   "id": 41499658,
   "center": {
-    "lat": 45.5922768,
-    "lon": -122.6778781
+    "lat": 45.5922567,
+    "lon": -122.6779030
   },
   "tags": {
     "addr:city": "Portland",
@@ -4042,7 +4044,6 @@
     "branch": "Delta Park",
     "brand": "BottleDrop",
     "brand:wikidata": "Q107673127",
-    "building": "yes",
     "name": "BottleDrop Redemption Center",
     "operator": "Oregon Beverage Recycling Cooperative",
     "recycling:cans": "yes",
