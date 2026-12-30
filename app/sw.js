@@ -17,7 +17,11 @@ const APP_FILES = [
 ];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(APP_CACHE).then(c => c.addAll(APP_FILES)).then(() => self.skipWaiting()));
+  e.waitUntil(Promise.all([
+    caches.open(APP_CACHE).then(c => c.addAll(APP_FILES)),
+    // The page loads its data before this worker takes over on a first visit, so save a copy here too.
+    caches.open(DATA_CACHE).then(c => c.add("data/locations.json")).catch(() => {}),
+  ]).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", e => {
